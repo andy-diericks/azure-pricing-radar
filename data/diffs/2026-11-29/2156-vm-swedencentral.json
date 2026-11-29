@@ -1,0 +1,30 @@
+{
+ "scope": "vm-swedencentral",
+ "at": "2026-11-29T21:56:14.533294+00:00",
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "key": "DZH318XZR5D3/01W4|82868b29-b7b4-5aad-9109-65a30f14292f|Consumption|",
+   "before": {
+    "armRegionName": "swedencentral",
+    "meterName": "M128pds v4",
+    "productName": "Virtual Machines Mpdsv4 Series",
+    "retailPrice": 23.612,
+    "skuName": "M128pds v4",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 23.612
+   },
+   "after": {
+    "retailPrice": 23.612,
+    "unitPrice": 23.612,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Mpdsv4 Series",
+    "skuName": "M128pds v4",
+    "meterName": "M128pds v4",
+    "armRegionName": "swedencentral",
+    "savingsPlanPrice": 16.05616
+   }
+  }
+ ]
+}
