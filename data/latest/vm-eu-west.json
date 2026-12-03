@@ -589,10 +589,10 @@
 "armRegionName": "westeurope",
 "meterName": "E32ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series Windows",
-"retailPrice": 0.882,
+"retailPrice": 0.814968,
 "skuName": "E32ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.882
+"unitPrice": 0.814968
 },
 "DZH318XZR51W/008H|d6f4cdff-d52b-5fed-a9cc-a4931df0b935|Consumption|": {
 "armRegionName": "westeurope",
@@ -616,10 +616,10 @@
 "armRegionName": "westeurope",
 "meterName": "E64ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series Windows",
-"retailPrice": 1.764,
+"retailPrice": 1.629936,
 "skuName": "E64ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.764
+"unitPrice": 1.629936
 },
 "DZH318XZR51W/0092|46869f22-f852-52c3-a156-7b83c131df69|Consumption|": {
 "armRegionName": "westeurope",
@@ -652,10 +652,10 @@
 "armRegionName": "westeurope",
 "meterName": "E96ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series Windows",
-"retailPrice": 2.6462,
+"retailPrice": 2.445089,
 "skuName": "E96ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.6462
+"unitPrice": 2.445089
 },
 "DZH318XZR51W/009G|377d45f4-891a-511a-b027-c995abaebf1f|Consumption|": {
 "armRegionName": "westeurope",
@@ -670,37 +670,37 @@
 "armRegionName": "westeurope",
 "meterName": "E48ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series Windows",
-"retailPrice": 1.323,
+"retailPrice": 1.222452,
 "skuName": "E48ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.323
+"unitPrice": 1.222452
 },
 "DZH318XZR51W/009N|e00ccdfc-ac52-5c7c-a58a-265dae97f056|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E16ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series Windows",
-"retailPrice": 0.441,
+"retailPrice": 0.407484,
 "skuName": "E16ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.441
+"unitPrice": 0.407484
 },
 "DZH318XZR51W/00C2|cd5cffa3-1f93-5702-a270-bddabe6ae9ed|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E8ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series Windows",
-"retailPrice": 0.2206,
+"retailPrice": 0.203834,
 "skuName": "E8ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.2206
+"unitPrice": 0.203834
 },
 "DZH318XZR51W/00CD|05e90372-2117-577e-b5a5-d8e2a18e2eeb|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E2ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series Windows",
-"retailPrice": 0.0552,
+"retailPrice": 0.051005,
 "skuName": "E2ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0552
+"unitPrice": 0.051005
 },
 "DZH318XZR51W/00CT|8a8d76cd-fe87-57e9-8e6f-f0e4d5e7610c|Consumption|": {
 "armRegionName": "westeurope",
@@ -715,19 +715,19 @@
 "armRegionName": "westeurope",
 "meterName": "E4ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series Windows",
-"retailPrice": 0.1102,
+"retailPrice": 0.101825,
 "skuName": "E4ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.1102
+"unitPrice": 0.101825
 },
 "DZH318XZR51W/00DS|a9f58aea-8c5a-5b02-9735-04cb044904fa|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E1ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series Windows",
-"retailPrice": 0.0276,
+"retailPrice": 0.025502,
 "skuName": "E1ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0276
+"unitPrice": 0.025502
 },
 "DZH318XZR51W/00DZ|64f0ca03-e067-53a6-bfa8-706d42cdeae0|Consumption|": {
 "armRegionName": "westeurope",
@@ -751,10 +751,10 @@
 "armRegionName": "westeurope",
 "meterName": "E128ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series Windows",
-"retailPrice": 3.5282,
+"retailPrice": 3.260057,
 "skuName": "E128ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.5282
+"unitPrice": 3.260057
 },
 "DZH318XZR51W/00KG|1ea818aa-a7a1-50e8-b0fc-7353ff17b499|Consumption|": {
 "armRegionName": "westeurope",
@@ -799,10 +799,10 @@
 "armRegionName": "westeurope",
 "meterName": "E8ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series",
-"retailPrice": 0.147,
+"retailPrice": 0.135828,
 "skuName": "E8ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.147
+"unitPrice": 0.135828
 },
 "DZH318XZR51X/0126|8ac183ec-cbdf-532b-9569-e8d9107235b1|Consumption|": {
 "armRegionName": "westeurope",
@@ -828,28 +828,28 @@
 "armRegionName": "westeurope",
 "meterName": "E128ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series",
-"retailPrice": 2.3506,
+"retailPrice": 2.171954,
 "skuName": "E128ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.3506
+"unitPrice": 2.171954
 },
 "DZH318XZR51X/012J|1b887166-07b1-52fb-8dc2-bc74569c0976|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E2ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series",
-"retailPrice": 0.0368,
+"retailPrice": 0.034003,
 "skuName": "E2ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0368
+"unitPrice": 0.034003
 },
 "DZH318XZR51X/012L|1dcb686b-f24f-5aa9-a248-659e215e79b1|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E48ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series",
-"retailPrice": 0.8814,
+"retailPrice": 0.814414,
 "skuName": "E48ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.8814
+"unitPrice": 0.814414
 },
 "DZH318XZR51X/0131|ff7dff09-2e46-5df6-9dae-daca46928bbc|Consumption|": {
 "armRegionName": "westeurope",
@@ -875,10 +875,10 @@
 "armRegionName": "westeurope",
 "meterName": "E96ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series",
-"retailPrice": 1.763,
+"retailPrice": 1.629012,
 "skuName": "E96ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.763
+"unitPrice": 1.629012
 },
 "DZH318XZR51X/013P|ef9b931e-641f-538d-924d-bb9988f50979|Consumption|": {
 "armRegionName": "westeurope",
@@ -914,55 +914,55 @@
 "armRegionName": "westeurope",
 "meterName": "E16ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series",
-"retailPrice": 0.2938,
+"retailPrice": 0.271471,
 "skuName": "E16ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.2938
+"unitPrice": 0.271471
 },
 "DZH318XZR51X/0146|8efce70f-c60d-54c9-8bba-3b5008ea8e9f|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E64ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series",
-"retailPrice": 1.1752,
+"retailPrice": 1.085885,
 "skuName": "E64ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.1752
+"unitPrice": 1.085885
 },
 "DZH318XZR51X/014H|072fe8d8-1382-5198-b0a9-cae08e2dfcef|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E4ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series",
-"retailPrice": 0.0734,
+"retailPrice": 0.067822,
 "skuName": "E4ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0734
+"unitPrice": 0.067822
 },
 "DZH318XZR51X/014K|fa7d0992-b602-5cea-85d2-ea2b61cdd355|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E1ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series",
-"retailPrice": 0.01836,
+"retailPrice": 0.016965,
 "skuName": "E1ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.01836
+"unitPrice": 0.016965
 },
 "DZH318XZR51X/014M|be902b18-35fd-5815-92d2-c0725cfa1190|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E32ps v7 Spot",
 "productName": "Virtual Machines Epsv7 Series",
-"retailPrice": 0.5876,
+"retailPrice": 0.542942,
 "skuName": "E32ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.5876
+"unitPrice": 0.542942
 },
 "DZH318XZR5CC/0006|2e730e0f-b96c-59b0-b0f9-c0dba058e0e2|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D1ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series Windows",
-"retailPrice": 0.0232,
+"retailPrice": 0.021437,
 "skuName": "D1ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0232
+"unitPrice": 0.021437
 },
 "DZH318XZR5CC/000Z|b2dcb15f-eee9-5bec-91c2-e2f1922c0e2c|Consumption|": {
 "armRegionName": "westeurope",
@@ -977,19 +977,19 @@
 "armRegionName": "westeurope",
 "meterName": "D128ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series Windows",
-"retailPrice": 2.9684,
+"retailPrice": 2.742802,
 "skuName": "D128ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.9684
+"unitPrice": 2.742802
 },
 "DZH318XZR5CC/001N|bd4bddb2-303c-5051-8ed6-44eeb2b88fec|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D8ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series Windows",
-"retailPrice": 0.1856,
+"retailPrice": 0.171494,
 "skuName": "D8ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.1856
+"unitPrice": 0.171494
 },
 "DZH318XZR5CC/0048|35a61c8c-b864-56ed-b335-769ba5a1d4d1|Consumption|": {
 "armRegionName": "westeurope",
@@ -1013,10 +1013,10 @@
 "armRegionName": "westeurope",
 "meterName": "D32ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series Windows",
-"retailPrice": 0.7422,
+"retailPrice": 0.685793,
 "skuName": "D32ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.7422
+"unitPrice": 0.685793
 },
 "DZH318XZR5CC/008M|d95c8ba3-6d66-5376-a5c4-2379a7ab9455|Consumption|": {
 "armRegionName": "westeurope",
@@ -1040,10 +1040,10 @@
 "armRegionName": "westeurope",
 "meterName": "D64ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series Windows",
-"retailPrice": 1.4842,
+"retailPrice": 1.371401,
 "skuName": "D64ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.4842
+"unitPrice": 1.371401
 },
 "DZH318XZR5CC/009B|398a29ab-4f6e-5ffd-bfd5-245c9d10659e|Consumption|": {
 "armRegionName": "westeurope",
@@ -1058,19 +1058,19 @@
 "armRegionName": "westeurope",
 "meterName": "D2ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series Windows",
-"retailPrice": 0.0464,
+"retailPrice": 0.042874,
 "skuName": "D2ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0464
+"unitPrice": 0.042874
 },
 "DZH318XZR5CC/009L|6bc77ab2-9d88-52e5-86c0-e0ec9f199888|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D4ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series Windows",
-"retailPrice": 0.0928,
+"retailPrice": 0.085747,
 "skuName": "D4ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0928
+"unitPrice": 0.085747
 },
 "DZH318XZR5CC/00B8|f9c5a9e8-285b-5c30-85e8-eb4b5c27ebad|Consumption|": {
 "armRegionName": "westeurope",
@@ -1103,10 +1103,10 @@
 "armRegionName": "westeurope",
 "meterName": "D48ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series Windows",
-"retailPrice": 1.1132,
+"retailPrice": 1.028597,
 "skuName": "D48ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.1132
+"unitPrice": 1.028597
 },
 "DZH318XZR5CC/00C9|a5af0c76-b23c-51ee-87b5-aabe4bfa18d1|Consumption|": {
 "armRegionName": "westeurope",
@@ -1121,37 +1121,37 @@
 "armRegionName": "westeurope",
 "meterName": "D96ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series Windows",
-"retailPrice": 2.2264,
+"retailPrice": 2.057194,
 "skuName": "D96ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.2264
+"unitPrice": 2.057194
 },
 "DZH318XZR5CC/00G8|2ee27570-c247-57d2-b5bf-f705460f366a|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D16ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series Windows",
-"retailPrice": 0.371,
+"retailPrice": 0.342804,
 "skuName": "D16ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.371
+"unitPrice": 0.342804
 },
 "DZH318XZR5CF/00LT|662acbb7-b513-56a7-905c-32c73cfb0989|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D96ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series",
-"retailPrice": 1.3432,
+"retailPrice": 1.241117,
 "skuName": "D96ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.3432
+"unitPrice": 1.241117
 },
 "DZH318XZR5CF/00M8|11847f4b-46fd-5bd3-a835-915220b98b60|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D1ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series",
-"retailPrice": 0.014,
+"retailPrice": 0.012936,
 "skuName": "D1ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.014
+"unitPrice": 0.012936
 },
 "DZH318XZR5CF/00MB|5968e2f3-3007-5e03-ae3d-fc37b8b6d462|Consumption|": {
 "armRegionName": "westeurope",
@@ -1167,10 +1167,10 @@
 "armRegionName": "westeurope",
 "meterName": "D2ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series",
-"retailPrice": 0.028,
+"retailPrice": 0.025872,
 "skuName": "D2ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.028
+"unitPrice": 0.025872
 },
 "DZH318XZR5CF/00MJ|9c82b172-d842-5769-b07b-abc57fde3551|Consumption|": {
 "armRegionName": "westeurope",
@@ -1206,10 +1206,10 @@
 "armRegionName": "westeurope",
 "meterName": "D32ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series",
-"retailPrice": 0.4478,
+"retailPrice": 0.413767,
 "skuName": "D32ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.4478
+"unitPrice": 0.413767
 },
 "DZH318XZR5CF/00MZ|51d55c22-089e-56c0-a60c-8667b6d06c92|Consumption|": {
 "armRegionName": "westeurope",
@@ -1245,19 +1245,19 @@
 "armRegionName": "westeurope",
 "meterName": "D8ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series",
-"retailPrice": 0.112,
+"retailPrice": 0.103488,
 "skuName": "D8ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.112
+"unitPrice": 0.103488
 },
 "DZH318XZR5CF/00N9|a8c0068d-cda4-569a-b92e-eca6bfc3fb8a|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D48ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series",
-"retailPrice": 0.6716,
+"retailPrice": 0.620558,
 "skuName": "D48ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.6716
+"unitPrice": 0.620558
 },
 "DZH318XZR5CF/00NB|358b12bb-efe4-5a2e-91e0-a95a29277818|Consumption|": {
 "armRegionName": "westeurope",
@@ -1283,28 +1283,28 @@
 "armRegionName": "westeurope",
 "meterName": "D16ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series",
-"retailPrice": 0.2238,
+"retailPrice": 0.206791,
 "skuName": "D16ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.2238
+"unitPrice": 0.206791
 },
 "DZH318XZR5CF/00PF|2d02b3c4-be1f-524f-bcd9-3a6cb75a7ae3|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D4ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series",
-"retailPrice": 0.056,
+"retailPrice": 0.051744,
 "skuName": "D4ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.056
+"unitPrice": 0.051744
 },
 "DZH318XZR5CF/00PG|8d596a22-a1da-5359-989d-a258a2050b93|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D64ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series",
-"retailPrice": 0.8954,
+"retailPrice": 0.82735,
 "skuName": "D64ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.8954
+"unitPrice": 0.82735
 },
 "DZH318XZR5CF/00QN|7c139ae3-e85e-5c5e-8a9a-6038afa95982|Consumption|": {
 "armRegionName": "westeurope",
@@ -1320,28 +1320,28 @@
 "armRegionName": "westeurope",
 "meterName": "D128ps v7 Spot",
 "productName": "Virtual Machines Dpsv7 Series",
-"retailPrice": 1.7908,
+"retailPrice": 1.654699,
 "skuName": "D128ps v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.7908
+"unitPrice": 1.654699
 },
 "DZH318XZR5CH/010Q|db90b4cb-ff21-5100-9386-1633c235dcf6|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D128pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series Windows",
-"retailPrice": 2.7634,
+"retailPrice": 2.553382,
 "skuName": "D128pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.7634
+"unitPrice": 2.553382
 },
 "DZH318XZR5CH/0115|3fe89ae6-d3af-5569-8f61-e4e020bfc1f1|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D2pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series Windows",
-"retailPrice": 0.0432,
+"retailPrice": 0.039917,
 "skuName": "D2pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0432
+"unitPrice": 0.039917
 },
 "DZH318XZR5CH/0116|8c7ed8a2-f038-577d-a7ff-41dc9c4353d7|Consumption|": {
 "armRegionName": "westeurope",
@@ -1356,19 +1356,19 @@
 "armRegionName": "westeurope",
 "meterName": "D96pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series Windows",
-"retailPrice": 2.0726,
+"retailPrice": 1.915082,
 "skuName": "D96pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.0726
+"unitPrice": 1.915082
 },
 "DZH318XZR5CH/0118|c93aaf2c-7c89-53b8-8e4d-b7a2a6711774|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D1pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series Windows",
-"retailPrice": 0.0216,
+"retailPrice": 0.019958,
 "skuName": "D1pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0216
+"unitPrice": 0.019958
 },
 "DZH318XZR5CH/011G|8d362724-09d6-5d91-9b1d-1a525ad55f0d|Consumption|": {
 "armRegionName": "westeurope",
@@ -1392,19 +1392,19 @@
 "armRegionName": "westeurope",
 "meterName": "D32pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series Windows",
-"retailPrice": 0.6908,
+"retailPrice": 0.638299,
 "skuName": "D32pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.6908
+"unitPrice": 0.638299
 },
 "DZH318XZR5CH/011V|5a9d74d9-3ce1-543c-9622-f4a330779e31|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D48pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series Windows",
-"retailPrice": 1.0364,
+"retailPrice": 0.957634,
 "skuName": "D48pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.0364
+"unitPrice": 0.957634
 },
 "DZH318XZR5CH/014R|205aec1e-53b5-566e-a1cd-2f876cc80cbb|Consumption|": {
 "armRegionName": "westeurope",
@@ -1455,19 +1455,19 @@
 "armRegionName": "westeurope",
 "meterName": "D4pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series Windows",
-"retailPrice": 0.0864,
+"retailPrice": 0.079834,
 "skuName": "D4pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0864
+"unitPrice": 0.079834
 },
 "DZH318XZR5CH/015L|66124681-8f61-53c1-85f6-dd9aaf827ff5|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D16pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series Windows",
-"retailPrice": 0.3454,
+"retailPrice": 0.31915,
 "skuName": "D16pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.3454
+"unitPrice": 0.31915
 },
 "DZH318XZR5CH/015M|9c2e244b-426e-5fa1-918d-7c4e193bb3a4|Consumption|": {
 "armRegionName": "westeurope",
@@ -1491,10 +1491,10 @@
 "armRegionName": "westeurope",
 "meterName": "D8pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series Windows",
-"retailPrice": 0.1728,
+"retailPrice": 0.159667,
 "skuName": "D8pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.1728
+"unitPrice": 0.159667
 },
 "DZH318XZR5CH/016F|cb7a1008-982a-550d-8e72-48bd43ef7ff1|Consumption|": {
 "armRegionName": "westeurope",
@@ -1529,10 +1529,10 @@
 "armRegionName": "westeurope",
 "meterName": "D4pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series",
-"retailPrice": 0.0496,
+"retailPrice": 0.04583,
 "skuName": "D4pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0496
+"unitPrice": 0.04583
 },
 "DZH318XZR5CJ/00Q6|5f9233c8-9e8c-5ea4-b343-2a47159f51de|Consumption|": {
 "armRegionName": "westeurope",
@@ -1578,37 +1578,37 @@
 "armRegionName": "westeurope",
 "meterName": "D1pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series",
-"retailPrice": 0.01238,
+"retailPrice": 0.011439,
 "skuName": "D1pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.01238
+"unitPrice": 0.011439
 },
 "DZH318XZR5CJ/00QR|e29af409-d4f6-5d50-84c0-de623d59f2bd|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D8pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series",
-"retailPrice": 0.0992,
+"retailPrice": 0.091661,
 "skuName": "D8pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0992
+"unitPrice": 0.091661
 },
 "DZH318XZR5CJ/00QX|79a15357-b4a3-57f4-a7e0-adb58e0f094a|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D96pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series",
-"retailPrice": 1.1894,
+"retailPrice": 1.099006,
 "skuName": "D96pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.1894
+"unitPrice": 1.099006
 },
 "DZH318XZR5CJ/00R0|682de236-71e6-5aa2-b2d9-15d540e3d03d|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D48pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series",
-"retailPrice": 0.5948,
+"retailPrice": 0.549595,
 "skuName": "D48pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.5948
+"unitPrice": 0.549595
 },
 "DZH318XZR5CJ/00R1|4d9a4d2a-cc78-5b2d-867c-d99a4c11a067|Consumption|": {
 "armRegionName": "westeurope",
@@ -1624,10 +1624,10 @@
 "armRegionName": "westeurope",
 "meterName": "D128pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series",
-"retailPrice": 1.5858,
+"retailPrice": 1.465279,
 "skuName": "D128pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.5858
+"unitPrice": 1.465279
 },
 "DZH318XZR5CJ/00RK|43e1d3c5-4e3d-5c02-bbc5-4aac2aa25a2a|Consumption|": {
 "armRegionName": "westeurope",
@@ -1643,10 +1643,10 @@
 "armRegionName": "westeurope",
 "meterName": "D2pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series",
-"retailPrice": 0.0248,
+"retailPrice": 0.022915,
 "skuName": "D2pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0248
+"unitPrice": 0.022915
 },
 "DZH318XZR5CJ/00RP|215152d5-c55c-547b-89bd-cca560c024b2|Consumption|": {
 "armRegionName": "westeurope",
@@ -1672,10 +1672,10 @@
 "armRegionName": "westeurope",
 "meterName": "D16pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series",
-"retailPrice": 0.1982,
+"retailPrice": 0.183137,
 "skuName": "D16pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.1982
+"unitPrice": 0.183137
 },
 "DZH318XZR5CJ/00VV|5700c73a-4d87-5071-b0f3-68f05b54a7ae|Consumption|": {
 "armRegionName": "westeurope",
@@ -1690,10 +1690,10 @@
 "armRegionName": "westeurope",
 "meterName": "D32pls v7 Spot",
 "productName": "Virtual Machines Dplsv7 Series",
-"retailPrice": 0.3964,
+"retailPrice": 0.366274,
 "skuName": "D32pls v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.3964
+"unitPrice": 0.366274
 },
 "DZH318XZR5CL/000K|daad416f-e539-59da-8985-622c6ccd73b6|Consumption|": {
 "armRegionName": "westeurope",
@@ -2069,19 +2069,19 @@
 "armRegionName": "westeurope",
 "meterName": "E1pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series",
-"retailPrice": 0.0266,
+"retailPrice": 0.024578,
 "skuName": "E1pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0266
+"unitPrice": 0.024578
 },
 "DZH318XZR5D5/0009|d13f69eb-1c0e-5040-a332-228a3f8c4923|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E32pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series",
-"retailPrice": 0.8536,
+"retailPrice": 0.788726,
 "skuName": "E32pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.8536
+"unitPrice": 0.788726
 },
 "DZH318XZR5D5/000K|d72885ce-397d-5d1b-8e3f-46f9bc3fe63f|Consumption|": {
 "armRegionName": "westeurope",
@@ -2117,28 +2117,28 @@
 "armRegionName": "westeurope",
 "meterName": "E4pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series",
-"retailPrice": 0.1066,
+"retailPrice": 0.098498,
 "skuName": "E4pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.1066
+"unitPrice": 0.098498
 },
 "DZH318XZR5D5/001L|b8cb4e00-4080-52da-b471-1e4e6662f3b2|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E8pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series",
-"retailPrice": 0.2134,
+"retailPrice": 0.197182,
 "skuName": "E8pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.2134
+"unitPrice": 0.197182
 },
 "DZH318XZR5D5/001R|aa9464c8-dd92-5dcb-bce9-d7bc8e8ea065|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E96pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series",
-"retailPrice": 2.5606,
+"retailPrice": 2.365994,
 "skuName": "E96pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.5606
+"unitPrice": 2.365994
 },
 "DZH318XZR5D5/004D|467d719c-e143-5aad-bd7a-7abfec3dbdd0|Consumption|": {
 "armRegionName": "westeurope",
@@ -2174,19 +2174,19 @@
 "armRegionName": "westeurope",
 "meterName": "E64pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series",
-"retailPrice": 1.707,
+"retailPrice": 1.577268,
 "skuName": "E64pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.707
+"unitPrice": 1.577268
 },
 "DZH318XZR5D5/006G|0dd58276-feac-5f68-bf86-903b92e0d3d3|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E128pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series",
-"retailPrice": 3.414,
+"retailPrice": 3.154536,
 "skuName": "E128pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.414
+"unitPrice": 3.154536
 },
 "DZH318XZR5D5/006H|0a8df48a-ad79-5b39-803c-b26ac30da633|Consumption|": {
 "armRegionName": "westeurope",
@@ -2202,10 +2202,10 @@
 "armRegionName": "westeurope",
 "meterName": "E16pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series",
-"retailPrice": 0.4268,
+"retailPrice": 0.394363,
 "skuName": "E16pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.4268
+"unitPrice": 0.394363
 },
 "DZH318XZR5D5/007F|9292d5ef-833c-5c19-9fd4-235ee347e1c1|Consumption|": {
 "armRegionName": "westeurope",
@@ -2221,19 +2221,19 @@
 "armRegionName": "westeurope",
 "meterName": "E48pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series",
-"retailPrice": 1.2802,
+"retailPrice": 1.182905,
 "skuName": "E48pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.2802
+"unitPrice": 1.182905
 },
 "DZH318XZR5D5/00F7|bb138d52-0771-54e8-bbbb-cad7d04d4614|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E2pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series",
-"retailPrice": 0.0534,
+"retailPrice": 0.049342,
 "skuName": "E2pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0534
+"unitPrice": 0.049342
 },
 "DZH318XZR5D5/00FT|91731586-a66b-5d9e-a377-01fa73cb1753|Consumption|": {
 "armRegionName": "westeurope",
@@ -2295,28 +2295,28 @@
 "armRegionName": "westeurope",
 "meterName": "E128pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series Windows",
-"retailPrice": 4.5916,
+"retailPrice": 4.242638,
 "skuName": "E128pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 4.5916
+"unitPrice": 4.242638
 },
 "DZH318XZR5D6/006Q|ea5ebdfd-ef37-53b8-a9ff-b66b690dec24|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E1pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series Windows",
-"retailPrice": 0.0358,
+"retailPrice": 0.033079,
 "skuName": "E1pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0358
+"unitPrice": 0.033079
 },
 "DZH318XZR5D6/006W|33a0d569-01d9-5449-9102-ad9c3b398a3e|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E32pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series Windows",
-"retailPrice": 1.148,
+"retailPrice": 1.060752,
 "skuName": "E32pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.148
+"unitPrice": 1.060752
 },
 "DZH318XZR5D6/006Z|65afc716-b694-529e-bdbf-0d1474517bf0|Consumption|": {
 "armRegionName": "westeurope",
@@ -2331,19 +2331,19 @@
 "armRegionName": "westeurope",
 "meterName": "E48pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series Windows",
-"retailPrice": 1.7218,
+"retailPrice": 1.590943,
 "skuName": "E48pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.7218
+"unitPrice": 1.590943
 },
 "DZH318XZR5D6/0075|70c2f942-f206-5b59-a0e7-e0be7b07dfbd|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E2pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series Windows",
-"retailPrice": 0.0718,
+"retailPrice": 0.066343,
 "skuName": "E2pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0718
+"unitPrice": 0.066343
 },
 "DZH318XZR5D6/0079|130e81f8-70f2-5ecd-9ed1-2493374dd6bf|Consumption|": {
 "armRegionName": "westeurope",
@@ -2358,19 +2358,19 @@
 "armRegionName": "westeurope",
 "meterName": "E4pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series Windows",
-"retailPrice": 0.1434,
+"retailPrice": 0.132502,
 "skuName": "E4pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.1434
+"unitPrice": 0.132502
 },
 "DZH318XZR5D6/007M|e1a019ce-fff6-5497-9a63-6b8195822111|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E16pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series Windows",
-"retailPrice": 0.574,
+"retailPrice": 0.530376,
 "skuName": "E16pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.574
+"unitPrice": 0.530376
 },
 "DZH318XZR5D6/007R|5a953cbf-5692-5190-87dc-6115c8c66bc6|Consumption|": {
 "armRegionName": "westeurope",
@@ -2403,28 +2403,28 @@
 "armRegionName": "westeurope",
 "meterName": "E8pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series Windows",
-"retailPrice": 0.287,
+"retailPrice": 0.265188,
 "skuName": "E8pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.287
+"unitPrice": 0.265188
 },
 "DZH318XZR5D6/009M|44c5906a-382d-59a7-a340-a6af134ad96a|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E64pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series Windows",
-"retailPrice": 2.2958,
+"retailPrice": 2.121319,
 "skuName": "E64pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.2958
+"unitPrice": 2.121319
 },
 "DZH318XZR5D6/00BQ|fab800fa-2086-51a2-8ac0-232824e0ab97|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E96pds v7 Spot",
 "productName": "Virtual Machines Epdsv7 Series Windows",
-"retailPrice": 3.4438,
+"retailPrice": 3.182071,
 "skuName": "E96pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.4438
+"unitPrice": 3.182071
 },
 "DZH318XZR5D6/00CL|b7bc40b8-493d-5439-a481-ab9c661aa21e|Consumption|": {
 "armRegionName": "westeurope",
@@ -2466,28 +2466,28 @@
 "armRegionName": "westeurope",
 "meterName": "D96pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series Windows",
-"retailPrice": 2.8924,
+"retailPrice": 2.672578,
 "skuName": "D96pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.8924
+"unitPrice": 2.672578
 },
 "DZH318XZR5D7/015K|1994727d-0e1e-51b8-81e1-de053148a735|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D2pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series Windows",
-"retailPrice": 0.0602,
+"retailPrice": 0.055625,
 "skuName": "D2pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0602
+"unitPrice": 0.055625
 },
 "DZH318XZR5D7/015L|c4ac22cf-c1fe-5ecc-a3ea-3f8a390b1a30|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D1pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series Windows",
-"retailPrice": 0.0302,
+"retailPrice": 0.027905,
 "skuName": "D1pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0302
+"unitPrice": 0.027905
 },
 "DZH318XZR5D7/015N|9c689b4d-9558-59e0-9fe9-5b70ff162c18|Consumption|": {
 "armRegionName": "westeurope",
@@ -2502,10 +2502,10 @@
 "armRegionName": "westeurope",
 "meterName": "D128pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series Windows",
-"retailPrice": 3.8566,
+"retailPrice": 3.563498,
 "skuName": "D128pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.8566
+"unitPrice": 3.563498
 },
 "DZH318XZR5D7/015Q|03e3bfc6-20f2-50fc-bc8a-50016b3c0bd5|Consumption|": {
 "armRegionName": "westeurope",
@@ -2520,10 +2520,10 @@
 "armRegionName": "westeurope",
 "meterName": "D48pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series Windows",
-"retailPrice": 1.4462,
+"retailPrice": 1.336289,
 "skuName": "D48pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.4462
+"unitPrice": 1.336289
 },
 "DZH318XZR5D7/015V|93c168a3-ed79-5185-acba-07803b38556f|Consumption|": {
 "armRegionName": "westeurope",
@@ -2547,10 +2547,10 @@
 "armRegionName": "westeurope",
 "meterName": "D4pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series Windows",
-"retailPrice": 0.1206,
+"retailPrice": 0.111434,
 "skuName": "D4pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.1206
+"unitPrice": 0.111434
 },
 "DZH318XZR5D7/0166|6ee39e72-b076-503c-877e-87c0b717499d|Consumption|": {
 "armRegionName": "westeurope",
@@ -2565,19 +2565,19 @@
 "armRegionName": "westeurope",
 "meterName": "D16pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series Windows",
-"retailPrice": 0.482,
+"retailPrice": 0.445368,
 "skuName": "D16pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.482
+"unitPrice": 0.445368
 },
 "DZH318XZR5D7/0168|07992891-2eb4-50e1-9a95-da40586c1142|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D8pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series Windows",
-"retailPrice": 0.241,
+"retailPrice": 0.222684,
 "skuName": "D8pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.241
+"unitPrice": 0.222684
 },
 "DZH318XZR5D7/016G|025abba1-922e-5c03-89ee-8ac5316dffc8|Consumption|": {
 "armRegionName": "westeurope",
@@ -2592,19 +2592,19 @@
 "armRegionName": "westeurope",
 "meterName": "D32pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series Windows",
-"retailPrice": 0.9642,
+"retailPrice": 0.890921,
 "skuName": "D32pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.9642
+"unitPrice": 0.890921
 },
 "DZH318XZR5D7/016J|318b882a-fe3c-55be-8f82-8649c83f7bb2|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D64pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series Windows",
-"retailPrice": 1.9282,
+"retailPrice": 1.781657,
 "skuName": "D64pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.9282
+"unitPrice": 1.781657
 },
 "DZH318XZR5D7/016K|08c3abfa-9362-5c55-b19d-ad7294ca263c|Consumption|": {
 "armRegionName": "westeurope",
@@ -2639,28 +2639,28 @@
 "armRegionName": "westeurope",
 "meterName": "D48pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series",
-"retailPrice": 1.0046,
+"retailPrice": 0.92825,
 "skuName": "D48pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.0046
+"unitPrice": 0.92825
 },
 "DZH318XZR5D8/00HD|04d32b0a-2124-51da-a30d-538fb0c74443|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D128pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series",
-"retailPrice": 2.679,
+"retailPrice": 2.475396,
 "skuName": "D128pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.679
+"unitPrice": 2.475396
 },
 "DZH318XZR5D8/00HG|7bf005b3-e543-50f9-822e-27643a134aaa|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D4pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series",
-"retailPrice": 0.0838,
+"retailPrice": 0.077431,
 "skuName": "D4pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0838
+"unitPrice": 0.077431
 },
 "DZH318XZR5D8/00HW|c5f7e6c4-bf5d-5705-994a-c62aa82df4c2|Consumption|": {
 "armRegionName": "westeurope",
@@ -2686,10 +2686,10 @@
 "armRegionName": "westeurope",
 "meterName": "D16pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series",
-"retailPrice": 0.3348,
+"retailPrice": 0.309355,
 "skuName": "D16pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.3348
+"unitPrice": 0.309355
 },
 "DZH318XZR5D8/00J7|981a5915-3b85-5b32-8df6-9f73332dd4bb|Consumption|": {
 "armRegionName": "westeurope",
@@ -2705,10 +2705,10 @@
 "armRegionName": "westeurope",
 "meterName": "D64pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series",
-"retailPrice": 1.3394,
+"retailPrice": 1.237606,
 "skuName": "D64pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.3394
+"unitPrice": 1.237606
 },
 "DZH318XZR5D8/00JW|a8433fd1-2f90-5606-9e68-2c5ab15bc198|Consumption|": {
 "armRegionName": "westeurope",
@@ -2734,10 +2734,10 @@
 "armRegionName": "westeurope",
 "meterName": "D8pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series",
-"retailPrice": 0.1674,
+"retailPrice": 0.154678,
 "skuName": "D8pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.1674
+"unitPrice": 0.154678
 },
 "DZH318XZR5D8/00K5|04f22e76-eea9-59af-81d2-b58a3962d4eb|Consumption|": {
 "armRegionName": "westeurope",
@@ -2773,37 +2773,37 @@
 "armRegionName": "westeurope",
 "meterName": "D2pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series",
-"retailPrice": 0.0418,
+"retailPrice": 0.038623,
 "skuName": "D2pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0418
+"unitPrice": 0.038623
 },
 "DZH318XZR5D8/00KT|d143e9a2-7138-5340-bdd6-310796fb08c2|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D96pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series",
-"retailPrice": 2.0092,
+"retailPrice": 1.856501,
 "skuName": "D96pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.0092
+"unitPrice": 1.856501
 },
 "DZH318XZR5D8/00LR|e8373748-6472-5b6c-bf83-209df1e0fc82|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D32pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series",
-"retailPrice": 0.6698,
+"retailPrice": 0.618895,
 "skuName": "D32pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.6698
+"unitPrice": 0.618895
 },
 "DZH318XZR5D8/00NM|7e6fb7e0-eb86-55e9-93df-503e98737871|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D1pds v7 Spot",
 "productName": "Virtual Machines Dpdsv7 Series",
-"retailPrice": 0.021,
+"retailPrice": 0.019404,
 "skuName": "D1pds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.021
+"unitPrice": 0.019404
 },
 "DZH318XZR848/00D3|2c203f47-9097-511c-a4fe-e9cba941cec4|Consumption|": {
 "armRegionName": "westeurope",
@@ -2827,10 +2827,10 @@
 "armRegionName": "westeurope",
 "meterName": "D16plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series Windows",
-"retailPrice": 0.4318,
+"retailPrice": 0.398983,
 "skuName": "D16plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.4318
+"unitPrice": 0.398983
 },
 "DZH318XZR848/00DF|dd1c5913-924a-585a-a384-233bfafd6523|Consumption|": {
 "armRegionName": "westeurope",
@@ -2899,46 +2899,46 @@
 "armRegionName": "westeurope",
 "meterName": "D1plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series Windows",
-"retailPrice": 0.027,
+"retailPrice": 0.024948,
 "skuName": "D1plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.027
+"unitPrice": 0.024948
 },
 "DZH318XZR848/00F7|9acc6c38-30bd-5e38-88a1-f033208b0b75|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D128plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series Windows",
-"retailPrice": 3.4538,
+"retailPrice": 3.191311,
 "skuName": "D128plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.4538
+"unitPrice": 3.191311
 },
 "DZH318XZR848/00FB|4a6338d4-3370-50e2-92a6-6e96b4b92753|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D2plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series Windows",
-"retailPrice": 0.054,
+"retailPrice": 0.049896,
 "skuName": "D2plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.054
+"unitPrice": 0.049896
 },
 "DZH318XZR848/00FL|2a45114b-2720-5147-b95c-24bf5bef6151|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D8plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series Windows",
-"retailPrice": 0.2158,
+"retailPrice": 0.199399,
 "skuName": "D8plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.2158
+"unitPrice": 0.199399
 },
 "DZH318XZR848/00FM|b9efb000-71eb-58bd-a27a-6a57e1db69e7|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D4plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series Windows",
-"retailPrice": 0.108,
+"retailPrice": 0.099792,
 "skuName": "D4plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.108
+"unitPrice": 0.099792
 },
 "DZH318XZR848/00GN|5c6d89cb-b963-5de6-a0c1-84960893051f|Consumption|": {
 "armRegionName": "westeurope",
@@ -2971,28 +2971,28 @@
 "armRegionName": "westeurope",
 "meterName": "D32plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series Windows",
-"retailPrice": 0.8634,
+"retailPrice": 0.797782,
 "skuName": "D32plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.8634
+"unitPrice": 0.797782
 },
 "DZH318XZR848/00N4|a780b0a7-255f-5c99-a259-053992a43a3e|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D96plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series Windows",
-"retailPrice": 2.5904,
+"retailPrice": 2.39353,
 "skuName": "D96plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.5904
+"unitPrice": 2.39353
 },
 "DZH318XZR84B/00M5|d50b7254-5b15-5cdb-957e-77ae21147fa2|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D96plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series",
-"retailPrice": 1.7072,
+"retailPrice": 1.577453,
 "skuName": "D96plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.7072
+"unitPrice": 1.577453
 },
 "DZH318XZR84B/00PQ|e20b29d0-8dcc-5e84-a901-34e551286221|Consumption|": {
 "armRegionName": "westeurope",
@@ -3037,10 +3037,10 @@
 "armRegionName": "westeurope",
 "meterName": "D1plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series",
-"retailPrice": 0.01778,
+"retailPrice": 0.016429,
 "skuName": "D1plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.01778
+"unitPrice": 0.016429
 },
 "DZH318XZR84B/0127|31f84a38-bf42-5255-9fa8-d5301bcc5c1f|Consumption|": {
 "armRegionName": "westeurope",
@@ -3056,10 +3056,10 @@
 "armRegionName": "westeurope",
 "meterName": "D4plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series",
-"retailPrice": 0.0712,
+"retailPrice": 0.065789,
 "skuName": "D4plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0712
+"unitPrice": 0.065789
 },
 "DZH318XZR84B/012C|f1b583c6-ab46-56ed-a085-812adc8f543c|Consumption|": {
 "armRegionName": "westeurope",
@@ -3075,10 +3075,10 @@
 "armRegionName": "westeurope",
 "meterName": "D32plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series",
-"retailPrice": 0.569,
+"retailPrice": 0.525756,
 "skuName": "D32plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.569
+"unitPrice": 0.525756
 },
 "DZH318XZR84B/012W|18fc40bb-dbb5-50fa-8f17-86d8dc4bc665|Consumption|": {
 "armRegionName": "westeurope",
@@ -3094,19 +3094,19 @@
 "armRegionName": "westeurope",
 "meterName": "D128plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series",
-"retailPrice": 2.2762,
+"retailPrice": 2.103209,
 "skuName": "D128plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.2762
+"unitPrice": 2.103209
 },
 "DZH318XZR84B/0138|15557c97-3649-503c-ace3-1890a29ecfca|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D16plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series",
-"retailPrice": 0.2846,
+"retailPrice": 0.26297,
 "skuName": "D16plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.2846
+"unitPrice": 0.26297
 },
 "DZH318XZR84B/013G|321093df-c676-5d3f-8174-ecc03ac482c1|Consumption|": {
 "armRegionName": "westeurope",
@@ -3142,10 +3142,10 @@
 "armRegionName": "westeurope",
 "meterName": "D8plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series",
-"retailPrice": 0.1422,
+"retailPrice": 0.131393,
 "skuName": "D8plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.1422
+"unitPrice": 0.131393
 },
 "DZH318XZR84B/013X|852b3e1f-13a6-5466-8675-6cd3552820f0|Consumption|": {
 "armRegionName": "westeurope",
@@ -3160,10 +3160,10 @@
 "armRegionName": "westeurope",
 "meterName": "D2plds v7 Spot",
 "productName": "Virtual Machines Dpldsv7 Series",
-"retailPrice": 0.0356,
+"retailPrice": 0.032894,
 "skuName": "D2plds v7 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0356
+"unitPrice": 0.032894
 },
 "DZH318XZR84B/014B|71b02d93-392b-5170-9764-1a76a8b1ff5c|Consumption|": {
 "armRegionName": "westeurope",
@@ -8536,10 +8536,10 @@
 "armRegionName": "westeurope",
 "meterName": "L80s v3 Spot",
 "productName": "Virtual Machines Lsv3 Series",
-"retailPrice": 1.61408,
+"retailPrice": 1.537536,
 "skuName": "Standard_L80s_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.61408
+"unitPrice": 1.537536
 },
 "DZH318Z08NR7/004L|1f059a27-5cca-5eb2-bd58-f52289ed9816|Consumption|": {
 "armRegionName": "westeurope",
@@ -8555,10 +8555,10 @@
 "armRegionName": "westeurope",
 "meterName": "L64s v3 Spot",
 "productName": "Virtual Machines Lsv3 Series",
-"retailPrice": 1.291264,
+"retailPrice": 1.230029,
 "skuName": "Standard_L64s_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.291264
+"unitPrice": 1.230029
 },
 "DZH318Z08NR7/004T|ce33bf6d-b540-5420-b79d-af87df7aada3|Consumption|": {
 "armRegionName": "westeurope",
@@ -8602,10 +8602,10 @@
 "armRegionName": "westeurope",
 "meterName": "L48s v3 Spot",
 "productName": "Virtual Machines Lsv3 Series",
-"retailPrice": 0.968448,
+"retailPrice": 0.922522,
 "skuName": "Standard_L48s_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.968448
+"unitPrice": 0.922522
 },
 "DZH318Z08NR7/005S|ac54a2a1-23f8-5272-9400-d3a7359836d9|Consumption|": {
 "armRegionName": "westeurope",
@@ -8630,10 +8630,10 @@
 "armRegionName": "westeurope",
 "meterName": "L32s v3 Spot",
 "productName": "Virtual Machines Lsv3 Series",
-"retailPrice": 0.645632,
+"retailPrice": 0.615014,
 "skuName": "Standard_L32s_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.645632
+"unitPrice": 0.615014
 },
 "DZH318Z08NR7/006L|679ffb84-952f-573f-9433-621878a614ea|Consumption|": {
 "armRegionName": "westeurope",
@@ -8649,10 +8649,10 @@
 "armRegionName": "westeurope",
 "meterName": "L16s v3 Spot",
 "productName": "Virtual Machines Lsv3 Series",
-"retailPrice": 0.322816,
+"retailPrice": 0.307507,
 "skuName": "Standard_L16s_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.322816
+"unitPrice": 0.307507
 },
 "DZH318Z08NR7/006X|12b03385-cdd5-567b-b6ce-474c7b466bb2|Consumption|": {
 "armRegionName": "westeurope",
@@ -8686,10 +8686,10 @@
 "armRegionName": "westeurope",
 "meterName": "L8s v3 Spot",
 "productName": "Virtual Machines Lsv3 Series",
-"retailPrice": 0.161408,
+"retailPrice": 0.153754,
 "skuName": "Standard_L8s_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.161408
+"unitPrice": 0.153754
 },
 "DZH318Z08NR8/003P|9fca7be1-64ac-5936-9b0b-53744850760d|Consumption|": {
 "armRegionName": "westeurope",
@@ -9484,10 +9484,10 @@
 "armRegionName": "westeurope",
 "meterName": "L80s v3 Spot",
 "productName": "Virtual Machines Lsv3 Series Windows",
-"retailPrice": 2.328,
+"retailPrice": 2.2176,
 "skuName": "Standard_L80s_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.328
+"unitPrice": 2.2176
 },
 "DZH318Z08NRP/0010|9a75f0a5-0e40-50b1-bc91-459306980ab8|Consumption|": {
 "armRegionName": "westeurope",
@@ -9538,19 +9538,19 @@
 "armRegionName": "westeurope",
 "meterName": "L48s v3 Spot",
 "productName": "Virtual Machines Lsv3 Series Windows",
-"retailPrice": 1.3968,
+"retailPrice": 1.33056,
 "skuName": "Standard_L48s_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.3968
+"unitPrice": 1.33056
 },
 "DZH318Z08NRP/001H|3eca0fcd-0b3b-5462-a317-d9ca2df8321a|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "L64s v3 Spot",
 "productName": "Virtual Machines Lsv3 Series Windows",
-"retailPrice": 1.8624,
+"retailPrice": 1.77408,
 "skuName": "Standard_L64s_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.8624
+"unitPrice": 1.77408
 },
 "DZH318Z08NRP/001J|d027469c-d8a0-5c46-943c-41d66e8d5e04|Consumption|": {
 "armRegionName": "westeurope",
@@ -9565,10 +9565,10 @@
 "armRegionName": "westeurope",
 "meterName": "L32s v3 Spot",
 "productName": "Virtual Machines Lsv3 Series Windows",
-"retailPrice": 0.9312,
+"retailPrice": 0.88704,
 "skuName": "Standard_L32s_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.9312
+"unitPrice": 0.88704
 },
 "DZH318Z08NRP/001T|a7c98381-ea55-505c-9f87-fade7f859262|Consumption|": {
 "armRegionName": "westeurope",
@@ -9619,19 +9619,19 @@
 "armRegionName": "westeurope",
 "meterName": "L16s v3 Spot",
 "productName": "Virtual Machines Lsv3 Series Windows",
-"retailPrice": 0.4656,
+"retailPrice": 0.44352,
 "skuName": "Standard_L16s_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.4656
+"unitPrice": 0.44352
 },
 "DZH318Z08NRP/0031|f8958f6a-4ac2-5375-93b3-03da4510d787|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "L8s v3 Spot",
 "productName": "Virtual Machines Lsv3 Series Windows",
-"retailPrice": 0.2328,
+"retailPrice": 0.22176,
 "skuName": "Standard_L8s_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.2328
+"unitPrice": 0.22176
 },
 "DZH318Z08Q74/0001|b0776130-9efb-5ddd-910c-90bd85abefd9|Consumption|": {
 "armRegionName": "westeurope",
@@ -36786,28 +36786,28 @@
 "armRegionName": "westeurope",
 "meterName": "HB120rs v2 Spot",
 "productName": "Virtual Machines HBSv2 Series Windows",
-"retailPrice": 2.57244,
+"retailPrice": 2.82948,
 "skuName": "HB120rs v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.57244
+"unitPrice": 2.82948
 },
 "DZH318Z0CGPN/002L|0690e052-a0e8-5f2f-8e52-2946c5fe4063|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "HB120-32rs v2 Spot",
 "productName": "Virtual Machines HBSv2 Series Windows",
-"retailPrice": 2.57244,
+"retailPrice": 2.82948,
 "skuName": "Standard_HB120-32rs_v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.57244
+"unitPrice": 2.82948
 },
 "DZH318Z0CGPN/002S|f32d826a-f502-55d5-bd7c-f33d9952730f|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "HB120-16rs v2 Spot",
 "productName": "Virtual Machines HBSv2 Series Windows",
-"retailPrice": 2.57244,
+"retailPrice": 2.82948,
 "skuName": "Standard_HB120-16rs_v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.57244
+"unitPrice": 2.82948
 },
 "DZH318Z0CGPN/004J|aafc3e83-7034-43ff-a5bd-a886e23ecf9c|Consumption|": {
 "armRegionName": "westeurope",
@@ -36858,10 +36858,10 @@
 "armRegionName": "westeurope",
 "meterName": "HB120-64rs v2 Spot",
 "productName": "Virtual Machines HBSv2 Series Windows",
-"retailPrice": 2.57244,
+"retailPrice": 2.82948,
 "skuName": "Standard_HB120-64rs_v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.57244
+"unitPrice": 2.82948
 },
 "DZH318Z0CGPN/0065|a51d9426-9a16-4311-a86a-9358b7878ed5|Consumption|": {
 "armRegionName": "westeurope",
@@ -36876,10 +36876,10 @@
 "armRegionName": "westeurope",
 "meterName": "HB120-96rs v2 Spot",
 "productName": "Virtual Machines HBSv2 Series Windows",
-"retailPrice": 2.57244,
+"retailPrice": 2.82948,
 "skuName": "Standard_HB120-96rs_v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.57244
+"unitPrice": 2.82948
 },
 "DZH318Z0CGPN/006Q|aafc3e83-7034-43ff-a5bd-a886e23ecf9c|Consumption|": {
 "armRegionName": "westeurope",
@@ -36949,19 +36949,19 @@
 "armRegionName": "westeurope",
 "meterName": "HB120rs v2 Spot",
 "productName": "Virtual Machines HBSv2 Series",
-"retailPrice": 1.180296,
+"retailPrice": 1.298232,
 "skuName": "HB120rs v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.180296
+"unitPrice": 1.298232
 },
 "DZH318Z0CGR8/00F2|269b8094-07cc-57b3-b3a2-d5ef71e0afe1|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "HB120-16rs v2 Spot",
 "productName": "Virtual Machines HBSv2 Series",
-"retailPrice": 1.180296,
+"retailPrice": 1.298232,
 "skuName": "Standard_HB120-16rs_v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.180296
+"unitPrice": 1.298232
 },
 "DZH318Z0CGR8/00F4|06ccc665-c195-4b78-a4c2-a5d16b9c4768|Consumption|": {
 "armRegionName": "westeurope",
@@ -36996,10 +36996,10 @@
 "armRegionName": "westeurope",
 "meterName": "HB120-32rs v2 Spot",
 "productName": "Virtual Machines HBSv2 Series",
-"retailPrice": 1.180296,
+"retailPrice": 1.298232,
 "skuName": "Standard_HB120-32rs_v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.180296
+"unitPrice": 1.298232
 },
 "DZH318Z0CGR8/00FM|06ccc665-c195-4b78-a4c2-a5d16b9c4768|Consumption|": {
 "armRegionName": "westeurope",
@@ -37014,10 +37014,10 @@
 "armRegionName": "westeurope",
 "meterName": "HB120-64rs v2 Spot",
 "productName": "Virtual Machines HBSv2 Series",
-"retailPrice": 1.180296,
+"retailPrice": 1.298232,
 "skuName": "Standard_HB120-64rs_v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.180296
+"unitPrice": 1.298232
 },
 "DZH318Z0CGR8/00FV|06ccc665-c195-4b78-a4c2-a5d16b9c4768|Consumption|": {
 "armRegionName": "westeurope",
@@ -37061,10 +37061,10 @@
 "armRegionName": "westeurope",
 "meterName": "HB120-96rs v2 Spot",
 "productName": "Virtual Machines HBSv2 Series",
-"retailPrice": 1.180296,
+"retailPrice": 1.298232,
 "skuName": "Standard_HB120-96rs_v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.180296
+"unitPrice": 1.298232
 },
 "DZH318Z0CHCB/000D|7a05ebf4-c861-5918-911e-19b9beb9ffbe|Consumption|": {
 "armRegionName": "westeurope",
@@ -44299,19 +44299,19 @@
 "armRegionName": "westeurope",
 "meterName": "NC16asT4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series",
-"retailPrice": 0.735945,
+"retailPrice": 0.809389,
 "skuName": "NC16asT4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.735945
+"unitPrice": 0.809389
 },
 "DZH318Z0DF49/0020|9ba0aa23-0d28-5821-a642-33f5e3d2e8a5|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "NC8as T4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series",
-"retailPrice": 0.45966,
+"retailPrice": 0.505626,
 "skuName": "NC8as T4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.45966
+"unitPrice": 0.505626
 },
 "DZH318Z0DF49/0022|0281ea68-fb16-5316-91df-2475bbe58f1e|Consumption|": {
 "armRegionName": "westeurope",
@@ -44336,10 +44336,10 @@
 "armRegionName": "westeurope",
 "meterName": "NC64asT4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series",
-"retailPrice": 2.66016,
+"retailPrice": 2.926176,
 "skuName": "NC64asT4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.66016
+"unitPrice": 2.926176
 },
 "DZH318Z0DF49/002J|7bbf4f40-9d75-531c-b1a5-9db8a173294f|Consumption|": {
 "armRegionName": "westeurope",
@@ -44374,10 +44374,10 @@
 "armRegionName": "westeurope",
 "meterName": "NC4as T4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series",
-"retailPrice": 0.321762,
+"retailPrice": 0.353938,
 "skuName": "NC4as T4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.321762
+"unitPrice": 0.353938
 },
 "DZH318Z0DF49/003F|1324ef78-c1f6-5ec5-ba2d-87c0ae96d96a|Consumption|": {
 "armRegionName": "westeurope",
@@ -44392,37 +44392,37 @@
 "armRegionName": "westeurope",
 "meterName": "NC8as T4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series Windows",
-"retailPrice": 0.639612,
+"retailPrice": 0.703573,
 "skuName": "NC8as T4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.639612
+"unitPrice": 0.703573
 },
 "DZH318Z0DF4B/000J|750b7dfe-d54e-58e9-9717-760f36f972d8|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "NC4as T4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series Windows",
-"retailPrice": 0.411738,
+"retailPrice": 0.452828,
 "skuName": "NC4as T4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.411738
+"unitPrice": 0.452828
 },
 "DZH318Z0DF4B/000N|d227325f-13a5-5168-b0ba-a7eee219a397|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "NC64asT4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series Windows",
-"retailPrice": 4.099776,
+"retailPrice": 4.508915,
 "skuName": "NC64asT4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 4.099776
+"unitPrice": 4.508915
 },
 "DZH318Z0DF4B/000Z|ab7fcf29-c60d-5f99-8d45-d1bcae7c6bc0|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "NC16asT4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series Windows",
-"retailPrice": 1.095849,
+"retailPrice": 1.20521,
 "skuName": "NC16asT4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.095849
+"unitPrice": 1.20521
 },
 "DZH318Z0DF4B/001D|7898f147-daff-5454-94d0-40463dd51dab|Consumption|": {
 "armRegionName": "westeurope",
@@ -49072,19 +49072,19 @@
 "armRegionName": "westeurope",
 "meterName": "NC40adsH100v5 Spot",
 "productName": "Virtual Machines NCadsH100v5 Series Windows",
-"retailPrice": 4.426968,
+"retailPrice": 3.984708,
 "skuName": "NC40adsH100v5 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 4.426968
+"unitPrice": 3.984708
 },
 "DZH318Z0F8W1/0003|cbb4e9ea-8b02-5074-b7f8-60b795c22013|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "NC80adisH100v5 Spot",
 "productName": "Virtual Machines NCadsH100v5 Series Windows",
-"retailPrice": 8.853936,
+"retailPrice": 7.969416,
 "skuName": "NC80adisH100v5 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 8.853936
+"unitPrice": 7.969416
 },
 "DZH318Z0F8W1/0007|c0a832f2-c302-5edc-b23a-6edb4d8458d4|Consumption|": {
 "armRegionName": "westeurope",
@@ -49137,19 +49137,19 @@
 "armRegionName": "westeurope",
 "meterName": "NC40adsH100v5 Spot",
 "productName": "Virtual Machines NCadsH100v5 Series",
-"retailPrice": 3.681032,
+"retailPrice": 3.313292,
 "skuName": "NC40adsH100v5 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.681032
+"unitPrice": 3.313292
 },
 "DZH318Z0F8W2/0005|7da5a425-8fb5-5813-b617-20051326e4a4|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "NC80adisH100v5 Spot",
 "productName": "Virtual Machines NCadsH100v5 Series",
-"retailPrice": 7.362064,
+"retailPrice": 6.626584,
 "skuName": "NC80adisH100v5 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 7.362064
+"unitPrice": 6.626584
 },
 "DZH318Z0F8W2/0007|f733d0f6-1c23-53c0-9bb2-c5c16b8053c1|Consumption|": {
 "armRegionName": "westeurope",
@@ -49490,10 +49490,10 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M416s_9_v3 Spot",
 "productName": "Virtual Machines Msv3 High Memory Series Windows",
-"retailPrice": 23.77762,
+"retailPrice": 21.970521,
 "skuName": "Standard_M416s_9_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 23.77762
+"unitPrice": 21.970521
 },
 "DZH318Z0FD25/050P|4d3aff2a-68c1-539d-9f85-5639f4dabd5b|Consumption|": {
 "armRegionName": "westeurope",
@@ -49822,10 +49822,10 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M416s_9_v3 Spot",
 "productName": "Virtual Machines Msv3 High Memory Series Linux",
-"retailPrice": 19.95042,
+"retailPrice": 18.434188,
 "skuName": "Standard_M416s_9_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 19.95042
+"unitPrice": 18.434188
 },
 "DZH318Z0FD26/05K7|2abac781-4466-509f-9879-5191f1ed59ed|Consumption|": {
 "armRegionName": "westeurope",
@@ -51802,10 +51802,10 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M64-32bds_1_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 8.099976,
+"retailPrice": 8.907348,
 "skuName": "Standard_M64-32bds_1_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 8.099976
+"unitPrice": 8.907348
 },
 "DZH318Z0FRGB/0015|10a6b9ad-953b-5848-9492-81e726beb531|Consumption|": {
 "armRegionName": "westeurope",
@@ -51829,19 +51829,19 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M128-64bds_3_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 16.197484,
+"retailPrice": 17.811982,
 "skuName": "Standard_M128-64bds_3_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 16.197484
+"unitPrice": 17.811982
 },
 "DZH318Z0FRGB/001D|53139a2e-1589-586f-9339-354025ca9be5|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M176-88bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 7.167072,
+"retailPrice": 7.881456,
 "skuName": "Standard_M176-88bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 7.167072
+"unitPrice": 7.881456
 },
 "DZH318Z0FRGB/001F|bbeb4a42-5e02-5a9d-8d73-18e151b69e3e|Consumption|": {
 "armRegionName": "westeurope",
@@ -51865,10 +51865,10 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M176-88bds_4_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 22.157704,
+"retailPrice": 24.366292,
 "skuName": "Standard_M176-88bds_4_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 22.157704
+"unitPrice": 24.366292
 },
 "DZH318Z0FRGB/001L|c2506aa1-460f-5f9d-b92e-bb6176350a2f|Consumption|": {
 "armRegionName": "westeurope",
@@ -51883,10 +51883,10 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M96-48bds_2_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 12.147496,
+"retailPrice": 13.358308,
 "skuName": "Standard_M96-48bds_2_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 12.147496
+"unitPrice": 13.358308
 },
 "DZH318Z0FRGB/001P|8a22da48-d1f5-51e2-9e0a-9ce9f107ebac|Consumption|": {
 "armRegionName": "westeurope",
@@ -51901,19 +51901,19 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M128-64bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 5.212416,
+"retailPrice": 5.731968,
 "skuName": "Standard_M128-64bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 5.212416
+"unitPrice": 5.731968
 },
 "DZH318Z0FRGB/001V|343eb63c-59c8-5714-8335-8134cd383f6b|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M96bds_2_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 12.147496,
+"retailPrice": 13.358308,
 "skuName": "Standard_M96bds_2_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 12.147496
+"unitPrice": 13.358308
 },
 "DZH318Z0FRGB/001X|c2506aa1-460f-5f9d-b92e-bb6176350a2f|Consumption|": {
 "armRegionName": "westeurope",
@@ -51937,19 +51937,19 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M176bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 7.167072,
+"retailPrice": 7.881456,
 "skuName": "Standard_M176bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 7.167072
+"unitPrice": 7.881456
 },
 "DZH318Z0FRGB/0023|f7856e56-aacb-5ca3-9dca-85d679c08aaf|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M32bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 1.303104,
+"retailPrice": 1.432992,
 "skuName": "Standard_M32bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.303104
+"unitPrice": 1.432992
 },
 "DZH318Z0FRGB/0024|c7c2b004-62a3-56f2-ad5c-39f842bb8e83|Consumption|": {
 "armRegionName": "westeurope",
@@ -51973,19 +51973,19 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M96bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 3.909312,
+"retailPrice": 4.298976,
 "skuName": "Standard_M96bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.909312
+"unitPrice": 4.298976
 },
 "DZH318Z0FRGB/0056|1c336018-59d9-50bc-9409-26861e00a273|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M176bds_4_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 22.157704,
+"retailPrice": 24.366292,
 "skuName": "Standard_M176bds_4_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 22.157704
+"unitPrice": 24.366292
 },
 "DZH318Z0FRGB/005C|c5e79df1-1ba5-57ce-8825-6a396feb09e6|Consumption|": {
 "armRegionName": "westeurope",
@@ -52000,10 +52000,10 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M48bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 1.954656,
+"retailPrice": 2.149488,
 "skuName": "Standard_M48bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.954656
+"unitPrice": 2.149488
 },
 "DZH318Z0FRGB/005P|a1c38e2a-cf6e-59c3-b345-ae021f547c4b|Consumption|": {
 "armRegionName": "westeurope",
@@ -52018,10 +52018,10 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M64bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 2.606208,
+"retailPrice": 2.865984,
 "skuName": "Standard_M64bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.606208
+"unitPrice": 2.865984
 },
 "DZH318Z0FRGB/005V|50c4f30f-7f0a-59c0-9e01-42e39c9d684e|Consumption|": {
 "armRegionName": "westeurope",
@@ -52045,10 +52045,10 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M128bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 5.212416,
+"retailPrice": 5.731968,
 "skuName": "Standard_M128bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 5.212416
+"unitPrice": 5.731968
 },
 "DZH318Z0FRGB/00HT|a6d602b3-5365-5c13-8642-727f8274af16|Consumption|": {
 "armRegionName": "westeurope",
@@ -52063,19 +52063,19 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M128bds_3_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 16.197484,
+"retailPrice": 17.811982,
 "skuName": "Standard_M128bds_3_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 16.197484
+"unitPrice": 17.811982
 },
 "DZH318Z0FRGB/00HZ|5e023abd-a170-5c74-9ab1-4cf594cc1d65|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M64bds_1_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 8.099976,
+"retailPrice": 8.907348,
 "skuName": "Standard_M64bds_1_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 8.099976
+"unitPrice": 8.907348
 },
 "DZH318Z0FRGB/00J0|10a6b9ad-953b-5848-9492-81e726beb531|Consumption|": {
 "armRegionName": "westeurope",
@@ -52099,19 +52099,19 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M16bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series Windows",
-"retailPrice": 0.651552,
+"retailPrice": 0.716496,
 "skuName": "Standard_M16bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.651552
+"unitPrice": 0.716496
 },
 "DZH318Z0FRGC/001J|7816932c-6228-59f0-8aac-263999630f12|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M16bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 0.46892,
+"retailPrice": 0.51566,
 "skuName": "Standard_M16bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.46892
+"unitPrice": 0.51566
 },
 "DZH318Z0FRGC/001P|6ff7967c-a8c6-55ac-90dd-044f675fc225|Consumption|": {
 "armRegionName": "westeurope",
@@ -52137,10 +52137,10 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M128-64bds_3_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 14.743832,
+"retailPrice": 16.213436,
 "skuName": "Standard_M128-64bds_3_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 14.743832
+"unitPrice": 16.213436
 },
 "DZH318Z0FRGC/001W|8111fddf-16f5-53f3-a5f6-c6f59d652c73|Consumption|": {
 "armRegionName": "westeurope",
@@ -52156,10 +52156,10 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M176-88bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 5.167992,
+"retailPrice": 5.683116,
 "skuName": "Standard_M176-88bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 5.167992
+"unitPrice": 5.683116
 },
 "DZH318Z0FRGC/0023|e16d28e9-cb7b-5540-a6c7-99ba9df87f98|Consumption|": {
 "armRegionName": "westeurope",
@@ -52175,19 +52175,19 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M176-88bds_4_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 20.158624,
+"retailPrice": 22.167952,
 "skuName": "Standard_M176-88bds_4_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 20.158624
+"unitPrice": 22.167952
 },
 "DZH318Z0FRGC/002P|5c19bfa4-e024-5b50-b434-f7a2363f053e|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M64-32bds_1_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 7.371916,
+"retailPrice": 8.106718,
 "skuName": "Standard_M64-32bds_1_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 7.371916
+"unitPrice": 8.106718
 },
 "DZH318Z0FRGC/003X|4fa80b87-cb87-5d85-b347-1dd407a27b56|Consumption|": {
 "armRegionName": "westeurope",
@@ -52213,28 +52213,28 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M96-48bds_2_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 11.059108,
+"retailPrice": 12.161434,
 "skuName": "Standard_M96-48bds_2_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 11.059108
+"unitPrice": 12.161434
 },
 "DZH318Z0FRGC/004F|012e6e10-0834-560c-adce-8ac77604c0f7|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M96bds_2_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 11.059108,
+"retailPrice": 12.161434,
 "skuName": "Standard_M96bds_2_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 11.059108
+"unitPrice": 12.161434
 },
 "DZH318Z0FRGC/004G|0cb0630d-9868-5a35-9526-c8ab7089a8c7|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M128-64bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 3.758764,
+"retailPrice": 4.133422,
 "skuName": "Standard_M128-64bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.758764
+"unitPrice": 4.133422
 },
 "DZH318Z0FRGC/004K|065f78f3-25fd-59da-808a-06d14442e3eb|Consumption|": {
 "armRegionName": "westeurope",
@@ -52260,10 +52260,10 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M176bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 5.167992,
+"retailPrice": 5.683116,
 "skuName": "Standard_M176bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 5.167992
+"unitPrice": 5.683116
 },
 "DZH318Z0FRGC/004W|e16d28e9-cb7b-5540-a6c7-99ba9df87f98|Consumption|": {
 "armRegionName": "westeurope",
@@ -52279,10 +52279,10 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M32bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 0.940308,
+"retailPrice": 1.034034,
 "skuName": "Standard_M32bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.940308
+"unitPrice": 1.034034
 },
 "DZH318Z0FRGC/0054|f7408678-9998-5bb2-9078-7f575a867a14|Consumption|": {
 "armRegionName": "westeurope",
@@ -52308,19 +52308,19 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M96bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 2.818456,
+"retailPrice": 3.099388,
 "skuName": "Standard_M96bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.818456
+"unitPrice": 3.099388
 },
 "DZH318Z0FRGC/0074|0ecd46f4-6b39-55a4-82de-ce73d77df5a7|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M176bds_4_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 20.158624,
+"retailPrice": 22.167952,
 "skuName": "Standard_M176bds_4_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 20.158624
+"unitPrice": 22.167952
 },
 "DZH318Z0FRGC/00DB|4fa80b87-cb87-5d85-b347-1dd407a27b56|Consumption|": {
 "armRegionName": "westeurope",
@@ -52336,19 +52336,19 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M64bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 1.880616,
+"retailPrice": 2.068068,
 "skuName": "Standard_M64bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.880616
+"unitPrice": 2.068068
 },
 "DZH318Z0FRGC/00DG|28674e13-5517-5cd9-b508-30a48ad24018|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M48bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 1.409228,
+"retailPrice": 1.549694,
 "skuName": "Standard_M48bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.409228
+"unitPrice": 1.549694
 },
 "DZH318Z0FRGC/00G8|be7c3203-e5eb-50cb-ad32-98f8e7596581|Consumption|": {
 "armRegionName": "westeurope",
@@ -52374,19 +52374,19 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M128bds_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 3.758764,
+"retailPrice": 4.133422,
 "skuName": "Standard_M128bds_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.758764
+"unitPrice": 4.133422
 },
 "DZH318Z0FRGC/00J7|61be7a70-599b-505d-b866-64ef2d33b7e1|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M128bds_3_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 14.743832,
+"retailPrice": 16.213436,
 "skuName": "Standard_M128bds_3_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 14.743832
+"unitPrice": 16.213436
 },
 "DZH318Z0FRGC/00JF|8111fddf-16f5-53f3-a5f6-c6f59d652c73|Consumption|": {
 "armRegionName": "westeurope",
@@ -52422,10 +52422,10 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M64bds_1_v3 Spot",
 "productName": "Virtual Machines Mbdsv3 Series",
-"retailPrice": 7.371916,
+"retailPrice": 8.106718,
 "skuName": "Standard_M64bds_1_v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 7.371916
+"unitPrice": 8.106718
 },
 "DZH318Z0FXBV/003P|d99fc8a3-2e0d-5309-b8c2-0144f1eeade3|Consumption|": {
 "armRegionName": "westeurope",
@@ -53662,28 +53662,28 @@
 "armRegionName": "westeurope",
 "meterName": "D64ps v6 Spot",
 "productName": "Virtual Machines Dpsv6 Series",
-"retailPrice": 0.544982,
+"retailPrice": 0.599427,
 "skuName": "D64ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.544982
+"unitPrice": 0.599427
 },
 "DZH318Z0G1GB/0048|9ee02ac1-769b-58c2-81b0-da3b66837915|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D4ps v6 Spot",
 "productName": "Virtual Machines Dpsv6 Series",
-"retailPrice": 0.034138,
+"retailPrice": 0.037548,
 "skuName": "D4ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.034138
+"unitPrice": 0.037548
 },
 "DZH318Z0G1GB/0049|0d865ff8-655c-5b20-a52d-00f0616c0e5f|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D2ps v6 Spot",
 "productName": "Virtual Machines Dpsv6 Series",
-"retailPrice": 0.017028,
+"retailPrice": 0.018729,
 "skuName": "D2ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.017028
+"unitPrice": 0.018729
 },
 "DZH318Z0G1GB/004H|4e974119-2874-5ca8-bf35-f87ea5fd9907|Consumption|": {
 "armRegionName": "westeurope",
@@ -53709,10 +53709,10 @@
 "armRegionName": "westeurope",
 "meterName": "D48ps v6 Spot",
 "productName": "Virtual Machines Dpsv6 Series",
-"retailPrice": 0.408635,
+"retailPrice": 0.449458,
 "skuName": "D48ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.408635
+"unitPrice": 0.449458
 },
 "DZH318Z0G1GB/005J|62be4a36-e909-548f-ba75-20ebb0888040|Consumption|": {
 "armRegionName": "westeurope",
@@ -53748,19 +53748,19 @@
 "armRegionName": "westeurope",
 "meterName": "D16ps v6 Spot",
 "productName": "Virtual Machines Dpsv6 Series",
-"retailPrice": 0.136144,
+"retailPrice": 0.149745,
 "skuName": "D16ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.136144
+"unitPrice": 0.149745
 },
 "DZH318Z0G1GB/0060|7d9ad900-f4bf-56de-83ca-6535656f49bb|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D32ps v6 Spot",
 "productName": "Virtual Machines Dpsv6 Series",
-"retailPrice": 0.272491,
+"retailPrice": 0.299714,
 "skuName": "D32ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.272491
+"unitPrice": 0.299714
 },
 "DZH318Z0G1GB/0064|2be90755-c3c7-52c4-b98f-2acc9e29ba28|Consumption|": {
 "armRegionName": "westeurope",
@@ -53776,19 +53776,19 @@
 "armRegionName": "westeurope",
 "meterName": "D8ps v6 Spot",
 "productName": "Virtual Machines Dpsv6 Series",
-"retailPrice": 0.068072,
+"retailPrice": 0.074872,
 "skuName": "D8ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.068072
+"unitPrice": 0.074872
 },
 "DZH318Z0G1GB/00M1|48d98dc6-b56a-5b63-a49f-f762c72a8192|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D96ps v6 Spot",
 "productName": "Virtual Machines Dpsv6 Series",
-"retailPrice": 0.81727,
+"retailPrice": 0.898917,
 "skuName": "D96ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.81727
+"unitPrice": 0.898917
 },
 "DZH318Z0G1GB/00MC|c8622e0e-77c9-5c8a-96cf-af8df9d880d6|Consumption|": {
 "armRegionName": "westeurope",
@@ -53834,55 +53834,55 @@
 "armRegionName": "westeurope",
 "meterName": "D48pds v6 Spot",
 "productName": "Virtual Machines Dpdsv6 Series",
-"retailPrice": 0.535432,
+"retailPrice": 0.588922,
 "skuName": "D48pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.535432
+"unitPrice": 0.588922
 },
 "DZH318Z0G1GH/006D|54c31f3e-1aca-5509-af2c-718dd918134d|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D64pds v6 Spot",
 "productName": "Virtual Machines Dpdsv6 Series",
-"retailPrice": 0.714045,
+"retailPrice": 0.785379,
 "skuName": "D64pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.714045
+"unitPrice": 0.785379
 },
 "DZH318Z0G1GH/006F|a4cb374a-36d3-5caa-b321-2543dd829279|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D4pds v6 Spot",
 "productName": "Virtual Machines Dpdsv6 Series",
-"retailPrice": 0.044704,
+"retailPrice": 0.04917,
 "skuName": "D4pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.044704
+"unitPrice": 0.04917
 },
 "DZH318Z0G1GH/006G|c2cf1bb9-364a-5a5c-9338-9bf29a9209ec|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D2pds v6 Spot",
 "productName": "Virtual Machines Dpdsv6 Series",
-"retailPrice": 0.022352,
+"retailPrice": 0.024585,
 "skuName": "D2pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.022352
+"unitPrice": 0.024585
 },
 "DZH318Z0G1GH/006H|84eede29-c29d-5a6b-8828-32af07601d6b|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D8pds v6 Spot",
 "productName": "Virtual Machines Dpdsv6 Series",
-"retailPrice": 0.089205,
+"retailPrice": 0.098116,
 "skuName": "D8pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.089205
+"unitPrice": 0.098116
 },
 "DZH318Z0G1GH/006M|603e019b-7639-51c0-a565-fdf739bbba40|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D16pds v6 Spot",
 "productName": "Virtual Machines Dpdsv6 Series",
-"retailPrice": 0.17841,
+"retailPrice": 0.196233,
 "skuName": "D16pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.17841
+"unitPrice": 0.196233
 },
 "DZH318Z0G1GH/006P|cf9ab73b-4c3e-56b9-875a-02a115cd2f4f|Consumption|": {
 "armRegionName": "westeurope",
@@ -53928,19 +53928,19 @@
 "armRegionName": "westeurope",
 "meterName": "D32pds v6 Spot",
 "productName": "Virtual Machines Dpdsv6 Series",
-"retailPrice": 0.357022,
+"retailPrice": 0.39269,
 "skuName": "D32pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.357022
+"unitPrice": 0.39269
 },
 "DZH318Z0G1GH/00NS|506d0a28-5e24-501e-8a87-8d6cff58b579|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D96pds v6 Spot",
 "productName": "Virtual Machines Dpdsv6 Series",
-"retailPrice": 1.070864,
+"retailPrice": 1.177845,
 "skuName": "D96pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.070864
+"unitPrice": 1.177845
 },
 "DZH318Z0G1GH/00NV|90932cfa-cc7b-5962-b9b6-483c93cc37f2|Consumption|": {
 "armRegionName": "westeurope",
@@ -53966,10 +53966,10 @@
 "armRegionName": "westeurope",
 "meterName": "D4plds v6 Spot",
 "productName": "Virtual Machines Dpldsv6 Series",
-"retailPrice": 0.037795,
+"retailPrice": 0.041571,
 "skuName": "D4plds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.037795
+"unitPrice": 0.041571
 },
 "DZH318Z0G1GK/006Z|9ddba49d-a68b-53dd-88d1-0f49513d89f2|Consumption|": {
 "armRegionName": "westeurope",
@@ -53995,10 +53995,10 @@
 "armRegionName": "westeurope",
 "meterName": "D48plds v6 Spot",
 "productName": "Virtual Machines Dpldsv6 Series",
-"retailPrice": 0.454558,
+"retailPrice": 0.49997,
 "skuName": "D48plds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.454558
+"unitPrice": 0.49997
 },
 "DZH318Z0G1GK/0076|dbabd4d8-9a7e-54e2-9d30-1ad21841b17e|Consumption|": {
 "armRegionName": "westeurope",
@@ -54024,10 +54024,10 @@
 "armRegionName": "westeurope",
 "meterName": "D32plds v6 Spot",
 "productName": "Virtual Machines Dpldsv6 Series",
-"retailPrice": 0.302971,
+"retailPrice": 0.333238,
 "skuName": "D32plds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.302971
+"unitPrice": 0.333238
 },
 "DZH318Z0G1GK/007F|e7475bdf-da43-57f8-88a3-d76e3212a254|Consumption|": {
 "armRegionName": "westeurope",
@@ -54043,28 +54043,28 @@
 "armRegionName": "westeurope",
 "meterName": "D16plds v6 Spot",
 "productName": "Virtual Machines Dpldsv6 Series",
-"retailPrice": 0.151587,
+"retailPrice": 0.166731,
 "skuName": "D16plds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.151587
+"unitPrice": 0.166731
 },
 "DZH318Z0G1GK/007H|2ce8094b-8b72-5b3d-92ee-bcae224ce82a|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D8plds v6 Spot",
 "productName": "Virtual Machines Dpldsv6 Series",
-"retailPrice": 0.075794,
+"retailPrice": 0.083366,
 "skuName": "D8plds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.075794
+"unitPrice": 0.083366
 },
 "DZH318Z0G1GK/007J|a0d7ee6c-447c-5f7a-b385-cd986d33380b|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D64plds v6 Spot",
 "productName": "Virtual Machines Dpldsv6 Series",
-"retailPrice": 0.605942,
+"retailPrice": 0.666477,
 "skuName": "D64plds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.605942
+"unitPrice": 0.666477
 },
 "DZH318Z0G1GK/007K|6c0114ed-6ce9-5db2-806e-fad9605d391c|Consumption|": {
 "armRegionName": "westeurope",
@@ -54080,19 +54080,19 @@
 "armRegionName": "westeurope",
 "meterName": "D2plds v6 Spot",
 "productName": "Virtual Machines Dpldsv6 Series",
-"retailPrice": 0.018938,
+"retailPrice": 0.02083,
 "skuName": "D2plds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.018938
+"unitPrice": 0.02083
 },
 "DZH318Z0G1GK/00P7|c11707da-c4e9-56d7-a2c5-3b66c5bfbfe8|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D96plds v6 Spot",
 "productName": "Virtual Machines Dpldsv6 Series",
-"retailPrice": 0.909117,
+"retailPrice": 0.999939,
 "skuName": "D96plds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.909117
+"unitPrice": 0.999939
 },
 "DZH318Z0G1GK/00P8|661d53ee-e5a2-594b-9324-6b893323c31f|Consumption|": {
 "armRegionName": "westeurope",
@@ -54108,10 +54108,10 @@
 "armRegionName": "westeurope",
 "meterName": "D8pls v6 Spot",
 "productName": "Virtual Machines Dplsv6 Series",
-"retailPrice": 0.06035,
+"retailPrice": 0.06638,
 "skuName": "D8pls v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.06035
+"unitPrice": 0.06638
 },
 "DZH318Z0G1GP/000F|2babbb64-df36-57ec-a000-fa30565f9409|Consumption|": {
 "armRegionName": "westeurope",
@@ -54127,10 +54127,10 @@
 "armRegionName": "westeurope",
 "meterName": "D2pls v6 Spot",
 "productName": "Virtual Machines Dplsv6 Series",
-"retailPrice": 0.015077,
+"retailPrice": 0.016584,
 "skuName": "D2pls v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.015077
+"unitPrice": 0.016584
 },
 "DZH318Z0G1GP/000J|c2b73068-e27c-5281-bdae-a5ec5a7c14de|Consumption|": {
 "armRegionName": "westeurope",
@@ -54146,19 +54146,19 @@
 "armRegionName": "westeurope",
 "meterName": "D64pls v6 Spot",
 "productName": "Virtual Machines Dplsv6 Series",
-"retailPrice": 0.482397,
+"retailPrice": 0.530589,
 "skuName": "D64pls v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.482397
+"unitPrice": 0.530589
 },
 "DZH318Z0G1GP/000N|0bfebcae-07cf-5db5-8bb9-4011e35d3740|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D32pls v6 Spot",
 "productName": "Virtual Machines Dplsv6 Series",
-"retailPrice": 0.241198,
+"retailPrice": 0.265294,
 "skuName": "D32pls v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.241198
+"unitPrice": 0.265294
 },
 "DZH318Z0G1GP/000Q|bb57eac9-d709-5882-a52a-983900444a64|Consumption|": {
 "armRegionName": "westeurope",
@@ -54214,37 +54214,37 @@
 "armRegionName": "westeurope",
 "meterName": "D4pls v6 Spot",
 "productName": "Virtual Machines Dplsv6 Series",
-"retailPrice": 0.030074,
+"retailPrice": 0.033078,
 "skuName": "D4pls v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.030074
+"unitPrice": 0.033078
 },
 "DZH318Z0G1GP/0010|209ef585-df74-52a8-a543-4a492eb63378|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D16pls v6 Spot",
 "productName": "Virtual Machines Dplsv6 Series",
-"retailPrice": 0.120701,
+"retailPrice": 0.132759,
 "skuName": "D16pls v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.120701
+"unitPrice": 0.132759
 },
 "DZH318Z0G1GP/0011|e85ec2bd-ba22-5400-9005-618edb4b76d6|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D48pls v6 Spot",
 "productName": "Virtual Machines Dplsv6 Series",
-"retailPrice": 0.361899,
+"retailPrice": 0.398054,
 "skuName": "D48pls v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.361899
+"unitPrice": 0.398054
 },
 "DZH318Z0G1GP/00M0|f0e94c9e-690b-59ed-b200-214751edc63f|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "D96pls v6 Spot",
 "productName": "Virtual Machines Dplsv6 Series",
-"retailPrice": 0.723798,
+"retailPrice": 0.796107,
 "skuName": "D96pls v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.723798
+"unitPrice": 0.796107
 },
 "DZH318Z0G1GP/00M5|da37fc17-bc5e-5fd9-91c1-f7d1f0fafd0a|Consumption|": {
 "armRegionName": "westeurope",
@@ -54270,10 +54270,10 @@
 "armRegionName": "westeurope",
 "meterName": "E4pds v6 Spot",
 "productName": "Virtual Machines Epdsv6 Series",
-"retailPrice": 0.060396,
+"retailPrice": 0.066416,
 "skuName": "E4pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.060396
+"unitPrice": 0.066416
 },
 "DZH318Z0G1GS/0036|6f05805e-2812-507e-9283-a356b455eab4|Consumption|": {
 "armRegionName": "westeurope",
@@ -54289,10 +54289,10 @@
 "armRegionName": "westeurope",
 "meterName": "E8pds v6 Spot",
 "productName": "Virtual Machines Epdsv6 Series",
-"retailPrice": 0.120576,
+"retailPrice": 0.132595,
 "skuName": "E8pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.120576
+"unitPrice": 0.132595
 },
 "DZH318Z0G1GS/0039|3a48a177-d49d-5f46-a663-8b39d2e009af|Consumption|": {
 "armRegionName": "westeurope",
@@ -54338,19 +54338,19 @@
 "armRegionName": "westeurope",
 "meterName": "E2pds v6 Spot",
 "productName": "Virtual Machines Epdsv6 Series",
-"retailPrice": 0.030198,
+"retailPrice": 0.033208,
 "skuName": "E2pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.030198
+"unitPrice": 0.033208
 },
 "DZH318Z0G1GS/003P|c2a6a720-493b-576a-8989-393f6b90ea1a|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E64pds v6 Spot",
 "productName": "Virtual Machines Epdsv6 Series",
-"retailPrice": 0.965042,
+"retailPrice": 1.061233,
 "skuName": "E64pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.965042
+"unitPrice": 1.061233
 },
 "DZH318Z0G1GS/003Q|ad884264-d072-57af-bfe6-694469c8f49c|Consumption|": {
 "armRegionName": "westeurope",
@@ -54366,37 +54366,37 @@
 "armRegionName": "westeurope",
 "meterName": "E16pds v6 Spot",
 "productName": "Virtual Machines Epdsv6 Series",
-"retailPrice": 0.241153,
+"retailPrice": 0.26519,
 "skuName": "E16pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.241153
+"unitPrice": 0.26519
 },
 "DZH318Z0G1GS/0049|f148bacf-3ce5-5e41-bc0f-dd006175373b|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E32pds v6 Spot",
 "productName": "Virtual Machines Epdsv6 Series",
-"retailPrice": 0.482521,
+"retailPrice": 0.530616,
 "skuName": "E32pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.482521
+"unitPrice": 0.530616
 },
 "DZH318Z0G1GS/004C|8a050d78-632e-5b04-aaab-50a98c6e0ec3|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E48pds v6 Spot",
 "productName": "Virtual Machines Epdsv6 Series",
-"retailPrice": 0.723674,
+"retailPrice": 0.795806,
 "skuName": "E48pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.723674
+"unitPrice": 0.795806
 },
 "DZH318Z0G1GS/00LC|c5cc80ea-eca1-5549-923a-ee1c76e812dd|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E96pds v6 Spot",
 "productName": "Virtual Machines Epdsv6 Series",
-"retailPrice": 1.447347,
+"retailPrice": 1.591612,
 "skuName": "E96pds v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.447347
+"unitPrice": 1.591612
 },
 "DZH318Z0G1GS/00LG|fdeae8e7-7345-5b13-8344-baaed1556090|Consumption|": {
 "armRegionName": "westeurope",
@@ -54422,19 +54422,19 @@
 "armRegionName": "westeurope",
 "meterName": "E32ps v6 Spot",
 "productName": "Virtual Machines Epsv6 Series",
-"retailPrice": 0.380279,
+"retailPrice": 0.418184,
 "skuName": "E32ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.380279
+"unitPrice": 0.418184
 },
 "DZH318Z0G1H0/0057|44b958c6-1cd5-5470-8d30-8fc452f0452d|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E64ps v6 Spot",
 "productName": "Virtual Machines Epsv6 Series",
-"retailPrice": 0.760558,
+"retailPrice": 0.836367,
 "skuName": "E64ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.760558
+"unitPrice": 0.836367
 },
 "DZH318Z0G1H0/0058|a151ce26-d287-5483-97fd-78326a6c4da7|Consumption|": {
 "armRegionName": "westeurope",
@@ -54450,19 +54450,19 @@
 "armRegionName": "westeurope",
 "meterName": "E48ps v6 Spot",
 "productName": "Virtual Machines Epsv6 Series",
-"retailPrice": 0.570526,
+"retailPrice": 0.627394,
 "skuName": "E48ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.570526
+"unitPrice": 0.627394
 },
 "DZH318Z0G1H0/005B|c359127f-dad5-51b3-9ca0-78feefd5fa53|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E16ps v6 Spot",
 "productName": "Virtual Machines Epsv6 Series",
-"retailPrice": 0.190247,
+"retailPrice": 0.20921,
 "skuName": "E16ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.190247
+"unitPrice": 0.20921
 },
 "DZH318Z0G1H0/005F|98ab520a-d930-5a29-b70e-abf163956412|Consumption|": {
 "armRegionName": "westeurope",
@@ -54508,28 +54508,28 @@
 "armRegionName": "westeurope",
 "meterName": "E2ps v6 Spot",
 "productName": "Virtual Machines Epsv6 Series",
-"retailPrice": 0.023727,
+"retailPrice": 0.026092,
 "skuName": "E2ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.023727
+"unitPrice": 0.026092
 },
 "DZH318Z0G1H0/005T|e59f31af-91ca-5bfb-8065-2995a0437179|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E8ps v6 Spot",
 "productName": "Virtual Machines Epsv6 Series",
-"retailPrice": 0.095124,
+"retailPrice": 0.104605,
 "skuName": "E8ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.095124
+"unitPrice": 0.104605
 },
 "DZH318Z0G1H0/005V|f95dbfc9-82ab-504d-b9a7-35a6c43be2c5|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "E4ps v6 Spot",
 "productName": "Virtual Machines Epsv6 Series",
-"retailPrice": 0.047454,
+"retailPrice": 0.052184,
 "skuName": "E4ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.047454
+"unitPrice": 0.052184
 },
 "DZH318Z0G1H0/005W|c251fd43-ff7a-5660-8ed0-583b16bc8297|Consumption|": {
 "armRegionName": "westeurope",
@@ -54545,10 +54545,10 @@
 "armRegionName": "westeurope",
 "meterName": "E96ps v6 Spot",
 "productName": "Virtual Machines Epsv6 Series",
-"retailPrice": 1.141053,
+"retailPrice": 1.254788,
 "skuName": "E96ps v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.141053
+"unitPrice": 1.254788
 },
 "DZH318Z0G1H0/00KC|2f64f001-81c9-5a6f-bb50-9a3e9059a498|Consumption|": {
 "armRegionName": "westeurope",
@@ -71586,10 +71586,10 @@
 "armRegionName": "westeurope",
 "meterName": "EC32ascc v6 Spot",
 "productName": "Virtual Machines ECasccv6 Series Windows",
-"retailPrice": 0.802,
+"retailPrice": 0.741048,
 "skuName": "EC32ascc v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.802
+"unitPrice": 0.741048
 },
 "DZH318Z0N0T3/000X|177ef526-f046-5060-b125-685e004527d3|Consumption|": {
 "armRegionName": "westeurope",
@@ -71604,10 +71604,10 @@
 "armRegionName": "westeurope",
 "meterName": "EC32ascc v6 Spot",
 "productName": "Virtual Machines ECasccv6 Series",
-"retailPrice": 0.5076,
+"retailPrice": 0.469022,
 "skuName": "EC32ascc v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.5076
+"unitPrice": 0.469022
 },
 "DZH318Z0N0T6/0011|343cacb1-460f-56b0-a293-e0609ebb028a|Consumption|": {
 "armRegionName": "westeurope",
@@ -71622,10 +71622,10 @@
 "armRegionName": "westeurope",
 "meterName": "DC8ascc v6 Spot",
 "productName": "Virtual Machines DCasccv6 Series Windows",
-"retailPrice": 0.1702,
+"retailPrice": 0.157265,
 "skuName": "DC8ascc v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.1702
+"unitPrice": 0.157265
 },
 "DZH318Z0N0TJ/000C|c8af4a8b-d39f-514b-85b3-45c950ab788f|Consumption|": {
 "armRegionName": "westeurope",
@@ -71640,10 +71640,10 @@
 "armRegionName": "westeurope",
 "meterName": "DC32ascc v6 Spot",
 "productName": "Virtual Machines DCasccv6 Series Windows",
-"retailPrice": 0.6808,
+"retailPrice": 0.629059,
 "skuName": "DC32ascc v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.6808
+"unitPrice": 0.629059
 },
 "DZH318Z0N0TJ/000R|2fa131da-d1a5-59f3-b7c0-0e467970bf81|Consumption|": {
 "armRegionName": "westeurope",
@@ -71658,19 +71658,19 @@
 "armRegionName": "westeurope",
 "meterName": "DC8ascc v6 Spot",
 "productName": "Virtual Machines DCasccv6 Series",
-"retailPrice": 0.0966,
+"retailPrice": 0.089258,
 "skuName": "DC8ascc v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0966
+"unitPrice": 0.089258
 },
 "DZH318Z0N0TK/0005|26cbd528-fffd-52cb-9cb7-49da6e267a55|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "DC32ascc v6 Spot",
 "productName": "Virtual Machines DCasccv6 Series",
-"retailPrice": 0.3864,
+"retailPrice": 0.357034,
 "skuName": "DC32ascc v6 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.3864
+"unitPrice": 0.357034
 },
 "DZH318Z0N0TK/000G|15753fc1-ebcd-5dfc-840f-7ab839291b1a|Consumption|": {
 "armRegionName": "westeurope",
@@ -82200,37 +82200,37 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M16ls_v4 Spot",
 "productName": "Virtual Machines Msv4 Medium Memory series Windows",
-"retailPrice": 0.789469,
+"retailPrice": 0.78947,
 "skuName": "Standard_M16ls_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.789469
+"unitPrice": 0.78947
 },
 "DZH318Z0W0DV/058H|1a643362-cd13-529b-b094-219e230c32e5|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M128ls_v4 Spot",
 "productName": "Virtual Machines Msv4 Medium Memory series Windows",
-"retailPrice": 6.059852,
+"retailPrice": 6.054835,
 "skuName": "Standard_M128ls_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 6.059852
+"unitPrice": 6.054835
 },
 "DZH318Z0W0DV/058J|523c8450-5a91-5039-8fcf-7c75b224088a|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M128ls_v4",
 "productName": "Virtual Machines Msv4 Medium Memory series Windows",
-"retailPrice": 30.299261,
+"retailPrice": 30.274173,
 "skuName": "Standard_M128ls_v4",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 30.299261
+"unitPrice": 30.274173
 },
 "DZH318Z0W0DV/058K|1e43b47b-9098-5b50-9d97-37661add7b03|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M32ls_v4 Spot",
 "productName": "Virtual Machines Msv4 Medium Memory series Windows",
-"retailPrice": 1.498655,
+"retailPrice": 1.578939,
 "skuName": "Standard_M32ls_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.498655
+"unitPrice": 1.578939
 },
 "DZH318Z0W0DV/0592|436d00f2-e88b-59fd-99d9-cdc6923b4311|Consumption|": {
 "armRegionName": "westeurope",
@@ -82254,19 +82254,19 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M16ls_v4",
 "productName": "Virtual Machines Msv4 Medium Memory series Windows",
-"retailPrice": 3.947347,
+"retailPrice": 3.947348,
 "skuName": "Standard_M16ls_v4",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.947347
+"unitPrice": 3.947348
 },
 "DZH318Z0W0DV/059R|c5e15577-f7c4-55f9-8345-c7f9eeec01c7|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M32ls_v4",
 "productName": "Virtual Machines Msv4 Medium Memory series Windows",
-"retailPrice": 7.493277,
+"retailPrice": 7.894696,
 "skuName": "Standard_M32ls_v4",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 7.493277
+"unitPrice": 7.894696
 },
 "DZH318Z0W0DV/059W|7ef67f14-6501-55b4-bd5a-db91f061e594|Consumption|": {
 "armRegionName": "westeurope",
@@ -82308,19 +82308,19 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M256ls_v4",
 "productName": "Virtual Machines Msv4 Medium Memory series Windows",
-"retailPrice": 60.598522,
+"retailPrice": 60.598523,
 "skuName": "Standard_M256ls_v4",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 60.598522
+"unitPrice": 60.598523
 },
 "DZH318Z0W0DV/05BD|3bc754ab-2387-5d49-a788-6e8bc7ed095c|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M64ls_v4",
 "productName": "Virtual Machines Msv4 Medium Memory series Windows",
-"retailPrice": 15.162175,
+"retailPrice": 15.789391,
 "skuName": "Standard_M64ls_v4",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 15.162175
+"unitPrice": 15.789391
 },
 "DZH318Z0W0DV/05BG|190176bf-5374-5361-83bf-96e833906b9f|Consumption|": {
 "armRegionName": "westeurope",
@@ -82353,10 +82353,10 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M64ls_v4 Spot",
 "productName": "Virtual Machines Msv4 Medium Memory series Windows",
-"retailPrice": 3.032435,
+"retailPrice": 3.157878,
 "skuName": "Standard_M64ls_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.032435
+"unitPrice": 3.157878
 },
 "DZH318Z0W0DV/05BT|826a7d92-5883-517d-aeaf-d47e96720055|Consumption|": {
 "armRegionName": "westeurope",
@@ -82407,19 +82407,19 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M48ls_v4",
 "productName": "Virtual Machines Msv4 Medium Memory series Windows",
-"retailPrice": 11.842043,
+"retailPrice": 11.842044,
 "skuName": "Standard_M48ls_v4",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 11.842043
+"unitPrice": 11.842044
 },
 "DZH318Z0W0DV/05CP|2627b243-e396-505b-b9b6-3632cd4cbc16|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M256ls_v4 Spot",
 "productName": "Virtual Machines Msv4 Medium Memory series Windows",
-"retailPrice": 12.119704,
+"retailPrice": 12.119705,
 "skuName": "Standard_M256ls_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 12.119704
+"unitPrice": 12.119705
 },
 "DZH318Z0W0DV/05D6|03a6d48e-7e6e-5e8d-b89d-ef96dae532ef|Consumption|": {
 "armRegionName": "westeurope",
@@ -82528,20 +82528,20 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M128ls_v4 Spot",
 "productName": "Virtual Machines Msv4 Medium Memory series Linux",
-"retailPrice": 4.882252,
+"retailPrice": 4.877235,
 "skuName": "Standard_M128ls_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 4.882252
+"unitPrice": 4.877235
 },
 "DZH318Z0W0DX/0723|3c76b4c4-d55e-5432-b979-42fd5de5e7ba|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M128ls_v4",
 "productName": "Virtual Machines Msv4 Medium Memory series Linux",
-"retailPrice": 24.411261,
+"retailPrice": 24.386173,
 "savingsPlanPrice": 16.8240207527,
 "skuName": "Standard_M128ls_v4",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 24.411261
+"unitPrice": 24.386173
 },
 "DZH318Z0W0DX/073M|610e4c4f-2c8d-599f-a3aa-5f57553369f9|Consumption|": {
 "armRegionName": "westeurope",
@@ -82556,11 +82556,11 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M16ls_v4",
 "productName": "Virtual Machines Msv4 Medium Memory series Linux",
-"retailPrice": 3.211347,
+"retailPrice": 3.211348,
 "savingsPlanPrice": 2.2155089852,
 "skuName": "Standard_M16ls_v4",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.211347
+"unitPrice": 3.211348
 },
 "DZH318Z0W0DX/073W|972203d4-96c6-568f-a2b8-a8e117a00415|Consumption|": {
 "armRegionName": "westeurope",
@@ -82614,19 +82614,19 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M16ls_v4 Spot",
 "productName": "Virtual Machines Msv4 Medium Memory series Linux",
-"retailPrice": 0.642269,
+"retailPrice": 0.64227,
 "skuName": "Standard_M16ls_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.642269
+"unitPrice": 0.64227
 },
 "DZH318Z0W0DX/074P|390b6632-ee44-52b1-9bf6-e1d588feeb71|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M64ls_v4 Spot",
 "productName": "Virtual Machines Msv4 Medium Memory series Linux",
-"retailPrice": 2.443635,
+"retailPrice": 2.569078,
 "skuName": "Standard_M64ls_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.443635
+"unitPrice": 2.569078
 },
 "DZH318Z0W0DX/074S|214f358a-d6a7-552e-8e40-be6981520b2a|Consumption|": {
 "armRegionName": "westeurope",
@@ -82669,20 +82669,20 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M256ls_v4",
 "productName": "Virtual Machines Msv4 Medium Memory series Linux",
-"retailPrice": 48.822522,
+"retailPrice": 48.822523,
 "savingsPlanPrice": 33.6826586177,
 "skuName": "Standard_M256ls_v4",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 48.822522
+"unitPrice": 48.822523
 },
 "DZH318Z0W0DX/075R|a49c026a-5ba6-50d5-acf3-6e07c4e693d8|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M32ls_v4 Spot",
 "productName": "Virtual Machines Msv4 Medium Memory series Linux",
-"retailPrice": 1.204255,
+"retailPrice": 1.284539,
 "skuName": "Standard_M32ls_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.204255
+"unitPrice": 1.284539
 },
 "DZH318Z0W0DX/075X|f1b8bdef-21bf-5567-854d-f926ac3c8b8a|Consumption|": {
 "armRegionName": "westeurope",
@@ -82716,20 +82716,20 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M256ls_v4 Spot",
 "productName": "Virtual Machines Msv4 Medium Memory series Linux",
-"retailPrice": 9.764504,
+"retailPrice": 9.764505,
 "skuName": "Standard_M256ls_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 9.764504
+"unitPrice": 9.764505
 },
 "DZH318Z0W0DX/076J|432ee9e5-b39a-5a42-b188-096f08d43c6a|Consumption|": {
 "armRegionName": "westeurope",
 "meterName": "Standard_M48ls_v4",
 "productName": "Virtual Machines Msv4 Medium Memory series Linux",
-"retailPrice": 9.634043,
+"retailPrice": 9.634044,
 "savingsPlanPrice": 6.6465269556,
 "skuName": "Standard_M48ls_v4",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 9.634043
+"unitPrice": 9.634044
 },
 "DZH318Z0W0DX/076L|33692b6f-4fcf-5971-92c0-a92e20fdac0e|Consumption|": {
 "armRegionName": "westeurope",
@@ -82745,11 +82745,11 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M64ls_v4",
 "productName": "Virtual Machines Msv4 Medium Memory series Linux",
-"retailPrice": 12.218175,
+"retailPrice": 12.845391,
 "savingsPlanPrice": 8.8620352509,
 "skuName": "Standard_M64ls_v4",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 12.218175
+"unitPrice": 12.845391
 },
 "DZH318Z0W0DX/077B|afef4d8c-e8ff-5ee7-b59a-3d683555c67d|Consumption|": {
 "armRegionName": "westeurope",
@@ -82774,11 +82774,11 @@
 "armRegionName": "westeurope",
 "meterName": "Standard_M32ls_v4",
 "productName": "Virtual Machines Msv4 Medium Memory series Linux",
-"retailPrice": 6.021277,
+"retailPrice": 6.422696,
 "savingsPlanPrice": 4.4310179704,
 "skuName": "Standard_M32ls_v4",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 6.021277
+"unitPrice": 6.422696
 },
 "DZH318Z0W0DX/079D|c255303d-b835-5f98-a024-51d2d5efbea6|Consumption|": {
 "armRegionName": "westeurope",
@@ -82789,6 +82789,783 @@
 "skuName": "Standard_M128s_v4",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 38.536174
+},
+"DZH318Z0W0F3/0068|7c56bd47-419e-5ad9-aa0e-218080fd5631|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M64bs_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 2.19374,
+"skuName": "Standard_M64bs_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 2.19374
+},
+"DZH318Z0W0F3/0076|153801b4-f4d5-55ef-887c-25d877eb8ee1|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M16bs_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 0.54844,
+"skuName": "Standard_M16bs_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.54844
+},
+"DZH318Z0W0F3/007D|013054fc-b332-5029-83bd-b5b1cc1ca068|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M16bs_v4",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 2.7422,
+"savingsPlanPrice": 1.864696,
+"skuName": "Standard_M16bs_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 2.7422
+},
+"DZH318Z0W0F3/007F|9edf2e48-9485-5a54-a6ab-c8308621fd84|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M32bs_v4",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 5.4843,
+"savingsPlanPrice": 3.729324,
+"skuName": "Standard_M32bs_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 5.4843
+},
+"DZH318Z0W0F3/007K|f9929d9d-3019-51f6-a1d6-948f3c9b9677|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M32bs_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 1.09686,
+"skuName": "Standard_M32bs_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.09686
+},
+"DZH318Z0W0F3/007M|5d9a72cf-1f55-5b38-866d-573a12f960a5|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M64bs_v4",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 10.9687,
+"savingsPlanPrice": 7.458716,
+"skuName": "Standard_M64bs_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 10.9687
+},
+"DZH318Z0W0F3/007S|a859f9bd-12ea-5882-8a08-3c15cffac9c2|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M48bs_v4",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 8.2265,
+"savingsPlanPrice": 5.59402,
+"skuName": "Standard_M48bs_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 8.2265
+},
+"DZH318Z0W0F3/007V|1c5945b2-ce6b-5cbb-97e1-d9f80ea730cf|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M48bs_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 1.6453,
+"skuName": "Standard_M48bs_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.6453
+},
+"DZH318Z0W0F3/0084|cb2ab997-a231-5694-9277-880c9b96403d|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M96bs_1_v4",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 16.453,
+"savingsPlanPrice": 11.18804,
+"skuName": "Standard_M96bs_1_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 16.453
+},
+"DZH318Z0W0F3/008F|84e89bb2-3d59-547d-8b86-f080894dadb7|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M304bs_4_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 16.67578,
+"skuName": "Standard_M304bs_4_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 16.67578
+},
+"DZH318Z0W0F3/008J|be320d46-4143-5468-a391-c0804aeba68f|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M96bs_1_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 3.2906,
+"skuName": "Standard_M96bs_1_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 3.2906
+},
+"DZH318Z0W0F3/008M|14a5aff8-5402-5b15-9203-a7724602020a|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M304bs_4_v4",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 83.3789,
+"savingsPlanPrice": 56.697652,
+"skuName": "Standard_M304bs_4_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 83.3789
+},
+"DZH318Z0W0F3/02Z9|83e26f49-0372-5e87-98c6-91984626353b|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M256bs_2_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 8.77492,
+"skuName": "Standard_M256bs_2_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 8.77492
+},
+"DZH318Z0W0F3/02ZG|d08eebbb-dcff-5091-a597-26e06571df72|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M256bs_2_v4",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 43.8746,
+"savingsPlanPrice": 29.834728,
+"skuName": "Standard_M256bs_2_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 43.8746
+},
+"DZH318Z0W0F3/0302|4d92eb04-ffb2-59a8-98fa-5c92f468e95e|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M128bs_1_v4",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 21.9373,
+"savingsPlanPrice": 14.917364,
+"skuName": "Standard_M128bs_1_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 21.9373
+},
+"DZH318Z0W0F3/0303|5bb8cd9c-5c5c-5948-a88a-eb1aa0f84f32|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M128bs_1_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Linux",
+"retailPrice": 4.38746,
+"skuName": "Standard_M128bs_1_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 4.38746
+},
+"DZH318Z0W0F4/002M|11371003-59e9-5926-adb7-0ab22997999f|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M64bs_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 2.78254,
+"skuName": "Standard_M64bs_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 2.78254
+},
+"DZH318Z0W0F4/002Q|72a2f575-701b-51ca-bbe6-ef47cb6041ca|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M16bs_v4",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 3.4782,
+"skuName": "Standard_M16bs_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 3.4782
+},
+"DZH318Z0W0F4/002R|4dbab7d4-999b-5096-b89e-ab2be1d09ea6|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M48bs_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 2.0869,
+"skuName": "Standard_M48bs_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 2.0869
+},
+"DZH318Z0W0F4/002V|228d81a6-54ff-5654-8c38-67f6e3af152e|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M96bs_1_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 4.1738,
+"skuName": "Standard_M96bs_1_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 4.1738
+},
+"DZH318Z0W0F4/002W|021e2888-5f18-5ef8-8a05-2da3b9362b42|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M16bs_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 0.69564,
+"skuName": "Standard_M16bs_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.69564
+},
+"DZH318Z0W0F4/0032|0e1ba20f-83a7-523f-8625-71cb132f7180|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M48bs_v4",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 10.4345,
+"skuName": "Standard_M48bs_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 10.4345
+},
+"DZH318Z0W0F4/0035|22a51195-e859-5aec-b355-4da1354f2739|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M96bs_1_v4",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 20.869,
+"skuName": "Standard_M96bs_1_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 20.869
+},
+"DZH318Z0W0F4/0038|cf4fc3ff-6cb5-509a-abbf-5a27a1e25954|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M32bs_v4",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 6.9563,
+"skuName": "Standard_M32bs_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 6.9563
+},
+"DZH318Z0W0F4/0039|9ea3e459-900a-5256-a25b-6e008021ab53|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M64bs_v4",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 13.9127,
+"skuName": "Standard_M64bs_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 13.9127
+},
+"DZH318Z0W0F4/003H|a3cc4fd9-a196-50d6-a48b-4f323ab34e7d|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M32bs_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 1.39126,
+"skuName": "Standard_M32bs_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.39126
+},
+"DZH318Z0W0F4/003M|0c342767-bcf9-5e19-a64e-41e3aef174ea|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M304bs_4_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 19.47258,
+"skuName": "Standard_M304bs_4_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 19.47258
+},
+"DZH318Z0W0F4/003P|28bbc6ab-c027-5200-999a-184308f1cc8f|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M304bs_4_v4",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 97.3629,
+"skuName": "Standard_M304bs_4_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 97.3629
+},
+"DZH318Z0W0F4/02Z7|9f60279d-fd79-5689-9051-76eb5a5b0116|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M256bs_2_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 11.13012,
+"skuName": "Standard_M256bs_2_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 11.13012
+},
+"DZH318Z0W0F4/02Z9|d69324b0-3161-53d9-887b-614178948841|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M256bs_2_v4",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 55.6506,
+"skuName": "Standard_M256bs_2_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 55.6506
+},
+"DZH318Z0W0F4/02ZZ|b432d3e8-54de-5b98-ae66-cd5365dc21c3|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M128bs_1_v4",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 27.8253,
+"skuName": "Standard_M128bs_1_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 27.8253
+},
+"DZH318Z0W0F4/0300|6c396e64-e216-55b3-a99d-84d0e9af0657|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M128bs_1_v4 Spot",
+"productName": "Virtual Machines Mbsv4 series Windows",
+"retailPrice": 5.56506,
+"skuName": "Standard_M128bs_1_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 5.56506
+},
+"DZH318Z0W0F8/001M|89a46bda-f890-50ec-847b-ad700bde87c5|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M96bds_1_v4",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 18.4404,
+"savingsPlanPrice": 12.539472,
+"skuName": "Standard_M96bds_1_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 18.4404
+},
+"DZH318Z0W0F8/001Q|133c7b5e-2b86-5b82-a1be-6d09700673e5|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M304bds_4_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 18.690114,
+"skuName": "Standard_M304bds_4_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 18.690114
+},
+"DZH318Z0W0F8/001R|73bd7237-bc27-51b4-9f89-ec3e5ff2f9d6|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M96bds_1_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 3.68808,
+"skuName": "Standard_M96bds_1_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 3.68808
+},
+"DZH318Z0W0F8/001V|1dba59d5-1e47-57a2-91cd-7d8be75afe51|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M304bds_4_v4",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 93.450569,
+"savingsPlanPrice": 63.54638692,
+"skuName": "Standard_M304bds_4_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 93.450569
+},
+"DZH318Z0W0F8/001W|a5f7a8e4-7596-5d0b-b2b7-8db1e430c354|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M32bds_v4",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 6.1468,
+"savingsPlanPrice": 4.179824,
+"skuName": "Standard_M32bds_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 6.1468
+},
+"DZH318Z0W0F8/0020|301dda09-c408-53f5-a59a-a78981ec3420|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M64bds_1_v4",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 34.57575,
+"savingsPlanPrice": 23.51151,
+"skuName": "Standard_M64bds_1_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 34.57575
+},
+"DZH318Z0W0F8/0023|a8a9d59a-dc83-5e1e-b608-40d5508cd3ff|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M64bds_v4",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 12.2936,
+"savingsPlanPrice": 8.359648,
+"skuName": "Standard_M64bds_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 12.2936
+},
+"DZH318Z0W0F8/0024|6bd97615-c468-5cf0-9dc9-2eb77303bd23|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M128bds_3_v4",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 67.134581,
+"savingsPlanPrice": 45.65151508,
+"skuName": "Standard_M128bds_3_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 67.134581
+},
+"DZH318Z0W0F8/0026|a091dc34-655b-564e-9dc6-e09fc6f96f5d|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M32bds_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 1.22936,
+"skuName": "Standard_M32bds_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.22936
+},
+"DZH318Z0W0F8/0028|1246dbe3-d9af-5be6-a137-e923f35f4339|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M128bds_3_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 13.426916,
+"skuName": "Standard_M128bds_3_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 13.426916
+},
+"DZH318Z0W0F8/0029|94c0597f-455c-5177-bc09-89c94deaf26d|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M64bds_1_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 6.91515,
+"skuName": "Standard_M64bds_1_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 6.91515
+},
+"DZH318Z0W0F8/002B|a0b00b8c-9929-5a80-8a16-f2e061ecbabd|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M64bds_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 2.45872,
+"skuName": "Standard_M64bds_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 2.45872
+},
+"DZH318Z0W0F8/002H|b51f16f8-58b5-5d84-a432-2fb21571b632|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M48bds_v4",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 9.2202,
+"savingsPlanPrice": 6.269736,
+"skuName": "Standard_M48bds_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 9.2202
+},
+"DZH318Z0W0F8/002M|f8050e4c-fe2c-59c9-a8e9-5875f18dc94b|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M16bds_v4",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 3.0734,
+"savingsPlanPrice": 2.089912,
+"skuName": "Standard_M16bds_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 3.0734
+},
+"DZH318Z0W0F8/002Q|0b40f08b-b856-57b5-8740-bec1ff42c50c|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M48bds_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 1.84404,
+"skuName": "Standard_M48bds_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.84404
+},
+"DZH318Z0W0F8/002R|91a95a56-e567-5bb4-9abc-18b7c4e08643|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M16bds_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 0.61468,
+"skuName": "Standard_M16bds_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.61468
+},
+"DZH318Z0W0F8/02GV|5db8caed-871d-54e4-923f-72b99ab7a047|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M128bds_1_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 4.91744,
+"skuName": "Standard_M128bds_1_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 4.91744
+},
+"DZH318Z0W0F8/02H1|4f59a3a6-02e9-569b-a353-0f2ff4d9fc1b|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M128bds_1_v4",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 24.5872,
+"savingsPlanPrice": 16.719296,
+"skuName": "Standard_M128bds_1_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 24.5872
+},
+"DZH318Z0W0F8/02HG|2fcf9bf7-6b91-56f5-9adc-948cc99eb96e|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M256bds_2_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 9.83488,
+"skuName": "Standard_M256bds_2_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 9.83488
+},
+"DZH318Z0W0F8/02HJ|60d84aae-9ee1-5a40-8c8f-bdb9124f46fd|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M256bds_2_v4",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 49.1744,
+"savingsPlanPrice": 33.438592,
+"skuName": "Standard_M256bds_2_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 49.1744
+},
+"DZH318Z0W0F8/02J2|ee1bfdbd-0286-57dd-a276-79afb0790465|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M96bds_2_v4",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 46.725284,
+"savingsPlanPrice": 31.77319312,
+"skuName": "Standard_M96bds_2_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 46.725284
+},
+"DZH318Z0W0F8/02J4|32215cfd-486c-56ed-935f-f54230b0a4d9|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M96bds_2_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 9.345057,
+"skuName": "Standard_M96bds_2_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 9.345057
+},
+"DZH318Z0W0F8/02J8|54827be1-7aae-5448-afc1-50708271ebf7|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M176bds_4_v4",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 93.450569,
+"savingsPlanPrice": 63.54638692,
+"skuName": "Standard_M176bds_4_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 93.450569
+},
+"DZH318Z0W0F8/02JB|91d0e18e-d7c3-5e26-949d-5bfc8b006934|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M176bds_4_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 18.690114,
+"skuName": "Standard_M176bds_4_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 18.690114
+},
+"DZH318Z0W0F8/05JQ|0fb7de33-105c-5421-8469-3b6f700e38cb|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M304bds_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 18.690114,
+"skuName": "Standard_M304bds_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 18.690114
+},
+"DZH318Z0W0F8/05JR|1cf8f552-9e6f-5377-90d0-c8294f646fcc|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M304bds_v4",
+"productName": "Virtual Machines Mbdsv4 series Linux",
+"retailPrice": 93.450569,
+"savingsPlanPrice": 63.54638692,
+"skuName": "Standard_M304bds_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 93.450569
+},
+"DZH318Z0W0F9/007D|20197244-d3e4-5fe1-aa4a-d35d5ec6255f|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M304bds_4_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 21.486914,
+"skuName": "Standard_M304bds_4_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 21.486914
+},
+"DZH318Z0W0F9/007H|b5b6a4e4-9ddf-55b2-a2d8-d7db2012fc72|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M96bds_1_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 4.57128,
+"skuName": "Standard_M96bds_1_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 4.57128
+},
+"DZH318Z0W0F9/007R|785624c7-6ed1-5b49-9708-27d2c84179ef|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M96bds_1_v4",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 22.8564,
+"skuName": "Standard_M96bds_1_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 22.8564
+},
+"DZH318Z0W0F9/007V|860f4894-856a-513d-a55a-e0678d431fa6|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M304bds_4_v4",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 107.434569,
+"skuName": "Standard_M304bds_4_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 107.434569
+},
+"DZH318Z0W0F9/0080|ad21a998-f529-5b22-8323-607e6cc213f4|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M32bds_v4",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 7.6188,
+"skuName": "Standard_M32bds_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 7.6188
+},
+"DZH318Z0W0F9/0081|8b265aeb-e941-5d1b-9b06-f96d74e7dd1d|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M64bds_v4",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 15.2376,
+"skuName": "Standard_M64bds_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 15.2376
+},
+"DZH318Z0W0F9/0086|ba915c1f-b991-54e8-a2ea-8988acb22474|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M64bds_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 3.04752,
+"skuName": "Standard_M64bds_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 3.04752
+},
+"DZH318Z0W0F9/008B|12d1e4eb-098d-5957-b92e-22087ae75746|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M128bds_3_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 14.604516,
+"skuName": "Standard_M128bds_3_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 14.604516
+},
+"DZH318Z0W0F9/008C|e45e941e-73ea-5014-a5e2-013ab95fc78b|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M32bds_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 1.52376,
+"skuName": "Standard_M32bds_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.52376
+},
+"DZH318Z0W0F9/008F|eef92dda-1e1f-5dd8-a032-57be33573d04|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M128bds_3_v4",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 73.022581,
+"skuName": "Standard_M128bds_3_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 73.022581
+},
+"DZH318Z0W0F9/008Q|62c54467-0762-58b1-9ede-584e305f3d6a|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M64bds_1_v4",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 37.51975,
+"skuName": "Standard_M64bds_1_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 37.51975
+},
+"DZH318Z0W0F9/008X|2d1425fe-b6b1-5531-9437-c8562bdeca2a|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M64bds_1_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 7.50395,
+"skuName": "Standard_M64bds_1_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 7.50395
+},
+"DZH318Z0W0F9/008Z|25eb3ff0-6966-5a83-8537-68019d6093a6|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M48bds_v4",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 11.4282,
+"skuName": "Standard_M48bds_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 11.4282
+},
+"DZH318Z0W0F9/0095|49d509b4-04db-5c8e-9fe4-ca7419ab058c|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M16bds_v4",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 3.8094,
+"skuName": "Standard_M16bds_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 3.8094
+},
+"DZH318Z0W0F9/0098|9553e3a4-1517-58d8-a403-8ed6cc122050|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M16bds_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 0.76188,
+"skuName": "Standard_M16bds_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.76188
+},
+"DZH318Z0W0F9/009C|f90e4c55-34ca-598f-bbea-bf1c069eaf46|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M48bds_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 2.28564,
+"skuName": "Standard_M48bds_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 2.28564
+},
+"DZH318Z0W0F9/02H0|bfe2ccc7-63aa-503d-bae3-9c0d98542037|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M128bds_1_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 6.09504,
+"skuName": "Standard_M128bds_1_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 6.09504
+},
+"DZH318Z0W0F9/02H1|2e3c292b-b0c0-590b-8e3d-8932b54c52c5|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M128bds_1_v4",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 30.4752,
+"skuName": "Standard_M128bds_1_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 30.4752
+},
+"DZH318Z0W0F9/02J3|504813d5-5a72-55cc-a90b-f6c60c3f370d|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M256bds_2_v4",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 60.9504,
+"skuName": "Standard_M256bds_2_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 60.9504
+},
+"DZH318Z0W0F9/02J4|ed1a6c82-cf79-5e2f-8fe1-be890cbec373|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M256bds_2_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 12.19008,
+"skuName": "Standard_M256bds_2_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 12.19008
+},
+"DZH318Z0W0F9/02J6|a025d4b5-0fc4-5720-b04c-b6bae272b0a5|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M96bds_2_v4",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 51.141284,
+"skuName": "Standard_M96bds_2_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 51.141284
+},
+"DZH318Z0W0F9/02J7|740df610-bf5e-513c-8ef3-a79dbb0f5be9|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M96bds_2_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 10.228257,
+"skuName": "Standard_M96bds_2_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 10.228257
+},
+"DZH318Z0W0F9/02J9|d30e81f3-c2ec-5c21-babb-d3e6787c0f50|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M176bds_4_v4",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 101.546569,
+"skuName": "Standard_M176bds_4_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 101.546569
+},
+"DZH318Z0W0F9/02JB|8096d46a-6d3b-50d9-b4ba-0fc697ff3a19|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M176bds_4_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 20.309314,
+"skuName": "Standard_M176bds_4_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 20.309314
+},
+"DZH318Z0W0F9/05JR|3fc76108-2b37-5da0-b266-5075398f6817|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M304bds_v4 Spot",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 21.486914,
+"skuName": "Standard_M304bds_v4 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 21.486914
+},
+"DZH318Z0W0F9/05JZ|eb2f1200-2117-592c-b2e4-585d7cc57f64|Consumption|": {
+"armRegionName": "westeurope",
+"meterName": "Standard_M304bds_v4",
+"productName": "Virtual Machines Mbdsv4 series Windows",
+"retailPrice": 107.434569,
+"skuName": "Standard_M304bds_v4",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 107.434569
 },
 "DZH318Z0W0FC/00X2|7a895351-f2bd-5bda-886d-363d68bb8651|Consumption|": {
 "armRegionName": "westeurope",

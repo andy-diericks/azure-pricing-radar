@@ -15,6 +15,40 @@
 9,904 new SKUs</content>
   </entry>
   <entry>
+    <title>Azure pricing changes for 2026-12-03</title>
+    <id>https://andy-diericks.github.io/azure-pricing-radar/#/digests/2026-12-03</id>
+    <link href="https://andy-diericks.github.io/azure-pricing-radar/#/digests/2026-12-03"/>
+    <updated>2026-12-03T10:40:41.608Z</updated>
+    <content type="text">Azure pricing changes for 2026-12-03
+
+610 price drops, 303 price increases, 84 new SKUs
+
+Virtual Machines · Belgium Central
+  B32ls v2 Spot (Belgium Central): +10.0% — $0.71 → $0.78/1 Hour
+  B8als v2 Spot (Belgium Central): +10.0% — $0.26 → $0.29/1 Hour
+  B32ls v2 Spot (Belgium Central): +10.0% — $0.78 → $0.86/1 Hour
+
+Virtual Machines · West Europe
+  NC80adisH100v5 Spot (West Europe): -10.0% — $7.36 → $6.63/1 Hour
+  NC40adsH100v5 Spot (West Europe): -10.0% — $4.43 → $3.98/1 Hour
+  NC40adsH100v5 Spot (West Europe): -10.0% — $3.68 → $3.31/1 Hour
+
+Virtual Machines · France Central
+  ND96isMI300Xv5 Spot (France Central): -10.0% — $13.75 → $12.38/1 Hour
+  ND96isrMI300Xv5 Spot (France Central): -10.0% — $12.81 → $11.53/1 Hour
+  ND96isMI300Xv5 Spot (France Central): -10.0% — $12.81 → $11.53/1 Hour
+
+Virtual Machines · North Europe
+  D32plds v6 Spot (North Europe): +10.0% — $0.46 → $0.50/1 Hour
+  E16ps v6 Spot (North Europe): +10.0% — $0.25 → $0.27/1 Hour
+  E8ps v6 Spot (North Europe): +10.0% — $0.12 → $0.14/1 Hour
+
+Virtual Machines · Sweden Central
+  Standard_M16bds_v3 Spot (Sweden Central): +10.0% — $0.69 → $0.76/1 Hour
+  Standard_M96bds_2_v3 Spot (Sweden Central): +10.0% — $11.91 → $13.10/1 Hour
+  Standard_M128bds_3_v3 Spot (Sweden Central): +10.0% — $15.88 → $17.46/1 Hour</content>
+  </entry>
+  <entry>
     <title>Azure pricing changes for 2026-11-29</title>
     <id>https://andy-diericks.github.io/azure-pricing-radar/#/digests/2026-11-29</id>
     <link href="https://andy-diericks.github.io/azure-pricing-radar/#/digests/2026-11-29"/>
