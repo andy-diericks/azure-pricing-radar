@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-06T22:04:59.236Z",
+  "date": "2026-12-06",
+  "totalDrops": 0,
+  "totalIncreases": 80,
+  "totalNewSkus": 0,
+  "totalRemoved": 0,
+  "sections": [
+    {
+      "scope": "vm-francecentral",
+      "displayName": "Virtual Machines · France Central",
+      "drops": 0,
+      "increases": 80,
+      "newSkus": 0,
+      "removed": 0,
+      "topMovers": [
+        {
+          "skuName": "D2pls v7 Spot",
+          "productName": "Virtual Machines Dplsv7 Series",
+          "armRegionName": "francecentral",
+          "regionDisplay": "France Central",
+          "priceBefore": 0.019958,
+          "priceAfter": 0.02347,
+          "unitOfMeasure": "1 Hour",
+          "pctChange": 17.6,
+          "direction": "increase"
+        },
+        {
+          "skuName": "D2pls v7",
+          "productName": "Virtual Machines Dplsv7 Series",
+          "armRegionName": "francecentral",
+          "regionDisplay": "France Central",
+          "priceBefore": 0.108,
+          "priceAfter": 0.127,
+          "unitOfMeasure": "1 Hour",
+          "pctChange": 17.6,
+          "direction": "increase"
+        },
+        {
+          "skuName": "D16pls v7 Spot",
+          "productName": "Virtual Machines Dplsv7 Series",
+          "armRegionName": "francecentral",
+          "regionDisplay": "France Central",
+          "priceBefore": 0.160037,
+          "priceAfter": 0.187018,
+          "unitOfMeasure": "1 Hour",
+          "pctChange": 16.9,
+          "direction": "increase"
+        }
+      ]
+    }
+  ]
+}

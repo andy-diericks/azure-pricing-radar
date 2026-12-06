@@ -15,6 +15,20 @@
 9,904 new SKUs</content>
   </entry>
   <entry>
+    <title>Azure pricing changes for 2026-12-06</title>
+    <id>https://andy-diericks.github.io/azure-pricing-radar/#/digests/2026-12-06</id>
+    <link href="https://andy-diericks.github.io/azure-pricing-radar/#/digests/2026-12-06"/>
+    <updated>2026-12-06T22:04:59.236Z</updated>
+    <content type="text">Azure pricing changes for 2026-12-06
+
+80 price increases
+
+Virtual Machines · France Central
+  D2pls v7 Spot (France Central): +17.6% — $0.02 → $0.02/1 Hour
+  D2pls v7 (France Central): +17.6% — $0.11 → $0.13/1 Hour
+  D16pls v7 Spot (France Central): +16.9% — $0.16 → $0.19/1 Hour</content>
+  </entry>
+  <entry>
     <title>Azure pricing changes for 2026-12-03</title>
     <id>https://andy-diericks.github.io/azure-pricing-radar/#/digests/2026-12-03</id>
     <link href="https://andy-diericks.github.io/azure-pricing-radar/#/digests/2026-12-03"/>
