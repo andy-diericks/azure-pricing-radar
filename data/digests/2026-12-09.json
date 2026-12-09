@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-12-09T15:31:16.360Z",
+  "date": "2026-12-09",
+  "totalDrops": 0,
+  "totalIncreases": 0,
+  "totalNewSkus": 68,
+  "totalRemoved": 0,
+  "sections": [
+    {
+      "scope": "vm-francecentral",
+      "displayName": "Virtual Machines · France Central",
+      "drops": 0,
+      "increases": 0,
+      "newSkus": 68,
+      "removed": 0,
+      "topMovers": []
+    }
+  ]
+}

@@ -3472,7 +3472,7 @@
 "meterName": "D4pls v7",
 "productName": "Virtual Machines Dplsv7 Series",
 "retailPrice": 0.253,
-"savingsPlanPrice": 0.14756,
+"savingsPlanPrice": 0.17204,
 "skuName": "D4pls v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.253
@@ -3491,7 +3491,7 @@
 "meterName": "D96pls v7",
 "productName": "Virtual Machines Dplsv7 Series",
 "retailPrice": 6.074,
-"savingsPlanPrice": 3.53464,
+"savingsPlanPrice": 4.13032,
 "skuName": "D96pls v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 6.074
@@ -63251,5 +63251,617 @@
 "skuName": "E128-64ads v7 Spot",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 2.015429
+},
+"DZH318Z0V5ZX/02FT|93e24dd5-ad65-52f9-a71f-5da9f263e472|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D64ls_v7",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 4.705,
+"skuName": "Standard_D64ls_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 4.705
+},
+"DZH318Z0V5ZX/02FV|b29992f4-911a-5f6d-9bc6-41b448322f0a|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D192ls_v7",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 14.116,
+"skuName": "Standard_D192ls_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 14.116
+},
+"DZH318Z0V5ZX/02FX|329f12b2-fb4c-5b34-b9cb-7d694c5fb4b9|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D2ls_v7",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 0.147,
+"skuName": "Standard_D2ls_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.147
+},
+"DZH318Z0V5ZX/02G6|771bcd9c-14c9-5509-87ee-924c04fd7521|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D8ls_v7",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 0.588,
+"skuName": "Standard_D8ls_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.588
+},
+"DZH318Z0V5ZX/02GK|05d5d932-59b8-5af9-b082-a926b015ff59|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D248ls_v7 Spot",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 3.6466,
+"skuName": "Standard_D248ls_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 3.6466
+},
+"DZH318Z0V5ZX/02GL|f2ce382f-ed35-5b88-8db4-a127fc8ba126|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D96ls_v7 Spot",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 1.4116,
+"skuName": "Standard_D96ls_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.4116
+},
+"DZH318Z0V5ZX/02GT|388f5197-6cd4-542f-b9f0-e7a2c32aa637|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D128ls_v7",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 9.411,
+"skuName": "Standard_D128ls_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 9.411
+},
+"DZH318Z0V5ZX/02GW|c65a7b6c-f5a3-5261-92ef-bfe32b0b950d|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D248ls_v7",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 18.233,
+"skuName": "Standard_D248ls_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 18.233
+},
+"DZH318Z0V5ZX/02H5|46daa7d4-19c4-5797-bfc1-55758179664f|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D64ls_v7 Spot",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 0.941,
+"skuName": "Standard_D64ls_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.941
+},
+"DZH318Z0V5ZX/02HP|fc0fd8c8-7263-508e-8ce3-edb4a65f9bc6|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D8ls_v7 Spot",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 0.1176,
+"skuName": "Standard_D8ls_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.1176
+},
+"DZH318Z0V5ZX/02HR|cefaacd0-de1e-5574-9be3-94af00151d78|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D16ls_v7 Spot",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 0.2352,
+"skuName": "Standard_D16ls_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.2352
+},
+"DZH318Z0V5ZX/02HT|c4cb17b8-90fa-52ca-b569-5b56c5b829f4|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D4ls_v7",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 0.294,
+"skuName": "Standard_D4ls_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.294
+},
+"DZH318Z0V5ZX/02J1|b5edb081-5da5-54ef-a29d-4e989fc90643|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D128ls_v7 Spot",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 1.8822,
+"skuName": "Standard_D128ls_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.8822
+},
+"DZH318Z0V5ZX/02J3|fb2c5218-ac97-5f7b-81f1-a1f75ac1a45c|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D48ls_v7",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 3.529,
+"skuName": "Standard_D48ls_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 3.529
+},
+"DZH318Z0V5ZX/02J9|80a6a373-c237-5434-99df-5864d60f920d|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D96ls_v7",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 7.058,
+"skuName": "Standard_D96ls_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 7.058
+},
+"DZH318Z0V5ZX/02K5|9dc27113-265f-52e9-9d97-ddf352e4248d|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D192ls_v7 Spot",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 2.8232,
+"skuName": "Standard_D192ls_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 2.8232
+},
+"DZH318Z0V5ZX/02KB|0e54d3cb-b4d0-579b-bfda-eb22df6ee5b2|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D32ls_v7 Spot",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 0.4706,
+"skuName": "Standard_D32ls_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.4706
+},
+"DZH318Z0V5ZX/02LB|240e5632-abf0-5ffa-b52f-95d281693774|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D32ls_v7",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 2.353,
+"skuName": "Standard_D32ls_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 2.353
+},
+"DZH318Z0V5ZX/02M9|373061e6-dd0f-5ef1-b301-b4def412065c|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D4ls_v7 Spot",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 0.0588,
+"skuName": "Standard_D4ls_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0588
+},
+"DZH318Z0V5ZX/02N8|8586630e-6474-53e4-9ed9-92fc070a8060|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D16ls_v7",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 1.176,
+"skuName": "Standard_D16ls_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.176
+},
+"DZH318Z0V5ZX/02NZ|53b3b36a-dd85-5a88-bca6-d9634267ea1b|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D48ls_v7 Spot",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 0.7058,
+"skuName": "Standard_D48ls_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.7058
+},
+"DZH318Z0V5ZX/02RP|a64d6a4d-f4ee-54e7-b225-0ad529db8e22|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D2ls_v7 Spot",
+"productName": "Virtual Machines Dlsv7-series Linux",
+"retailPrice": 0.0294,
+"skuName": "Standard_D2ls_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0294
+},
+"DZH318Z0V603/01J2|4faf905c-c0f2-5e95-b9d8-56119f60d36c|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D4s_v7",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 0.349,
+"skuName": "Standard_D4s_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.349
+},
+"DZH318Z0V603/01J5|738c42d9-7d05-5f53-b83b-7633f62a4089|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D64s_v7 Spot",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 1.1158,
+"skuName": "Standard_D64s_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.1158
+},
+"DZH318Z0V603/01J9|3838f5a2-26ad-5d7c-bd80-2c5303551ed8|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D248s_v7",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 21.618,
+"skuName": "Standard_D248s_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 21.618
+},
+"DZH318Z0V603/01JB|cab39423-e8e1-55cc-9096-f8e1ddffa07b|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D96s_v7",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 8.368,
+"skuName": "Standard_D96s_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 8.368
+},
+"DZH318Z0V603/01JF|97a25ec0-00f4-541b-8e64-ae2f670ee692|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D48s_v7",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 4.184,
+"skuName": "Standard_D48s_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 4.184
+},
+"DZH318Z0V603/01JG|71142096-f51f-5923-aca7-ba1cde9816c4|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D48s_v7 Spot",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 0.8368,
+"skuName": "Standard_D48s_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.8368
+},
+"DZH318Z0V603/01JJ|e619fd38-1974-56b4-9343-1e88a1783ad7|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D4s_v7 Spot",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 0.0698,
+"skuName": "Standard_D4s_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0698
+},
+"DZH318Z0V603/01JM|fc80a5aa-8ff5-50f2-85d0-496ff38edf1a|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D8s_v7",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 0.697,
+"skuName": "Standard_D8s_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.697
+},
+"DZH318Z0V603/01JQ|e5c36635-87df-553b-8bfb-4cf3d0c39fea|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D16s_v7",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 1.395,
+"skuName": "Standard_D16s_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.395
+},
+"DZH318Z0V603/01JR|466d60d0-940d-50f3-804c-345df4afbd48|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D372s_v7",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 32.426,
+"skuName": "Standard_D372s_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 32.426
+},
+"DZH318Z0V603/01JS|57f472f0-edc9-50de-a91e-ed5d1f0b3a99|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D32s_v7 Spot",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 0.5578,
+"skuName": "Standard_D32s_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.5578
+},
+"DZH318Z0V603/01JT|c9071310-5223-5c9c-bad3-8e7d32f13736|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D128s_v7",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 11.158,
+"skuName": "Standard_D128s_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 11.158
+},
+"DZH318Z0V603/01KB|87639fe9-0b22-561f-90e3-5e6cadb1503f|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D192s_v7",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 16.736,
+"skuName": "Standard_D192s_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 16.736
+},
+"DZH318Z0V603/01KF|b8b88ab1-8e10-561b-a929-06aff428a48e|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D64s_v7",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 5.579,
+"skuName": "Standard_D64s_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 5.579
+},
+"DZH318Z0V603/01KN|c14d7551-7809-5ce6-b201-e061eb9c7e3c|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D2s_v7",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 0.174,
+"skuName": "Standard_D2s_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.174
+},
+"DZH318Z0V603/01KP|df224587-c544-5c27-8f24-d1f8b8f1aae4|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D96s_v7 Spot",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 1.6736,
+"skuName": "Standard_D96s_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.6736
+},
+"DZH318Z0V603/01KR|5e56e62a-5ebe-561d-a53f-15139f40adf0|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D128s_v7 Spot",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 2.2316,
+"skuName": "Standard_D128s_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 2.2316
+},
+"DZH318Z0V603/01KX|ee91f0bb-d7ae-5f3b-b0a3-3c865ca706b1|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D248s_v7 Spot",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 4.3236,
+"skuName": "Standard_D248s_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 4.3236
+},
+"DZH318Z0V603/01LB|719b2273-b5c0-57fa-9fbd-afbf15624075|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D8s_v7 Spot",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 0.1394,
+"skuName": "Standard_D8s_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.1394
+},
+"DZH318Z0V603/01LF|7d614084-0261-5213-ac62-ee701e934653|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D192s_v7 Spot",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 3.3472,
+"skuName": "Standard_D192s_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 3.3472
+},
+"DZH318Z0V603/01LM|a2b68319-0b41-5d37-89aa-a47b7633a9c5|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D2s_v7 Spot",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 0.0348,
+"skuName": "Standard_D2s_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0348
+},
+"DZH318Z0V603/01LR|900db938-8eb7-5c6e-bce4-0531d0a26184|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D32s_v7",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 2.789,
+"skuName": "Standard_D32s_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 2.789
+},
+"DZH318Z0V603/01N1|49e423ed-4f74-5372-9f0e-ce3aa7203e1f|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D372s_v7 Spot",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 6.4852,
+"skuName": "Standard_D372s_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 6.4852
+},
+"DZH318Z0V603/01P1|f3b4d1a0-ccee-5217-9b68-079171b29417|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D16s_v7 Spot",
+"productName": "Virtual Machines Dsv7-series Linux",
+"retailPrice": 0.279,
+"skuName": "Standard_D16s_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.279
+},
+"DZH318Z0V60C/03L3|cda35390-09fc-5731-a5e5-c99d1c58ef01|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D128lds_v7 Spot",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 2.2564,
+"skuName": "Standard_D128lds_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 2.2564
+},
+"DZH318Z0V60C/03L8|9f4bf3ad-4543-52f4-8925-166442ba6361|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D16lds_v7 Spot",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 0.282,
+"skuName": "Standard_D16lds_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.282
+},
+"DZH318Z0V60C/03L9|be6237fc-cfac-5b44-b0e5-58b9c12f95a7|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D8lds_v7",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 0.705,
+"skuName": "Standard_D8lds_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.705
+},
+"DZH318Z0V60C/03LL|35cd7f8c-5de3-5163-a02a-21f0ffc8f8fc|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D128lds_v7",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 11.282,
+"skuName": "Standard_D128lds_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 11.282
+},
+"DZH318Z0V60C/03LM|5f24d697-32cd-5d68-b64c-856240eeaba7|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D64lds_v7 Spot",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 1.1282,
+"skuName": "Standard_D64lds_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.1282
+},
+"DZH318Z0V60C/03LN|46131a8a-745a-5027-b631-bffa474d81e6|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D248lds_v7 Spot",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 4.372,
+"skuName": "Standard_D248lds_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 4.372
+},
+"DZH318Z0V60C/03LP|ae3a0cda-216b-5b1e-8851-11c9547b26c1|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D32lds_v7",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 2.821,
+"skuName": "Standard_D32lds_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 2.821
+},
+"DZH318Z0V60C/03LQ|7858bbc6-18d7-5d7a-a169-f7e01a32759d|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D16lds_v7",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 1.41,
+"skuName": "Standard_D16lds_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.41
+},
+"DZH318Z0V60C/03LR|5c822cb4-5eb4-5261-bfc3-d7327e63d331|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D96lds_v7 Spot",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 1.6924,
+"skuName": "Standard_D96lds_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.6924
+},
+"DZH318Z0V60C/03LS|45dc1a47-f509-5cb7-ac99-0ee8aaf0d74b|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D248lds_v7",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 21.86,
+"skuName": "Standard_D248lds_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 21.86
+},
+"DZH318Z0V60C/03LT|ef73bb71-df49-554c-b757-a6974605e8d8|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D32lds_v7 Spot",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 0.5642,
+"skuName": "Standard_D32lds_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.5642
+},
+"DZH318Z0V60C/03LV|d1dd37dc-6955-5c13-b505-562141db7273|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D64lds_v7",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 5.641,
+"skuName": "Standard_D64lds_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 5.641
+},
+"DZH318Z0V60C/03LW|af2ccbd3-1d98-5fef-8a12-58f083c99f6a|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D192lds_v7 Spot",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 3.3848,
+"skuName": "Standard_D192lds_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 3.3848
+},
+"DZH318Z0V60C/03LX|b18f9dc9-8d4a-5f60-b74e-93dac68f06ee|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D2lds_v7 Spot",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 0.0352,
+"skuName": "Standard_D2lds_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0352
+},
+"DZH318Z0V60C/03M3|94b405d2-0a2a-5eeb-a8f8-0bf753bd2789|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D48lds_v7 Spot",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 0.8462,
+"skuName": "Standard_D48lds_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.8462
+},
+"DZH318Z0V60C/03M5|5c15e4f5-24ee-58c1-b033-666d32a79ad7|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D8lds_v7 Spot",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 0.141,
+"skuName": "Standard_D8lds_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.141
+},
+"DZH318Z0V60C/03M7|fd2141e1-b00e-57a1-89d5-9fafb0f8302e|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D96lds_v7",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 8.462,
+"skuName": "Standard_D96lds_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 8.462
+},
+"DZH318Z0V60C/03M8|e8c9d817-82a2-5b92-b77a-176c7fdb9ee4|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D4lds_v7",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 0.353,
+"skuName": "Standard_D4lds_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.353
+},
+"DZH318Z0V60C/03MF|0384ed41-944a-5203-98fe-4eba8f3fad83|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D4lds_v7 Spot",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 0.0706,
+"skuName": "Standard_D4lds_v7 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0706
+},
+"DZH318Z0V60C/03MG|1f2f6e3f-07d9-50df-bf54-574fef0daf7c|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D192lds_v7",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 16.924,
+"skuName": "Standard_D192lds_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 16.924
+},
+"DZH318Z0V60C/03MK|86409cda-7fb2-5c34-85ae-34c49cf8f91b|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D48lds_v7",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 4.231,
+"skuName": "Standard_D48lds_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 4.231
+},
+"DZH318Z0V60C/03QG|2335b34f-a417-5e0c-9e9f-50c0a82527d6|Consumption|": {
+"armRegionName": "francecentral",
+"meterName": "Standard_D2lds_v7",
+"productName": "Virtual Machines Dldsv7-series Linux",
+"retailPrice": 0.176,
+"skuName": "Standard_D2lds_v7",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.176
 }
 }
