@@ -63455,6 +63455,7 @@
 "meterName": "Standard_D64ls_v7",
 "productName": "Virtual Machines Dlsv7-series Linux",
 "retailPrice": 4.705,
+"savingsPlanPrice": 3.342432,
 "skuName": "Standard_D64ls_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 4.705
@@ -63464,6 +63465,7 @@
 "meterName": "Standard_D192ls_v7",
 "productName": "Virtual Machines Dlsv7-series Linux",
 "retailPrice": 14.116,
+"savingsPlanPrice": 10.0280064,
 "skuName": "Standard_D192ls_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 14.116
@@ -63473,6 +63475,7 @@
 "meterName": "Standard_D2ls_v7",
 "productName": "Virtual Machines Dlsv7-series Linux",
 "retailPrice": 0.147,
+"savingsPlanPrice": 0.1044288,
 "skuName": "Standard_D2ls_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.147
@@ -63482,6 +63485,7 @@
 "meterName": "Standard_D8ls_v7",
 "productName": "Virtual Machines Dlsv7-series Linux",
 "retailPrice": 0.588,
+"savingsPlanPrice": 0.4177152,
 "skuName": "Standard_D8ls_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.588
@@ -63509,6 +63513,7 @@
 "meterName": "Standard_D128ls_v7",
 "productName": "Virtual Machines Dlsv7-series Linux",
 "retailPrice": 9.411,
+"savingsPlanPrice": 6.6855744,
 "skuName": "Standard_D128ls_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 9.411
@@ -63518,6 +63523,7 @@
 "meterName": "Standard_D248ls_v7",
 "productName": "Virtual Machines Dlsv7-series Linux",
 "retailPrice": 18.233,
+"savingsPlanPrice": 12.9527232,
 "skuName": "Standard_D248ls_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 18.233
@@ -63554,6 +63560,7 @@
 "meterName": "Standard_D4ls_v7",
 "productName": "Virtual Machines Dlsv7-series Linux",
 "retailPrice": 0.294,
+"savingsPlanPrice": 0.2088576,
 "skuName": "Standard_D4ls_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.294
@@ -63572,6 +63579,7 @@
 "meterName": "Standard_D48ls_v7",
 "productName": "Virtual Machines Dlsv7-series Linux",
 "retailPrice": 3.529,
+"savingsPlanPrice": 2.5070016,
 "skuName": "Standard_D48ls_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 3.529
@@ -63581,6 +63589,7 @@
 "meterName": "Standard_D96ls_v7",
 "productName": "Virtual Machines Dlsv7-series Linux",
 "retailPrice": 7.058,
+"savingsPlanPrice": 5.0140032,
 "skuName": "Standard_D96ls_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 7.058
@@ -63608,6 +63617,7 @@
 "meterName": "Standard_D32ls_v7",
 "productName": "Virtual Machines Dlsv7-series Linux",
 "retailPrice": 2.353,
+"savingsPlanPrice": 1.6715712,
 "skuName": "Standard_D32ls_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 2.353
@@ -63626,6 +63636,7 @@
 "meterName": "Standard_D16ls_v7",
 "productName": "Virtual Machines Dlsv7-series Linux",
 "retailPrice": 1.176,
+"savingsPlanPrice": 0.8354304,
 "skuName": "Standard_D16ls_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 1.176
@@ -63869,6 +63880,7 @@
 "meterName": "Standard_D4s_v7",
 "productName": "Virtual Machines Dsv7-series Linux",
 "retailPrice": 0.349,
+"savingsPlanPrice": 0.2483833,
 "skuName": "Standard_D4s_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.349
@@ -63887,6 +63899,7 @@
 "meterName": "Standard_D248s_v7",
 "productName": "Virtual Machines Dsv7-series Linux",
 "retailPrice": 21.618,
+"savingsPlanPrice": 15.3855306,
 "skuName": "Standard_D248s_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 21.618
@@ -63896,6 +63909,7 @@
 "meterName": "Standard_D96s_v7",
 "productName": "Virtual Machines Dsv7-series Linux",
 "retailPrice": 8.368,
+"savingsPlanPrice": 5.9555056,
 "skuName": "Standard_D96s_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 8.368
@@ -63905,6 +63919,7 @@
 "meterName": "Standard_D48s_v7",
 "productName": "Virtual Machines Dsv7-series Linux",
 "retailPrice": 4.184,
+"savingsPlanPrice": 2.9777528,
 "skuName": "Standard_D48s_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 4.184
@@ -63932,6 +63947,7 @@
 "meterName": "Standard_D8s_v7",
 "productName": "Virtual Machines Dsv7-series Linux",
 "retailPrice": 0.697,
+"savingsPlanPrice": 0.4960549,
 "skuName": "Standard_D8s_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.697
@@ -63941,6 +63957,7 @@
 "meterName": "Standard_D16s_v7",
 "productName": "Virtual Machines Dsv7-series Linux",
 "retailPrice": 1.395,
+"savingsPlanPrice": 0.9928215,
 "skuName": "Standard_D16s_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 1.395
@@ -63950,6 +63967,7 @@
 "meterName": "Standard_D372s_v7",
 "productName": "Virtual Machines Dsv7-series Linux",
 "retailPrice": 32.426,
+"savingsPlanPrice": 23.0775842,
 "skuName": "Standard_D372s_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 32.426
@@ -63968,6 +63986,7 @@
 "meterName": "Standard_D128s_v7",
 "productName": "Virtual Machines Dsv7-series Linux",
 "retailPrice": 11.158,
+"savingsPlanPrice": 7.9411486,
 "skuName": "Standard_D128s_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 11.158
@@ -63977,6 +63996,7 @@
 "meterName": "Standard_D192s_v7",
 "productName": "Virtual Machines Dsv7-series Linux",
 "retailPrice": 16.736,
+"savingsPlanPrice": 11.9110112,
 "skuName": "Standard_D192s_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 16.736
@@ -63986,6 +64006,7 @@
 "meterName": "Standard_D64s_v7",
 "productName": "Virtual Machines Dsv7-series Linux",
 "retailPrice": 5.579,
+"savingsPlanPrice": 3.9705743,
 "skuName": "Standard_D64s_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 5.579
@@ -63995,6 +64016,7 @@
 "meterName": "Standard_D2s_v7",
 "productName": "Virtual Machines Dsv7-series Linux",
 "retailPrice": 0.174,
+"savingsPlanPrice": 0.1238358,
 "skuName": "Standard_D2s_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.174
@@ -64058,6 +64080,7 @@
 "meterName": "Standard_D32s_v7",
 "productName": "Virtual Machines Dsv7-series Linux",
 "retailPrice": 2.789,
+"savingsPlanPrice": 1.9849313,
 "skuName": "Standard_D32s_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 2.789
@@ -64301,6 +64324,7 @@
 "meterName": "Standard_D8lds_v7",
 "productName": "Virtual Machines Dldsv7-series Linux",
 "retailPrice": 0.705,
+"savingsPlanPrice": 0.5234625,
 "skuName": "Standard_D8lds_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.705
@@ -64310,6 +64334,7 @@
 "meterName": "Standard_D128lds_v7",
 "productName": "Virtual Machines Dldsv7-series Linux",
 "retailPrice": 11.282,
+"savingsPlanPrice": 8.376885,
 "skuName": "Standard_D128lds_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 11.282
@@ -64337,6 +64362,7 @@
 "meterName": "Standard_D32lds_v7",
 "productName": "Virtual Machines Dldsv7-series Linux",
 "retailPrice": 2.821,
+"savingsPlanPrice": 2.0945925,
 "skuName": "Standard_D32lds_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 2.821
@@ -64346,6 +64372,7 @@
 "meterName": "Standard_D16lds_v7",
 "productName": "Virtual Machines Dldsv7-series Linux",
 "retailPrice": 1.41,
+"savingsPlanPrice": 1.046925,
 "skuName": "Standard_D16lds_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 1.41
@@ -64364,6 +64391,7 @@
 "meterName": "Standard_D248lds_v7",
 "productName": "Virtual Machines Dldsv7-series Linux",
 "retailPrice": 21.86,
+"savingsPlanPrice": 16.23105,
 "skuName": "Standard_D248lds_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 21.86
@@ -64382,6 +64410,7 @@
 "meterName": "Standard_D64lds_v7",
 "productName": "Virtual Machines Dldsv7-series Linux",
 "retailPrice": 5.641,
+"savingsPlanPrice": 4.1884425,
 "skuName": "Standard_D64lds_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 5.641
@@ -64427,6 +64456,7 @@
 "meterName": "Standard_D96lds_v7",
 "productName": "Virtual Machines Dldsv7-series Linux",
 "retailPrice": 8.462,
+"savingsPlanPrice": 6.283035,
 "skuName": "Standard_D96lds_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 8.462
@@ -64436,6 +64466,7 @@
 "meterName": "Standard_D4lds_v7",
 "productName": "Virtual Machines Dldsv7-series Linux",
 "retailPrice": 0.353,
+"savingsPlanPrice": 0.2621025,
 "skuName": "Standard_D4lds_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.353
@@ -64454,6 +64485,7 @@
 "meterName": "Standard_D192lds_v7",
 "productName": "Virtual Machines Dldsv7-series Linux",
 "retailPrice": 16.924,
+"savingsPlanPrice": 12.56607,
 "skuName": "Standard_D192lds_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 16.924
@@ -64463,6 +64495,7 @@
 "meterName": "Standard_D48lds_v7",
 "productName": "Virtual Machines Dldsv7-series Linux",
 "retailPrice": 4.231,
+"savingsPlanPrice": 3.1415175,
 "skuName": "Standard_D48lds_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 4.231
@@ -64472,6 +64505,7 @@
 "meterName": "Standard_D2lds_v7",
 "productName": "Virtual Machines Dldsv7-series Linux",
 "retailPrice": 0.176,
+"savingsPlanPrice": 0.13068,
 "skuName": "Standard_D2lds_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.176
