@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-12-18T08:49:42.553Z",
+  "date": "2026-12-18",
+  "totalDrops": 0,
+  "totalIncreases": 0,
+  "totalNewSkus": 150,
+  "totalRemoved": 0,
+  "sections": [
+    {
+      "scope": "storage-belgium",
+      "displayName": "Storage · Belgium Central",
+      "drops": 0,
+      "increases": 0,
+      "newSkus": 2,
+      "removed": 0,
+      "topMovers": []
+    },
+    {
+      "scope": "vm-francecentral",
+      "displayName": "Virtual Machines · France Central",
+      "drops": 0,
+      "increases": 0,
+      "newSkus": 148,
+      "removed": 0,
+      "topMovers": []
+    }
+  ]
+}

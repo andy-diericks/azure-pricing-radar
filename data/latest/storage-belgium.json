@@ -4751,6 +4751,24 @@
 "unitOfMeasure": "1 GB",
 "unitPrice": 0.02
 },
+"DZH318Z0BZ26/009T|0df00857-99bc-a678-fe81-f10cee9291c8|Consumption|": {
+"armRegionName": "belgiumcentral",
+"meterName": "Turbo Bandwidth Provisioned (gbps)",
+"productName": "Storage - Bandwidth",
+"retailPrice": 78.0,
+"skuName": "Turbo",
+"unitOfMeasure": "1/Month",
+"unitPrice": 78.0
+},
+"DZH318Z0BZ26/009T|fe3b7b52-41b2-bc5c-5182-c57480ccdd28|Consumption|": {
+"armRegionName": "belgiumcentral",
+"meterName": "Turbo TPS Provisioned",
+"productName": "Storage - Bandwidth",
+"retailPrice": 78.0,
+"skuName": "Turbo",
+"unitOfMeasure": "1/Month",
+"unitPrice": 78.0
+},
 "DZH318Z0C120/033X|3d490959-5163-5d22-92ca-77a7d6a3a912|Consumption|": {
 "armRegionName": "belgiumcentral",
 "meterName": "Cold ZRS Early Delete",

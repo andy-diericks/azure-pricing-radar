@@ -1,0 +1,28 @@
+{
+ "scope": "storage-belgium",
+ "at": "2026-12-18T08:49:12.450285+00:00",
+ "added": [
+  {
+   "key": "DZH318Z0BZ26/009T|0df00857-99bc-a678-fe81-f10cee9291c8|Consumption|",
+   "retailPrice": 78.0,
+   "unitPrice": 78.0,
+   "unitOfMeasure": "1/Month",
+   "productName": "Storage - Bandwidth",
+   "skuName": "Turbo",
+   "meterName": "Turbo Bandwidth Provisioned (gbps)",
+   "armRegionName": "belgiumcentral"
+  },
+  {
+   "key": "DZH318Z0BZ26/009T|fe3b7b52-41b2-bc5c-5182-c57480ccdd28|Consumption|",
+   "retailPrice": 78.0,
+   "unitPrice": 78.0,
+   "unitOfMeasure": "1/Month",
+   "productName": "Storage - Bandwidth",
+   "skuName": "Turbo",
+   "meterName": "Turbo TPS Provisioned",
+   "armRegionName": "belgiumcentral"
+  }
+ ],
+ "removed": [],
+ "changed": []
+}
