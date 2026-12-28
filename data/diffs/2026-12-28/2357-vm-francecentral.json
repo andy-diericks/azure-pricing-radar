@@ -1,0 +1,250 @@
+{
+ "scope": "vm-francecentral",
+ "at": "2026-12-28T23:57:49.655335+00:00",
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "key": "DZH318Z0BQ4L/00JQ|16103513-9f81-481d-9a47-5595d8b71988|Consumption|",
+   "before": {
+    "armRegionName": "francecentral",
+    "meterName": "E2 v3/E2s v3",
+    "productName": "Virtual Machines Ev3 Series",
+    "retailPrice": 0.156,
+    "skuName": "E2 v3",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.156
+   },
+   "after": {
+    "retailPrice": 0.156,
+    "unitPrice": 0.156,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Ev3 Series",
+    "skuName": "E2 v3",
+    "meterName": "E2 v3/E2s v3",
+    "armRegionName": "francecentral",
+    "savingsPlanPrice": 0.11856
+   }
+  },
+  {
+   "key": "DZH318Z0BQ4L/00R0|3b9e816e-fec8-4e97-9b26-ffaa865b4d22|Consumption|",
+   "before": {
+    "armRegionName": "francecentral",
+    "meterName": "E8 v3/E8s v3",
+    "productName": "Virtual Machines Ev3 Series",
+    "retailPrice": 0.624,
+    "skuName": "E8 v3",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.624
+   },
+   "after": {
+    "retailPrice": 0.624,
+    "unitPrice": 0.624,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Ev3 Series",
+    "skuName": "E8 v3",
+    "meterName": "E8 v3/E8s v3",
+    "armRegionName": "francecentral",
+    "savingsPlanPrice": 0.47424
+   }
+  },
+  {
+   "key": "DZH318Z0BQ34/00TK|57e43bd3-c0e9-41f3-8029-04f1e33968f2|Consumption|",
+   "before": {
+    "armRegionName": "francecentral",
+    "meterName": "D14 v2/DS14 v2",
+    "productName": "Virtual Machines Dv2 Series",
+    "retailPrice": 1.874,
+    "skuName": "D14 v2",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 1.874
+   },
+   "after": {
+    "retailPrice": 1.874,
+    "unitPrice": 1.874,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Dv2 Series",
+    "skuName": "D14 v2",
+    "meterName": "D14 v2/DS14 v2",
+    "armRegionName": "francecentral",
+    "savingsPlanPrice": 1.42424
+   }
+  },
+  {
+   "key": "DZH318Z0BQ34/01CK|5ee19618-0a04-4947-acd2-e4cfc31d93d3|Consumption|",
+   "before": {
+    "armRegionName": "francecentral",
+    "meterName": "D4 v2/DS4 v2",
+    "productName": "Virtual Machines Dv2 Series",
+    "retailPrice": 0.702,
+    "skuName": "D4 v2",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.702
+   },
+   "after": {
+    "retailPrice": 0.702,
+    "unitPrice": 0.702,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Dv2 Series",
+    "skuName": "D4 v2",
+    "meterName": "D4 v2/DS4 v2",
+    "armRegionName": "francecentral",
+    "savingsPlanPrice": 0.53352
+   }
+  },
+  {
+   "key": "DZH318Z0BQ34/00R6|a53c1951-b58b-4b08-b525-2dbc1a86d983|Consumption|",
+   "before": {
+    "armRegionName": "francecentral",
+    "meterName": "D11 v2/DS11 v2",
+    "productName": "Virtual Machines Dv2 Series",
+    "retailPrice": 0.234,
+    "skuName": "D11 v2",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.234
+   },
+   "after": {
+    "retailPrice": 0.234,
+    "unitPrice": 0.234,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Dv2 Series",
+    "skuName": "D11 v2",
+    "meterName": "D11 v2/DS11 v2",
+    "armRegionName": "francecentral",
+    "savingsPlanPrice": 0.17784
+   }
+  },
+  {
+   "key": "DZH318Z0BQ34/015G|b29b5528-eff2-4921-b364-6b13d8328a22|Consumption|",
+   "before": {
+    "armRegionName": "francecentral",
+    "meterName": "D3 v2/DS3 v2",
+    "productName": "Virtual Machines Dv2 Series",
+    "retailPrice": 0.351,
+    "skuName": "D3 v2",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.351
+   },
+   "after": {
+    "retailPrice": 0.351,
+    "unitPrice": 0.351,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Dv2 Series",
+    "skuName": "D3 v2",
+    "meterName": "D3 v2/DS3 v2",
+    "armRegionName": "francecentral",
+    "savingsPlanPrice": 0.26676
+   }
+  },
+  {
+   "key": "DZH318Z0BQ34/00NR|b5d29d2a-1a24-4612-aa8b-9c901c668329|Consumption|",
+   "before": {
+    "armRegionName": "francecentral",
+    "meterName": "D15 v2/DS15 v2",
+    "productName": "Virtual Machines Dv2 Series",
+    "retailPrice": 2.343,
+    "skuName": "D15 v2",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 2.343
+   },
+   "after": {
+    "retailPrice": 2.343,
+    "unitPrice": 2.343,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Dv2 Series",
+    "skuName": "D15 v2",
+    "meterName": "D15 v2/DS15 v2",
+    "armRegionName": "francecentral",
+    "savingsPlanPrice": 1.78068
+   }
+  },
+  {
+   "key": "DZH318Z0BQ4L/00K4|d5c8d17f-7e44-4894-bd6c-b1bc938ca773|Consumption|",
+   "before": {
+    "armRegionName": "francecentral",
+    "meterName": "E16 v3/E16s v3",
+    "productName": "Virtual Machines Ev3 Series",
+    "retailPrice": 1.248,
+    "skuName": "E16 v3",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 1.248
+   },
+   "after": {
+    "retailPrice": 1.248,
+    "unitPrice": 1.248,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Ev3 Series",
+    "skuName": "E16 v3",
+    "meterName": "E16 v3/E16s v3",
+    "armRegionName": "francecentral",
+    "savingsPlanPrice": 0.94848
+   }
+  },
+  {
+   "key": "DZH318Z0BQ4L/00MH|dc646834-8479-4eed-a4f1-7b4eaef94545|Consumption|",
+   "before": {
+    "armRegionName": "francecentral",
+    "meterName": "E32 v3/E32s v3",
+    "productName": "Virtual Machines Ev3 Series",
+    "retailPrice": 2.496,
+    "skuName": "E32 v3",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 2.496
+   },
+   "after": {
+    "retailPrice": 2.496,
+    "unitPrice": 2.496,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Ev3 Series",
+    "skuName": "E32 v3",
+    "meterName": "E32 v3/E32s v3",
+    "armRegionName": "francecentral",
+    "savingsPlanPrice": 1.89696
+   }
+  },
+  {
+   "key": "DZH318Z0BQ34/010M|e81b5837-d947-4370-8fab-fd7ef74a42ad|Consumption|",
+   "before": {
+    "armRegionName": "francecentral",
+    "meterName": "D13 v2/DS13 v2",
+    "productName": "Virtual Machines Dv2 Series",
+    "retailPrice": 0.937,
+    "skuName": "D13 v2",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.937
+   },
+   "after": {
+    "retailPrice": 0.937,
+    "unitPrice": 0.937,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Dv2 Series",
+    "skuName": "D13 v2",
+    "meterName": "D13 v2/DS13 v2",
+    "armRegionName": "francecentral",
+    "savingsPlanPrice": 0.71212
+   }
+  },
+  {
+   "key": "DZH318Z0BQ4L/00SD|f896d79b-e4f3-41ad-bfbd-e5f4335b4d93|Consumption|",
+   "before": {
+    "armRegionName": "francecentral",
+    "meterName": "E4 v3/E4s v3",
+    "productName": "Virtual Machines Ev3 Series",
+    "retailPrice": 0.312,
+    "skuName": "E4 v3",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.312
+   },
+   "after": {
+    "retailPrice": 0.312,
+    "unitPrice": 0.312,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Ev3 Series",
+    "skuName": "E4 v3",
+    "meterName": "E4 v3/E4s v3",
+    "armRegionName": "francecentral",
+    "savingsPlanPrice": 0.23712
+   }
+  }
+ ]
+}

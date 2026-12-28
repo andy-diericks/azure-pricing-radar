@@ -25411,6 +25411,7 @@
 "meterName": "D15 v2/DS15 v2",
 "productName": "Virtual Machines Dv2 Series",
 "retailPrice": 2.343,
+"savingsPlanPrice": 1.78068,
 "skuName": "D15 v2",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 2.343
@@ -25429,6 +25430,7 @@
 "meterName": "D11 v2/DS11 v2",
 "productName": "Virtual Machines Dv2 Series",
 "retailPrice": 0.234,
+"savingsPlanPrice": 0.17784,
 "skuName": "D11 v2",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.234
@@ -25447,6 +25449,7 @@
 "meterName": "D14 v2/DS14 v2",
 "productName": "Virtual Machines Dv2 Series",
 "retailPrice": 1.874,
+"savingsPlanPrice": 1.42424,
 "skuName": "D14 v2",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 1.874
@@ -25484,6 +25487,7 @@
 "meterName": "D13 v2/DS13 v2",
 "productName": "Virtual Machines Dv2 Series",
 "retailPrice": 0.937,
+"savingsPlanPrice": 0.71212,
 "skuName": "D13 v2",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.937
@@ -25521,6 +25525,7 @@
 "meterName": "D3 v2/DS3 v2",
 "productName": "Virtual Machines Dv2 Series",
 "retailPrice": 0.351,
+"savingsPlanPrice": 0.26676,
 "skuName": "D3 v2",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.351
@@ -25577,6 +25582,7 @@
 "meterName": "D4 v2/DS4 v2",
 "productName": "Virtual Machines Dv2 Series",
 "retailPrice": 0.702,
+"savingsPlanPrice": 0.53352,
 "skuName": "D4 v2",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.702
@@ -26738,6 +26744,7 @@
 "meterName": "E2 v3/E2s v3",
 "productName": "Virtual Machines Ev3 Series",
 "retailPrice": 0.156,
+"savingsPlanPrice": 0.11856,
 "skuName": "E2 v3",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.156
@@ -26756,6 +26763,7 @@
 "meterName": "E16 v3/E16s v3",
 "productName": "Virtual Machines Ev3 Series",
 "retailPrice": 1.248,
+"savingsPlanPrice": 0.94848,
 "skuName": "E16 v3",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 1.248
@@ -26774,6 +26782,7 @@
 "meterName": "E32 v3/E32s v3",
 "productName": "Virtual Machines Ev3 Series",
 "retailPrice": 2.496,
+"savingsPlanPrice": 1.89696,
 "skuName": "E32 v3",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 2.496
@@ -26801,6 +26810,7 @@
 "meterName": "E8 v3/E8s v3",
 "productName": "Virtual Machines Ev3 Series",
 "retailPrice": 0.624,
+"savingsPlanPrice": 0.47424,
 "skuName": "E8 v3",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.624
@@ -26810,6 +26820,7 @@
 "meterName": "E4 v3/E4s v3",
 "productName": "Virtual Machines Ev3 Series",
 "retailPrice": 0.312,
+"savingsPlanPrice": 0.23712,
 "skuName": "E4 v3",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.312
