@@ -11658,10 +11658,10 @@
 "armRegionName": "francecentral",
 "meterName": "Private Endpoint Premium Hour Enabled",
 "productName": "Blob Features",
-"retailPrice": 0.625,
+"retailPrice": 0.5,
 "skuName": "Private Endpoint Premium",
 "unitOfMeasure": "1",
-"unitPrice": 0.625
+"unitPrice": 0.5
 },
 "DZH318Z0CBTJ/06D4|eb7a858e-9fb5-a47e-008c-df8beb608dfd|Consumption|": {
 "armRegionName": "francecentral",
@@ -11676,10 +11676,10 @@
 "armRegionName": "francecentral",
 "meterName": "Public Endpoint Standard Hour Enabled",
 "productName": "Blob Features",
-"retailPrice": 0.0875,
+"retailPrice": 0.07,
 "skuName": "Public Endpoint Standard",
 "unitOfMeasure": "1",
-"unitPrice": 0.0875
+"unitPrice": 0.07
 },
 "DZH318Z0CBTJ/06D5|c9a28d8a-651a-b5fe-ab8d-436e54160dc8|Consumption|": {
 "armRegionName": "francecentral",

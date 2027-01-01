@@ -31592,37 +31592,37 @@
 "armRegionName": "belgiumcentral",
 "meterName": "B8as v2 Spot",
 "productName": "Virtual Machines Basv2 Series",
-"retailPrice": 0.262822,
+"retailPrice": 0.289083,
 "skuName": "B8as v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.262822
+"unitPrice": 0.289083
 },
 "DZH318Z0K9JH/04MN|73b57840-54e2-5f02-b4c6-1578a108543a|Consumption|": {
 "armRegionName": "belgiumcentral",
 "meterName": "B4as v2 Spot",
 "productName": "Virtual Machines Basv2 Series",
-"retailPrice": 0.131411,
+"retailPrice": 0.144542,
 "skuName": "B4as v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.131411
+"unitPrice": 0.144542
 },
 "DZH318Z0K9JH/04MQ|3607c23f-9498-54a2-85e4-73fa2ee32f1b|Consumption|": {
 "armRegionName": "belgiumcentral",
 "meterName": "B32as v2 Spot",
 "productName": "Virtual Machines Basv2 Series",
-"retailPrice": 1.049767,
+"retailPrice": 1.154661,
 "skuName": "B32as v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.049767
+"unitPrice": 1.154661
 },
 "DZH318Z0K9JH/04MR|70868c75-a114-5df4-9450-fd6f83617651|Consumption|": {
 "armRegionName": "belgiumcentral",
 "meterName": "B4als v2 Spot",
 "productName": "Virtual Machines Basv2 Series",
-"retailPrice": 0.116219,
+"retailPrice": 0.127832,
 "skuName": "B4als v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.116219
+"unitPrice": 0.127832
 },
 "DZH318Z0K9JH/04MS|0da8e5be-69c1-583a-b237-ed8932f6eef1|Consumption|": {
 "armRegionName": "belgiumcentral",
@@ -31638,10 +31638,10 @@
 "armRegionName": "belgiumcentral",
 "meterName": "B2as v2 Spot",
 "productName": "Virtual Machines Basv2 Series",
-"retailPrice": 0.065629,
+"retailPrice": 0.072187,
 "skuName": "B2as v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.065629
+"unitPrice": 0.072187
 },
 "DZH318Z0K9JH/04MV|542da6cb-03c4-504f-951c-1c43151727ca|Consumption|": {
 "armRegionName": "belgiumcentral",
@@ -31707,28 +31707,28 @@
 "armRegionName": "belgiumcentral",
 "meterName": "B16als v2 Spot",
 "productName": "Virtual Machines Basv2 Series",
-"retailPrice": 0.464875,
+"retailPrice": 0.511326,
 "skuName": "B16als v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.464875
+"unitPrice": 0.511326
 },
 "DZH318Z0K9JH/04N5|29f85a57-0b57-5985-80a2-7b4aa6500485|Consumption|": {
 "armRegionName": "belgiumcentral",
 "meterName": "B32als v2 Spot",
 "productName": "Virtual Machines Basv2 Series",
-"retailPrice": 0.92975,
+"retailPrice": 1.022652,
 "skuName": "B32als v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.92975
+"unitPrice": 1.022652
 },
 "DZH318Z0K9JH/04N7|5aef4490-0750-51a3-b0e5-61c014593bc5|Consumption|": {
 "armRegionName": "belgiumcentral",
 "meterName": "B16as v2 Spot",
 "productName": "Virtual Machines Basv2 Series",
-"retailPrice": 0.524884,
+"retailPrice": 0.57733,
 "skuName": "B16as v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.524884
+"unitPrice": 0.57733
 },
 "DZH318Z0K9JH/04N8|32285207-6732-5993-a73a-cdeb4fb9fee2|Consumption|": {
 "armRegionName": "belgiumcentral",
@@ -31744,10 +31744,10 @@
 "armRegionName": "belgiumcentral",
 "meterName": "B8als v2 Spot",
 "productName": "Virtual Machines Basv2 Series",
-"retailPrice": 0.232438,
+"retailPrice": 0.255663,
 "skuName": "B8als v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.232438
+"unitPrice": 0.255663
 },
 "DZH318Z0K9JH/04NC|c167f23b-5f18-592d-a075-5dbb0198319c|Consumption|": {
 "armRegionName": "belgiumcentral",
@@ -31763,10 +31763,10 @@
 "armRegionName": "belgiumcentral",
 "meterName": "B2als v2 Spot",
 "productName": "Virtual Machines Basv2 Series",
-"retailPrice": 0.032815,
+"retailPrice": 0.036094,
 "skuName": "B2als v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.032815
+"unitPrice": 0.036094
 },
 "DZH318Z0K9JH/04NG|2c659992-2ef9-5ff3-8c3c-b4991fa67263|Consumption|": {
 "armRegionName": "belgiumcentral",
@@ -31782,10 +31782,10 @@
 "armRegionName": "belgiumcentral",
 "meterName": "B2ats v2 Spot",
 "productName": "Virtual Machines Basv2 Series",
-"retailPrice": 0.0082,
+"retailPrice": 0.00902,
 "skuName": "B2ats v2 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.0082
+"unitPrice": 0.00902
 },
 "DZH318Z0K9K9/05JC|7b011030-167e-5643-a590-665fe121108b|Consumption|": {
 "armRegionName": "belgiumcentral",

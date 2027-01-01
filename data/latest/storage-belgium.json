@@ -5259,10 +5259,10 @@
 "armRegionName": "belgiumcentral",
 "meterName": "Public Endpoint Standard Hour Enabled",
 "productName": "Blob Features",
-"retailPrice": 0.091,
+"retailPrice": 0.07,
 "skuName": "Public Endpoint Standard",
 "unitOfMeasure": "1",
-"unitPrice": 0.091
+"unitPrice": 0.07
 },
 "DZH318Z0CBTJ/065N|dbcbc036-64b2-bc8e-8181-0d0f19e9ff9c|Consumption|": {
 "armRegionName": "belgiumcentral",
@@ -5277,10 +5277,10 @@
 "armRegionName": "belgiumcentral",
 "meterName": "Private Endpoint Premium Hour Enabled",
 "productName": "Blob Features",
-"retailPrice": 0.65,
+"retailPrice": 0.5,
 "skuName": "Private Endpoint Premium",
 "unitOfMeasure": "1",
-"unitPrice": 0.65
+"unitPrice": 0.5
 },
 "DZH318Z0CPS4/00D5|02efe21e-a6af-5e10-a278-2a460c2e055c|Consumption|": {
 "armRegionName": "belgiumcentral",

@@ -1,0 +1,239 @@
+{
+ "scope": "vm-belgium",
+ "at": "2027-01-01T10:15:21.494946+00:00",
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "key": "DZH318Z0K9JH/04NJ|0e6a665a-5f1e-5404-95b3-4394d91cfc9f|Consumption|",
+   "before": {
+    "armRegionName": "belgiumcentral",
+    "meterName": "B2ats v2 Spot",
+    "productName": "Virtual Machines Basv2 Series",
+    "retailPrice": 0.0082,
+    "skuName": "B2ats v2 Spot",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.0082
+   },
+   "after": {
+    "retailPrice": 0.00902,
+    "unitPrice": 0.00902,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Basv2 Series",
+    "skuName": "B2ats v2 Spot",
+    "meterName": "B2ats v2 Spot",
+    "armRegionName": "belgiumcentral"
+   }
+  },
+  {
+   "key": "DZH318Z0K9JH/04N5|29f85a57-0b57-5985-80a2-7b4aa6500485|Consumption|",
+   "before": {
+    "armRegionName": "belgiumcentral",
+    "meterName": "B32als v2 Spot",
+    "productName": "Virtual Machines Basv2 Series",
+    "retailPrice": 0.92975,
+    "skuName": "B32als v2 Spot",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.92975
+   },
+   "after": {
+    "retailPrice": 1.022652,
+    "unitPrice": 1.022652,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Basv2 Series",
+    "skuName": "B32als v2 Spot",
+    "meterName": "B32als v2 Spot",
+    "armRegionName": "belgiumcentral"
+   }
+  },
+  {
+   "key": "DZH318Z0K9JH/04MQ|3607c23f-9498-54a2-85e4-73fa2ee32f1b|Consumption|",
+   "before": {
+    "armRegionName": "belgiumcentral",
+    "meterName": "B32as v2 Spot",
+    "productName": "Virtual Machines Basv2 Series",
+    "retailPrice": 1.049767,
+    "skuName": "B32as v2 Spot",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 1.049767
+   },
+   "after": {
+    "retailPrice": 1.154661,
+    "unitPrice": 1.154661,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Basv2 Series",
+    "skuName": "B32as v2 Spot",
+    "meterName": "B32as v2 Spot",
+    "armRegionName": "belgiumcentral"
+   }
+  },
+  {
+   "key": "DZH318Z0K9JH/04NB|5286a469-436d-5856-904c-86745998d4c7|Consumption|",
+   "before": {
+    "armRegionName": "belgiumcentral",
+    "meterName": "B8als v2 Spot",
+    "productName": "Virtual Machines Basv2 Series",
+    "retailPrice": 0.232438,
+    "skuName": "B8als v2 Spot",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.232438
+   },
+   "after": {
+    "retailPrice": 0.255663,
+    "unitPrice": 0.255663,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Basv2 Series",
+    "skuName": "B8als v2 Spot",
+    "meterName": "B8als v2 Spot",
+    "armRegionName": "belgiumcentral"
+   }
+  },
+  {
+   "key": "DZH318Z0K9JH/04N7|5aef4490-0750-51a3-b0e5-61c014593bc5|Consumption|",
+   "before": {
+    "armRegionName": "belgiumcentral",
+    "meterName": "B16as v2 Spot",
+    "productName": "Virtual Machines Basv2 Series",
+    "retailPrice": 0.524884,
+    "skuName": "B16as v2 Spot",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.524884
+   },
+   "after": {
+    "retailPrice": 0.57733,
+    "unitPrice": 0.57733,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Basv2 Series",
+    "skuName": "B16as v2 Spot",
+    "meterName": "B16as v2 Spot",
+    "armRegionName": "belgiumcentral"
+   }
+  },
+  {
+   "key": "DZH318Z0K9JH/04MR|70868c75-a114-5df4-9450-fd6f83617651|Consumption|",
+   "before": {
+    "armRegionName": "belgiumcentral",
+    "meterName": "B4als v2 Spot",
+    "productName": "Virtual Machines Basv2 Series",
+    "retailPrice": 0.116219,
+    "skuName": "B4als v2 Spot",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.116219
+   },
+   "after": {
+    "retailPrice": 0.127832,
+    "unitPrice": 0.127832,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Basv2 Series",
+    "skuName": "B4als v2 Spot",
+    "meterName": "B4als v2 Spot",
+    "armRegionName": "belgiumcentral"
+   }
+  },
+  {
+   "key": "DZH318Z0K9JH/04MN|73b57840-54e2-5f02-b4c6-1578a108543a|Consumption|",
+   "before": {
+    "armRegionName": "belgiumcentral",
+    "meterName": "B4as v2 Spot",
+    "productName": "Virtual Machines Basv2 Series",
+    "retailPrice": 0.131411,
+    "skuName": "B4as v2 Spot",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.131411
+   },
+   "after": {
+    "retailPrice": 0.144542,
+    "unitPrice": 0.144542,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Basv2 Series",
+    "skuName": "B4as v2 Spot",
+    "meterName": "B4as v2 Spot",
+    "armRegionName": "belgiumcentral"
+   }
+  },
+  {
+   "key": "DZH318Z0K9JH/04MT|b6d12321-6e83-5f0b-a565-49137377b8de|Consumption|",
+   "before": {
+    "armRegionName": "belgiumcentral",
+    "meterName": "B2as v2 Spot",
+    "productName": "Virtual Machines Basv2 Series",
+    "retailPrice": 0.065629,
+    "skuName": "B2as v2 Spot",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.065629
+   },
+   "after": {
+    "retailPrice": 0.072187,
+    "unitPrice": 0.072187,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Basv2 Series",
+    "skuName": "B2as v2 Spot",
+    "meterName": "B2as v2 Spot",
+    "armRegionName": "belgiumcentral"
+   }
+  },
+  {
+   "key": "DZH318Z0K9JH/04N4|c40bf0dd-0373-5ddb-a6ce-36d69fef828c|Consumption|",
+   "before": {
+    "armRegionName": "belgiumcentral",
+    "meterName": "B16als v2 Spot",
+    "productName": "Virtual Machines Basv2 Series",
+    "retailPrice": 0.464875,
+    "skuName": "B16als v2 Spot",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.464875
+   },
+   "after": {
+    "retailPrice": 0.511326,
+    "unitPrice": 0.511326,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Basv2 Series",
+    "skuName": "B16als v2 Spot",
+    "meterName": "B16als v2 Spot",
+    "armRegionName": "belgiumcentral"
+   }
+  },
+  {
+   "key": "DZH318Z0K9JH/04NF|e2c3d124-8159-5c16-85e8-93b18bc08159|Consumption|",
+   "before": {
+    "armRegionName": "belgiumcentral",
+    "meterName": "B2als v2 Spot",
+    "productName": "Virtual Machines Basv2 Series",
+    "retailPrice": 0.032815,
+    "skuName": "B2als v2 Spot",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.032815
+   },
+   "after": {
+    "retailPrice": 0.036094,
+    "unitPrice": 0.036094,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Basv2 Series",
+    "skuName": "B2als v2 Spot",
+    "meterName": "B2als v2 Spot",
+    "armRegionName": "belgiumcentral"
+   }
+  },
+  {
+   "key": "DZH318Z0K9JH/04MM|f2ca1cb7-ece8-5bd1-b70a-0578e66a428d|Consumption|",
+   "before": {
+    "armRegionName": "belgiumcentral",
+    "meterName": "B8as v2 Spot",
+    "productName": "Virtual Machines Basv2 Series",
+    "retailPrice": 0.262822,
+    "skuName": "B8as v2 Spot",
+    "unitOfMeasure": "1 Hour",
+    "unitPrice": 0.262822
+   },
+   "after": {
+    "retailPrice": 0.289083,
+    "unitPrice": 0.289083,
+    "unitOfMeasure": "1 Hour",
+    "productName": "Virtual Machines Basv2 Series",
+    "skuName": "B8as v2 Spot",
+    "meterName": "B8as v2 Spot",
+    "armRegionName": "belgiumcentral"
+   }
+  }
+ ]
+}

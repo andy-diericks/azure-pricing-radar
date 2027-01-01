@@ -1,4 +1,485 @@
 {
+"DZH318XZM5H6/0006|b0894a6f-4695-5e05-93c6-41a4c337d4ba|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L8sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.0256,
+"skuName": "L8sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0256
+},
+"DZH318XZM5H6/0008|31698a19-ed55-56a4-bc21-627daeb57009|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L2sv5",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.128,
+"savingsPlanPrice": 0.09344,
+"skuName": "L2sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.128
+},
+"DZH318XZM5H6/0009|a70d043e-58c4-5a9f-ab2f-78d328fea2bf|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L128sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.0256,
+"skuName": "L128sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0256
+},
+"DZH318XZM5H6/000H|996f7529-030b-5df4-b3c0-03363e9c9744|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L64sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.0256,
+"skuName": "L64sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0256
+},
+"DZH318XZM5H6/000S|2f7e4bf4-262c-5b1d-a7e4-49a8ac3b3479|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L4sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.0256,
+"skuName": "L4sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0256
+},
+"DZH318XZM5H6/000T|d8245b3f-b35e-52b6-9553-364c157eda66|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L4sv5",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.128,
+"savingsPlanPrice": 0.09344,
+"skuName": "L4sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.128
+},
+"DZH318XZM5H6/000W|89c30cba-fcc2-5390-8a42-576b52abf95d|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L372isv5 Spot",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.028,
+"skuName": "L372isv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.028
+},
+"DZH318XZM5H6/0012|ee5854df-0720-56a8-9d4f-07e70448e302|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L32sv5",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.128,
+"savingsPlanPrice": 0.09344,
+"skuName": "L32sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.128
+},
+"DZH318XZM5H6/001Q|8cee9ebe-9289-59f8-959a-9e475340150a|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L96sv5",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.128,
+"savingsPlanPrice": 0.09344,
+"skuName": "L96sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.128
+},
+"DZH318XZM5H6/001V|a6a14a0d-53ff-5f66-9d36-a2dcb2ea4d59|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L32sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.0256,
+"skuName": "L32sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0256
+},
+"DZH318XZM5H6/001Z|3256d440-26fa-58d8-b00f-bdda4f0e1836|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L128sv5",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.128,
+"savingsPlanPrice": 0.09344,
+"skuName": "L128sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.128
+},
+"DZH318XZM5H6/0022|3f2c5386-3742-5c7d-937a-4ecb0808694b|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L2sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.0256,
+"skuName": "L2sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0256
+},
+"DZH318XZM5H6/0026|0bcfd166-3948-5b22-a8c0-58a70bb0e107|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L96sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.0256,
+"skuName": "L96sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0256
+},
+"DZH318XZM5H6/002J|c7c56f4c-c65d-5568-a802-f62de12fa28f|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L192sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.0256,
+"skuName": "L192sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0256
+},
+"DZH318XZM5H6/003M|8ed7fdf5-d184-5726-a2ea-cc9b9e485fc4|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L192sv5",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.128,
+"savingsPlanPrice": 0.09344,
+"skuName": "L192sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.128
+},
+"DZH318XZM5H6/003N|c5448683-9a28-520b-bae1-5bfe7c146ea2|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L64sv5",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.128,
+"savingsPlanPrice": 0.09344,
+"skuName": "L64sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.128
+},
+"DZH318XZM5H6/0043|e76c04f4-3f50-57c2-ad10-e26d17c152fa|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L372isv5",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.14,
+"savingsPlanPrice": 0.1022,
+"skuName": "L372isv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.14
+},
+"DZH318XZM5H6/004Z|06eeae5a-6b8c-593c-9aca-21f8b1332218|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L8sv5",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.128,
+"savingsPlanPrice": 0.09344,
+"skuName": "L8sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.128
+},
+"DZH318XZM5H6/007Q|9ac24df9-c139-5191-8010-1764396cbd7c|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L80sv5",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.128,
+"savingsPlanPrice": 0.09344,
+"skuName": "L80sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.128
+},
+"DZH318XZM5H6/007V|6ba830da-6c3d-5f81-bca5-b778f1faee88|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L80sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.0256,
+"skuName": "L80sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0256
+},
+"DZH318XZM5H6/008F|ce8eab82-88ad-5141-ab60-1076ebe7154e|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L48sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.0256,
+"skuName": "L48sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0256
+},
+"DZH318XZM5H6/009B|4abb0669-3a4c-5fcc-8edf-5a3770556049|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L48sv5",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.128,
+"savingsPlanPrice": 0.09344,
+"skuName": "L48sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.128
+},
+"DZH318XZM5H6/009N|f4040a8c-b68b-5d5a-8ff9-0ce69f060acf|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L248sv5",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.128,
+"savingsPlanPrice": 0.09344,
+"skuName": "L248sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.128
+},
+"DZH318XZM5H6/00BX|9ab914d7-c050-59db-a744-0a4ac9e264f8|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L248sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.0256,
+"skuName": "L248sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0256
+},
+"DZH318XZM5H6/00H1|82fd01bc-0e2f-5666-b670-eab569962bd8|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L16sv5",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.128,
+"savingsPlanPrice": 0.09344,
+"skuName": "L16sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.128
+},
+"DZH318XZM5H6/00HH|a7eab2ce-f316-527a-8a53-3eb66af656b3|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L16sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series",
+"retailPrice": 0.0256,
+"skuName": "L16sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0256
+},
+"DZH318XZM5H7/002K|f5f8bf60-7955-5c80-89c9-d251b6c23af2|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L372isv5 Spot",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 3.4504,
+"skuName": "L372isv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 3.4504
+},
+"DZH318XZM5H7/0036|d41e106a-6860-5fc3-9edf-b78dc52d9764|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L372isv5",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 17.252,
+"skuName": "L372isv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 17.252
+},
+"DZH318XZM5H7/004T|701a031d-22ee-5219-9301-86f05b49724c|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L192sv5",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 8.96,
+"skuName": "L192sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 8.96
+},
+"DZH318XZM5H7/004X|204ef7de-5bd3-5778-bb77-92cab85b3e32|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L16sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 0.1728,
+"skuName": "L16sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.1728
+},
+"DZH318XZM5H7/0050|d0563f11-c1bb-52fa-95f1-84217258e7bb|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L48sv5",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 2.336,
+"skuName": "L48sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 2.336
+},
+"DZH318XZM5H7/0054|5603a7e3-53ce-53ae-a8a3-9cc2af52800a|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L16sv5",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 0.864,
+"skuName": "L16sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.864
+},
+"DZH318XZM5H7/005P|2cfdeb63-713c-50ad-bae9-78382ca1ab13|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L4sv5",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 0.312,
+"skuName": "L4sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.312
+},
+"DZH318XZM5H7/0066|805a3f1e-1274-5510-82b4-73bd49010f57|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L48sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 0.4672,
+"skuName": "L48sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.4672
+},
+"DZH318XZM5H7/006F|afec10fe-e53b-5bbb-8dc1-0faaf1bbbc55|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L248sv5",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 11.536,
+"skuName": "L248sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 11.536
+},
+"DZH318XZM5H7/006M|fe2d2180-2442-5c04-b62c-331b0b612907|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L4sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 0.0624,
+"skuName": "L4sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0624
+},
+"DZH318XZM5H7/006R|aadee7b9-8f89-58d7-8a4a-442eb5b0f6cc|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L192sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 1.792,
+"skuName": "L192sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.792
+},
+"DZH318XZM5H7/006S|2624bbe4-ef7f-50f1-b67d-40d5efca7737|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L32sv5",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 1.6,
+"skuName": "L32sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.6
+},
+"DZH318XZM5H7/006Z|8cb09e37-081c-5f16-a2f9-4ab9e5b9372e|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L2sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 0.044,
+"skuName": "L2sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.044
+},
+"DZH318XZM5H7/0072|5dd96fb2-02c2-5789-8c0b-39ba0d790067|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L248sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 2.3072,
+"skuName": "L248sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 2.3072
+},
+"DZH318XZM5H7/007G|4f406f58-b815-5c45-b27c-2559387b2d15|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L96sv5",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 4.544,
+"skuName": "L96sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 4.544
+},
+"DZH318XZM5H7/007J|248aec86-e8b4-56ed-a73c-04401d77d69b|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L64sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 0.6144,
+"skuName": "L64sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.6144
+},
+"DZH318XZM5H7/0082|ad4ea6dc-f2bc-5f89-b205-478514f1fe06|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L32sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 0.32,
+"skuName": "L32sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.32
+},
+"DZH318XZM5H7/008B|d2ff6a09-8a9d-5414-a0c5-0d2997b81e68|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L64sv5",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 3.072,
+"skuName": "L64sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 3.072
+},
+"DZH318XZM5H7/008G|270a34e5-c2a8-58a5-b3d5-856ce3aa7988|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L8sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 0.0992,
+"skuName": "L8sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.0992
+},
+"DZH318XZM5H7/008N|2063d512-889d-5eec-9b0c-6d212135d72c|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L128sv5",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 6.016,
+"skuName": "L128sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 6.016
+},
+"DZH318XZM5H7/008T|b1baeee5-4744-5f0e-82cb-31a2d839ccad|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L128sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 1.2032,
+"skuName": "L128sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 1.2032
+},
+"DZH318XZM5H7/008X|89f90f8e-ec02-5f1b-ad63-0069922f5308|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L80sv5",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 3.808,
+"skuName": "L80sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 3.808
+},
+"DZH318XZM5H7/009B|fc1e7698-192e-5c29-ac79-05e041ec916d|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L2sv5",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 0.22,
+"skuName": "L2sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.22
+},
+"DZH318XZM5H7/009Q|f11a52b3-e8d0-593e-9aaf-0e7283f00800|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L96sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 0.9088,
+"skuName": "L96sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.9088
+},
+"DZH318XZM5H7/009V|53b4da93-4abd-55b2-9d7a-6813a7153c6d|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L80sv5 Spot",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 0.7616,
+"skuName": "L80sv5 Spot",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.7616
+},
+"DZH318XZM5H7/009X|6219a404-5659-5fc2-8fd1-87244cbeab5b|Consumption|": {
+"armRegionName": "swedencentral",
+"meterName": "L8sv5",
+"productName": "Virtual Machines Lsv5 Series Windows",
+"retailPrice": 0.496,
+"skuName": "L8sv5",
+"unitOfMeasure": "1 Hour",
+"unitPrice": 0.496
+},
 "DZH318XZM5NX/00Z5|6f1f720b-6698-591b-b1c0-ac439958409f|Consumption|": {
 "armRegionName": "swedencentral",
 "meterName": "L128psv5",
@@ -17485,19 +17966,19 @@
 "armRegionName": "swedencentral",
 "meterName": "NC48ads_A100_v4 Spot",
 "productName": "NCads A100 v4 Series Linux",
-"retailPrice": 2.061845,
+"retailPrice": 1.85652,
 "skuName": "Standard_NC48ads_A100_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.061845
+"unitPrice": 1.85652
 },
 "DZH318Z09TGJ/007H|b493ce40-2cbc-5d7d-b0b9-d261ce8fa193|Consumption|": {
 "armRegionName": "swedencentral",
 "meterName": "NC24ads_A100_v4 Spot",
 "productName": "NCads A100 v4 Series Linux",
-"retailPrice": 1.030922,
+"retailPrice": 0.92826,
 "skuName": "Standard_NC24ads_A100_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.030922
+"unitPrice": 0.92826
 },
 "DZH318Z09TGJ/007L|810e0e30-e4ac-516a-88b9-8e1130d8cb40|Consumption|": {
 "armRegionName": "swedencentral",
@@ -17539,10 +18020,10 @@
 "armRegionName": "swedencentral",
 "meterName": "NC96ads_A100_v4 Spot",
 "productName": "NCads A100 v4 Series Linux",
-"retailPrice": 4.12369,
+"retailPrice": 3.71304,
 "skuName": "Standard_NC96ads_A100_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 4.12369
+"unitPrice": 3.71304
 },
 "DZH318Z09TGJ/007R|f9fbf375-1056-59cc-a299-19aa7b3a1956|Consumption|": {
 "armRegionName": "swedencentral",
@@ -17566,10 +18047,10 @@
 "armRegionName": "swedencentral",
 "meterName": "NC96ads_A100_v4 Spot",
 "productName": "NCads A100 v4 Series Windows",
-"retailPrice": 5.077104,
+"retailPrice": 4.57151,
 "skuName": "Standard_NC96ads_A100_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 5.077104
+"unitPrice": 4.57151
 },
 "DZH318Z09TH1/0065|9947d560-bf10-5702-9aaa-bb22e65e0541|Consumption|": {
 "armRegionName": "swedencentral",
@@ -17602,19 +18083,19 @@
 "armRegionName": "swedencentral",
 "meterName": "NC48ads_A100_v4 Spot",
 "productName": "NCads A100 v4 Series Windows",
-"retailPrice": 2.538552,
+"retailPrice": 2.285755,
 "skuName": "Standard_NC48ads_A100_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.538552
+"unitPrice": 2.285755
 },
 "DZH318Z09TH1/006M|9ec25d9d-cec3-5358-9f08-6e8018ee8cab|Consumption|": {
 "armRegionName": "swedencentral",
 "meterName": "NC24ads_A100_v4 Spot",
 "productName": "NCads A100 v4 Series Windows",
-"retailPrice": 1.269276,
+"retailPrice": 1.142878,
 "skuName": "Standard_NC24ads_A100_v4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.269276
+"unitPrice": 1.142878
 },
 "DZH318Z09TH1/006Q|b75e0ce3-e9a4-5b49-aa01-4d57fbf7117f|Consumption|": {
 "armRegionName": "swedencentral",
@@ -35359,10 +35840,10 @@
 "armRegionName": "swedencentral",
 "meterName": "NC64asT4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series",
-"retailPrice": 1.305411,
+"retailPrice": 1.507482,
 "skuName": "NC64asT4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 1.305411
+"unitPrice": 1.507482
 },
 "DZH318Z0DF49/00CJ|287e1f18-b915-5d61-a824-47ede9a639d4|Consumption|": {
 "armRegionName": "swedencentral",
@@ -35406,19 +35887,19 @@
 "armRegionName": "swedencentral",
 "meterName": "NC8as T4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series",
-"retailPrice": 0.225746,
+"retailPrice": 0.26069,
 "skuName": "NC8as T4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.225746
+"unitPrice": 0.26069
 },
 "DZH318Z0DF49/00CP|8a18b122-089a-56b1-be10-4a8ae6b838c8|Consumption|": {
 "armRegionName": "swedencentral",
 "meterName": "NC4as T4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series",
-"retailPrice": 0.158249,
+"retailPrice": 0.182745,
 "skuName": "NC4as T4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.158249
+"unitPrice": 0.182745
 },
 "DZH318Z0DF49/00CQ|649f93f5-f15f-53b5-9503-4a0d6a1f00ab|Consumption|": {
 "armRegionName": "swedencentral",
@@ -35443,10 +35924,10 @@
 "armRegionName": "swedencentral",
 "meterName": "NC16asT4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series",
-"retailPrice": 0.361874,
+"retailPrice": 0.41789,
 "skuName": "NC16asT4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.361874
+"unitPrice": 0.41789
 },
 "DZH318Z0DF49/00CT|9f61c07b-8ad8-5d41-9c68-80bd59fc5b42|Consumption|": {
 "armRegionName": "swedencentral",
@@ -35480,10 +35961,10 @@
 "armRegionName": "swedencentral",
 "meterName": "NC64asT4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series Windows",
-"retailPrice": 2.140329,
+"retailPrice": 2.471642,
 "skuName": "NC64asT4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.140329
+"unitPrice": 2.471642
 },
 "DZH318Z0DF4B/0079|6a430f96-37be-5fe2-ab90-9e8303d36ca9|Consumption|": {
 "armRegionName": "swedencentral",
@@ -35498,10 +35979,10 @@
 "armRegionName": "swedencentral",
 "meterName": "NC16asT4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series Windows",
-"retailPrice": 0.570603,
+"retailPrice": 0.65893,
 "skuName": "NC16asT4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.570603
+"unitPrice": 0.65893
 },
 "DZH318Z0DF4B/007C|b380b04f-28c0-5dde-95d7-9931056f5812|Consumption|": {
 "armRegionName": "swedencentral",
@@ -35516,10 +35997,10 @@
 "armRegionName": "swedencentral",
 "meterName": "NC4as T4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series Windows",
-"retailPrice": 0.210431,
+"retailPrice": 0.243005,
 "skuName": "NC4as T4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.210431
+"unitPrice": 0.243005
 },
 "DZH318Z0DF4B/007F|12291d63-4ace-5804-b200-b7a93b142843|Consumption|": {
 "armRegionName": "swedencentral",
@@ -35543,10 +36024,10 @@
 "armRegionName": "swedencentral",
 "meterName": "NC8as T4 v3 Spot",
 "productName": "Virtual Machines NCasT4 v3 Series Windows",
-"retailPrice": 0.33011,
+"retailPrice": 0.38121,
 "skuName": "NC8as T4 v3 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 0.33011
+"unitPrice": 0.38121
 },
 "DZH318Z0DF4B/007J|fbd9b77b-0b64-54ce-9e17-21c939e1e90d|Consumption|": {
 "armRegionName": "swedencentral",
@@ -50887,19 +51368,19 @@
 "armRegionName": "swedencentral",
 "meterName": "HX176rs Spot",
 "productName": "Virtual Machines HXrs Series",
-"retailPrice": 2.510352,
+"retailPrice": 2.075674,
 "skuName": "HX176rs Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.510352
+"unitPrice": 2.075674
 },
 "DZH318Z0K1LF/0005|1661be13-be54-50f7-9960-05ae3d6f1f11|Consumption|": {
 "armRegionName": "swedencentral",
 "meterName": "HX176-24rs Spot",
 "productName": "Virtual Machines HXrs Series",
-"retailPrice": 2.510352,
+"retailPrice": 2.075674,
 "skuName": "HX176-24rs Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.510352
+"unitPrice": 2.075674
 },
 "DZH318Z0K1LF/000N|77bd3773-99d3-5db9-81f1-9e638ae672c3|Consumption|": {
 "armRegionName": "swedencentral",
@@ -50952,10 +51433,10 @@
 "armRegionName": "swedencentral",
 "meterName": "HX176-48rs Spot",
 "productName": "Virtual Machines HXrs Series",
-"retailPrice": 2.510352,
+"retailPrice": 2.075674,
 "skuName": "HX176-48rs Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.510352
+"unitPrice": 2.075674
 },
 "DZH318Z0K1LF/0034|a8e41736-e918-553d-9b47-95d549ff55ac|Consumption|": {
 "armRegionName": "swedencentral",
@@ -50980,10 +51461,10 @@
 "armRegionName": "swedencentral",
 "meterName": "HX176-96rs Spot",
 "productName": "Virtual Machines HXrs Series",
-"retailPrice": 2.510352,
+"retailPrice": 2.075674,
 "skuName": "HX176-96rs Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.510352
+"unitPrice": 2.075674
 },
 "DZH318Z0K1LF/0043|84d3bcd4-eb7a-57f8-86bd-bd86e1e3bb31|Consumption|": {
 "armRegionName": "swedencentral",
@@ -50999,10 +51480,10 @@
 "armRegionName": "swedencentral",
 "meterName": "HX176-144rs Spot",
 "productName": "Virtual Machines HXrs Series",
-"retailPrice": 2.510352,
+"retailPrice": 2.075674,
 "skuName": "HX176-144rs Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.510352
+"unitPrice": 2.075674
 },
 "DZH318Z0K1LF/004K|a867ed41-71ee-5735-86c4-5d79a0839acc|Consumption|": {
 "armRegionName": "swedencentral",
@@ -51027,10 +51508,10 @@
 "armRegionName": "swedencentral",
 "meterName": "HX176rs Spot",
 "productName": "Virtual Machines HXrs Windows",
-"retailPrice": 4.319808,
+"retailPrice": 3.571814,
 "skuName": "HX176rs Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 4.319808
+"unitPrice": 3.571814
 },
 "DZH318Z0K1LG/004S|f7180ea0-a373-562e-9db8-b8ccfeabd47f|Consumption|": {
 "armRegionName": "swedencentral",
@@ -51099,19 +51580,19 @@
 "armRegionName": "swedencentral",
 "meterName": "HX176-48rs Spot",
 "productName": "Virtual Machines HXrs Windows",
-"retailPrice": 4.319808,
+"retailPrice": 3.571814,
 "skuName": "HX176-48rs Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 4.319808
+"unitPrice": 3.571814
 },
 "DZH318Z0K1LG/005G|dcab0f29-8bf2-50ae-a9f2-cfe4fd8486dc|Consumption|": {
 "armRegionName": "swedencentral",
 "meterName": "HX176-96rs Spot",
 "productName": "Virtual Machines HXrs Windows",
-"retailPrice": 4.319808,
+"retailPrice": 3.571814,
 "skuName": "HX176-96rs Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 4.319808
+"unitPrice": 3.571814
 },
 "DZH318Z0K1LG/005K|e17517dc-d55a-5768-8ad3-817e4a417528|Consumption|": {
 "armRegionName": "swedencentral",
@@ -51126,10 +51607,10 @@
 "armRegionName": "swedencentral",
 "meterName": "HX176-24rs Spot",
 "productName": "Virtual Machines HXrs Windows",
-"retailPrice": 4.319808,
+"retailPrice": 3.571814,
 "skuName": "HX176-24rs Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 4.319808
+"unitPrice": 3.571814
 },
 "DZH318Z0K1LG/005R|6d6cc08d-ffb4-547f-932b-403acb600d0c|Consumption|": {
 "armRegionName": "swedencentral",
@@ -51153,19 +51634,19 @@
 "armRegionName": "swedencentral",
 "meterName": "HX176-144rs Spot",
 "productName": "Virtual Machines HXrs Windows",
-"retailPrice": 4.319808,
+"retailPrice": 3.571814,
 "skuName": "HX176-144rs Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 4.319808
+"unitPrice": 3.571814
 },
 "DZH318Z0K1LH/002M|101d86c9-b3d7-5484-9339-24bb690eb7db|Consumption|": {
 "armRegionName": "swedencentral",
 "meterName": "HB176rsv4 Spot",
 "productName": "Virtual Machines HBrsv4 series Windows",
-"retailPrice": 3.901416,
+"retailPrice": 3.225869,
 "skuName": "HB176rsv4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.901416
+"unitPrice": 3.225869
 },
 "DZH318Z0K1LH/002N|25023811-b8b3-5658-a1ff-f104cb5509e6|Consumption|": {
 "armRegionName": "swedencentral",
@@ -51180,19 +51661,19 @@
 "armRegionName": "swedencentral",
 "meterName": "HB176-24rsv4 Spot",
 "productName": "Virtual Machines HBrsv4 series Windows",
-"retailPrice": 3.901416,
+"retailPrice": 3.225869,
 "skuName": "HB176-24rsv4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.901416
+"unitPrice": 3.225869
 },
 "DZH318Z0K1LH/002R|d382b080-0d27-5dbe-90d6-6d678e7a8833|Consumption|": {
 "armRegionName": "swedencentral",
 "meterName": "HB176-144rsv4 Spot",
 "productName": "Virtual Machines HBrsv4 series Windows",
-"retailPrice": 3.901416,
+"retailPrice": 3.225869,
 "skuName": "HB176-144rsv4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.901416
+"unitPrice": 3.225869
 },
 "DZH318Z0K1LH/002V|80ecf2b7-553a-5143-a0f5-4a1d2fca6bc4|Consumption|": {
 "armRegionName": "swedencentral",
@@ -51279,19 +51760,19 @@
 "armRegionName": "swedencentral",
 "meterName": "HB176-48rsv4 Spot",
 "productName": "Virtual Machines HBrsv4 series Windows",
-"retailPrice": 3.901416,
+"retailPrice": 3.225869,
 "skuName": "HB176-48rsv4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.901416
+"unitPrice": 3.225869
 },
 "DZH318Z0K1LH/004C|469a13a2-4239-5acc-a304-d941ec3acc09|Consumption|": {
 "armRegionName": "swedencentral",
 "meterName": "HB176-96rsv4 Spot",
 "productName": "Virtual Machines HBrsv4 series Windows",
-"retailPrice": 3.901416,
+"retailPrice": 3.225869,
 "skuName": "HB176-96rsv4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 3.901416
+"unitPrice": 3.225869
 },
 "DZH318Z0K1N4/0006|316eb388-7249-56dd-8c23-d34bbfe10b41|Consumption|": {
 "armRegionName": "swedencentral",
@@ -51306,10 +51787,10 @@
 "armRegionName": "swedencentral",
 "meterName": "HB176-24rsv4 Spot",
 "productName": "Virtual Machines HBrsv4 series",
-"retailPrice": 2.09196,
+"retailPrice": 1.729728,
 "skuName": "HB176-24rsv4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.09196
+"unitPrice": 1.729728
 },
 "DZH318Z0K1N4/0008|703ea7a4-3657-5cf7-a753-65457f3d6ba0|Consumption|": {
 "armRegionName": "swedencentral",
@@ -51325,10 +51806,10 @@
 "armRegionName": "swedencentral",
 "meterName": "HB176-48rsv4 Spot",
 "productName": "Virtual Machines HBrsv4 series",
-"retailPrice": 2.09196,
+"retailPrice": 1.729728,
 "skuName": "HB176-48rsv4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.09196
+"unitPrice": 1.729728
 },
 "DZH318Z0K1N4/000R|0cc4ff15-5047-5b60-a82c-75dcc7a0a1c8|Consumption|": {
 "armRegionName": "swedencentral",
@@ -51353,10 +51834,10 @@
 "armRegionName": "swedencentral",
 "meterName": "HB176-96rsv4 Spot",
 "productName": "Virtual Machines HBrsv4 series",
-"retailPrice": 2.09196,
+"retailPrice": 1.729728,
 "skuName": "HB176-96rsv4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.09196
+"unitPrice": 1.729728
 },
 "DZH318Z0K1N4/0015|280bbb57-4e6f-5419-947f-d4f0c83c2751|Consumption|": {
 "armRegionName": "swedencentral",
@@ -51391,10 +51872,10 @@
 "armRegionName": "swedencentral",
 "meterName": "HB176-144rsv4 Spot",
 "productName": "Virtual Machines HBrsv4 series",
-"retailPrice": 2.09196,
+"retailPrice": 1.729728,
 "skuName": "HB176-144rsv4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.09196
+"unitPrice": 1.729728
 },
 "DZH318Z0K1N4/001N|092120f2-67a5-59e6-9a3c-eddcf7bb0f56|Consumption|": {
 "armRegionName": "swedencentral",
@@ -51409,10 +51890,10 @@
 "armRegionName": "swedencentral",
 "meterName": "HB176rsv4 Spot",
 "productName": "Virtual Machines HBrsv4 series",
-"retailPrice": 2.09196,
+"retailPrice": 1.729728,
 "skuName": "HB176rsv4 Spot",
 "unitOfMeasure": "1 Hour",
-"unitPrice": 2.09196
+"unitPrice": 1.729728
 },
 "DZH318Z0K1N4/001S|0eaf1ca4-6a77-5b91-8942-384b96ba557e|Consumption|": {
 "armRegionName": "swedencentral",

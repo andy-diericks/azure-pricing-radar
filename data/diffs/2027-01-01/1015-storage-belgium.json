@@ -1,0 +1,50 @@
+{
+ "scope": "storage-belgium",
+ "at": "2027-01-01T10:15:21.494946+00:00",
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "key": "DZH318Z0CBTJ/065L|e4ac77ce-78dc-b03d-6b8b-82c0e7177696|Consumption|",
+   "before": {
+    "armRegionName": "belgiumcentral",
+    "meterName": "Public Endpoint Standard Hour Enabled",
+    "productName": "Blob Features",
+    "retailPrice": 0.091,
+    "skuName": "Public Endpoint Standard",
+    "unitOfMeasure": "1",
+    "unitPrice": 0.091
+   },
+   "after": {
+    "retailPrice": 0.07,
+    "unitPrice": 0.07,
+    "unitOfMeasure": "1",
+    "productName": "Blob Features",
+    "skuName": "Public Endpoint Standard",
+    "meterName": "Public Endpoint Standard Hour Enabled",
+    "armRegionName": "belgiumcentral"
+   }
+  },
+  {
+   "key": "DZH318Z0CBTJ/065N|e77f2843-9f6a-a59a-e880-4d6fad9725ef|Consumption|",
+   "before": {
+    "armRegionName": "belgiumcentral",
+    "meterName": "Private Endpoint Premium Hour Enabled",
+    "productName": "Blob Features",
+    "retailPrice": 0.65,
+    "skuName": "Private Endpoint Premium",
+    "unitOfMeasure": "1",
+    "unitPrice": 0.65
+   },
+   "after": {
+    "retailPrice": 0.5,
+    "unitPrice": 0.5,
+    "unitOfMeasure": "1",
+    "productName": "Blob Features",
+    "skuName": "Private Endpoint Premium",
+    "meterName": "Private Endpoint Premium Hour Enabled",
+    "armRegionName": "belgiumcentral"
+   }
+  }
+ ]
+}

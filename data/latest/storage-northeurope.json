@@ -12000,10 +12000,10 @@
 "armRegionName": "northeurope",
 "meterName": "Private Endpoint Premium Hour Enabled",
 "productName": "Blob Features",
-"retailPrice": 0.715,
+"retailPrice": 0.5,
 "skuName": "Private Endpoint Premium",
 "unitOfMeasure": "1",
-"unitPrice": 0.715
+"unitPrice": 0.5
 },
 "DZH318Z0CBTJ/06DC|dc1c699b-392b-9c4c-038f-033d6cd861f7|Consumption|": {
 "armRegionName": "northeurope",
@@ -12027,10 +12027,10 @@
 "armRegionName": "northeurope",
 "meterName": "Public Endpoint Standard Hour Enabled",
 "productName": "Blob Features",
-"retailPrice": 0.1001,
+"retailPrice": 0.07,
 "skuName": "Public Endpoint Standard",
 "unitOfMeasure": "1",
-"unitPrice": 0.1001
+"unitPrice": 0.07
 },
 "DZH318Z0CPS4/002R|228e7ee8-947e-5179-8af4-b98c2c2dee02|Consumption|": {
 "armRegionName": "northeurope",

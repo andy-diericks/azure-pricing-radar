@@ -4,7 +4,61 @@
     <title>Azure Pricing Radar Daily Digest</title>
     <link>https://andy-diericks.github.io/azure-pricing-radar/</link>
     <description>Daily digest of Azure retail price changes tracked by Azure Pricing Radar.</description>
-    <lastBuildDate>Thu, 01 Jan 1970 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Azure pricing changes for 2027-01-01</title>
+      <link>https://andy-diericks.github.io/azure-pricing-radar/#/digests/2027-01-01</link>
+      <guid>https://andy-diericks.github.io/azure-pricing-radar/#/digests/2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Azure pricing changes for 2027-01-01
+
+902 price drops, 95 price increases, 165 new SKUs
+
+Storage · Belgium Central
+  Public Endpoint Standard (Belgium Central): -23.1% — $0.09 → $0.07/1
+  Private Endpoint Premium (Belgium Central): -23.1% — $0.65 → $0.50/1
+
+Storage · West Europe
+  Public Endpoint Standard (West Europe): -30.1% — $0.10 → $0.07/1
+  Private Endpoint Premium (West Europe): -30.1% — $0.71 → $0.50/1
+
+Storage · France Central
+  Public Endpoint Standard (France Central): -20.0% — $0.09 → $0.07/1
+  Private Endpoint Premium (France Central): -20.0% — $0.63 → $0.50/1
+
+Storage · North Europe
+  Public Endpoint Standard (North Europe): -30.1% — $0.10 → $0.07/1
+  Private Endpoint Premium (North Europe): -30.1% — $0.71 → $0.50/1
+
+Storage · Sweden Central
+  Private Endpoint Premium (Sweden Central): -23.1% — $0.65 → $0.50/1
+  Public Endpoint Standard (Sweden Central): -23.1% — $0.09 → $0.07/1
+
+Virtual Machines · Belgium Central
+  B2ats v2 Spot (Belgium Central): +10.0% — $0.01 → $0.01/1 Hour
+  B32als v2 Spot (Belgium Central): +10.0% — $0.93 → $1.02/1 Hour
+  B32as v2 Spot (Belgium Central): +10.0% — $1.05 → $1.15/1 Hour
+
+Virtual Machines · West Europe
+  NC80adisH100v5 Spot (West Europe): +22.2% — $6.63 → $8.10/1 Hour
+  NC40adsH100v5 Spot (West Europe): +22.2% — $3.98 → $4.87/1 Hour
+  NC40adsH100v5 Spot (West Europe): +22.2% — $3.31 → $4.05/1 Hour
+
+Virtual Machines · France Central
+  D96pds v6 Spot (France Central): +10.2% — $0.95 → $1.05/1 Hour
+  D48plds v6 Spot (France Central): +10.2% — $0.40 → $0.45/1 Hour
+  D2plds v6 Spot (France Central): +10.2% — $0.02 → $0.02/1 Hour
+
+Virtual Machines · North Europe
+  E2s v5 Spot (North Europe): -10.0% — $0.03 → $0.03/1 Hour
+  Standard_D64ds_v5 Spot (North Europe): -10.0% — $0.94 → $0.85/1 Hour
+  Standard_D48s_v5 Spot (North Europe): -10.0% — $1.10 → $0.99/1 Hour
+
+Virtual Machines · Sweden Central
+  HX176-96rs Spot (Sweden Central): -17.3% — $2.51 → $2.08/1 Hour
+  HB176rsv4 Spot (Sweden Central): -17.3% — $3.90 → $3.23/1 Hour
+  HX176-24rs Spot (Sweden Central): -17.3% — $2.51 → $2.08/1 Hour</description>
+    </item>
     <item>
       <title>Azure pricing changes for undefined</title>
       <link>https://andy-diericks.github.io/azure-pricing-radar/#/digests/undefined</link>

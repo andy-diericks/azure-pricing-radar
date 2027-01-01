@@ -1,0 +1,61 @@
+{
+ "scope": "storage-swedencentral",
+ "at": "2027-01-01T10:15:21.494946+00:00",
+ "added": [
+  {
+   "key": "DZH318Z0C120/00Z4|65812a19-58e5-58c9-9b10-94ffb730c4f4|Consumption|",
+   "retailPrice": 0.0546,
+   "unitPrice": 0.0546,
+   "unitOfMeasure": "1 GB/Month",
+   "productName": "General Block Blob v2 Hierarchical Namespace",
+   "skuName": "Cool GZRS",
+   "meterName": "Cool GZRS Data Stored",
+   "armRegionName": "swedencentral"
+  }
+ ],
+ "removed": [],
+ "changed": [
+  {
+   "key": "DZH318Z0CBTJ/067N|5693507a-eb85-81cc-ed8b-cf0b5acadc25|Consumption|",
+   "before": {
+    "armRegionName": "swedencentral",
+    "meterName": "Private Endpoint Premium Hour Enabled",
+    "productName": "Blob Features",
+    "retailPrice": 0.65,
+    "skuName": "Private Endpoint Premium",
+    "unitOfMeasure": "1",
+    "unitPrice": 0.65
+   },
+   "after": {
+    "retailPrice": 0.5,
+    "unitPrice": 0.5,
+    "unitOfMeasure": "1",
+    "productName": "Blob Features",
+    "skuName": "Private Endpoint Premium",
+    "meterName": "Private Endpoint Premium Hour Enabled",
+    "armRegionName": "swedencentral"
+   }
+  },
+  {
+   "key": "DZH318Z0CBTJ/067Q|f916f3c9-dcd0-9a31-ae86-30f752dd6be5|Consumption|",
+   "before": {
+    "armRegionName": "swedencentral",
+    "meterName": "Public Endpoint Standard Hour Enabled",
+    "productName": "Blob Features",
+    "retailPrice": 0.091,
+    "skuName": "Public Endpoint Standard",
+    "unitOfMeasure": "1",
+    "unitPrice": 0.091
+   },
+   "after": {
+    "retailPrice": 0.07,
+    "unitPrice": 0.07,
+    "unitOfMeasure": "1",
+    "productName": "Blob Features",
+    "skuName": "Public Endpoint Standard",
+    "meterName": "Public Endpoint Standard Hour Enabled",
+    "armRegionName": "swedencentral"
+   }
+  }
+ ]
+}

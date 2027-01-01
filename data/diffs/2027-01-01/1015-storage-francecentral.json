@@ -1,0 +1,50 @@
+{
+ "scope": "storage-francecentral",
+ "at": "2027-01-01T10:15:21.494946+00:00",
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "key": "DZH318Z0CBTJ/06D5|0d819f35-a014-80bc-9c8a-3f8e14c54765|Consumption|",
+   "before": {
+    "armRegionName": "francecentral",
+    "meterName": "Public Endpoint Standard Hour Enabled",
+    "productName": "Blob Features",
+    "retailPrice": 0.0875,
+    "skuName": "Public Endpoint Standard",
+    "unitOfMeasure": "1",
+    "unitPrice": 0.0875
+   },
+   "after": {
+    "retailPrice": 0.07,
+    "unitPrice": 0.07,
+    "unitOfMeasure": "1",
+    "productName": "Blob Features",
+    "skuName": "Public Endpoint Standard",
+    "meterName": "Public Endpoint Standard Hour Enabled",
+    "armRegionName": "francecentral"
+   }
+  },
+  {
+   "key": "DZH318Z0CBTJ/06D4|67f52649-b0b4-8e8c-0d84-a83edcdb28fd|Consumption|",
+   "before": {
+    "armRegionName": "francecentral",
+    "meterName": "Private Endpoint Premium Hour Enabled",
+    "productName": "Blob Features",
+    "retailPrice": 0.625,
+    "skuName": "Private Endpoint Premium",
+    "unitOfMeasure": "1",
+    "unitPrice": 0.625
+   },
+   "after": {
+    "retailPrice": 0.5,
+    "unitPrice": 0.5,
+    "unitOfMeasure": "1",
+    "productName": "Blob Features",
+    "skuName": "Private Endpoint Premium",
+    "meterName": "Private Endpoint Premium Hour Enabled",
+    "armRegionName": "francecentral"
+   }
+  }
+ ]
+}
