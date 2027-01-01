@@ -1,0 +1,129 @@
+{
+ "scope": "vm-swedencentral",
+ "at": "2027-01-01T21:28:32.563424+00:00",
+ "added": [],
+ "removed": [
+  {
+   "key": "DZH318XZR51W/00T3|439cdf68-0f81-55ce-a700-d046ac36c44d|Consumption|",
+   "armRegionName": "swedencentral",
+   "meterName": "E2ps v7",
+   "productName": "Virtual Machines Epsv7 Series Windows",
+   "retailPrice": 0.259,
+   "skuName": "E2ps v7",
+   "unitOfMeasure": "1 Hour",
+   "unitPrice": 0.259
+  },
+  {
+   "key": "DZH318XZR5CC/0087|a788a84f-33e8-511f-9863-a5ca5a4529fe|Consumption|",
+   "armRegionName": "swedencentral",
+   "meterName": "D64ps v7",
+   "productName": "Virtual Machines Dpsv7 Series Windows",
+   "retailPrice": 7.014,
+   "skuName": "D64ps v7",
+   "unitOfMeasure": "1 Hour",
+   "unitPrice": 7.014
+  },
+  {
+   "key": "DZH318XZR5CJ/00LT|a776cc7a-a47e-5474-856f-98e4e872fbc3|Consumption|",
+   "armRegionName": "swedencentral",
+   "meterName": "D2pls v7",
+   "productName": "Virtual Machines Dplsv7 Series",
+   "retailPrice": 0.113,
+   "savingsPlanPrice": 0.07684,
+   "skuName": "D2pls v7",
+   "unitOfMeasure": "1 Hour",
+   "unitPrice": 0.113
+  },
+  {
+   "key": "DZH318Z0BDL4/002M|a780d026-1bd6-584c-91f0-09a019f22123|Consumption|",
+   "armRegionName": "swedencentral",
+   "meterName": "DC32ascc v5",
+   "productName": "Virtual Machines DCasccv5 Series Windows",
+   "retailPrice": 2.944,
+   "skuName": "Standard_DC32as_cc_v5",
+   "unitOfMeasure": "1 Hour",
+   "unitPrice": 2.944
+  },
+  {
+   "key": "DZH318Z0BPWH/01ST|a7791f56-da5e-520c-a69f-bd6300f0d2ae|Consumption|",
+   "armRegionName": "swedencentral",
+   "meterName": "E16 v3/E16s v3",
+   "productName": "Virtual Machines Ev3 Series Windows",
+   "retailPrice": 1.808,
+   "skuName": "E16 v3",
+   "unitOfMeasure": "1 Hour",
+   "unitPrice": 1.808
+  },
+  {
+   "key": "DZH318Z0D1L7/02LF|a79f304f-f38a-5a97-9606-0abe451cff05|Consumption|",
+   "armRegionName": "swedencentral",
+   "meterName": "E64 v4 Spot",
+   "productName": "Virtual Machines Ev4 Series",
+   "retailPrice": 0.792422,
+   "skuName": "E64 v4 Spot",
+   "unitOfMeasure": "1 Hour",
+   "unitPrice": 0.792422
+  },
+  {
+   "key": "DZH318Z0DF49/00CN|43919056-aed1-5acb-adf4-fb43fd760d6f|Consumption|",
+   "armRegionName": "swedencentral",
+   "meterName": "NC8as T4 v3 Spot",
+   "productName": "Virtual Machines NCasT4 v3 Series",
+   "retailPrice": 0.26069,
+   "skuName": "NC8as T4 v3 Spot",
+   "unitOfMeasure": "1 Hour",
+   "unitPrice": 0.26069
+  },
+  {
+   "key": "DZH318Z0F5F3/03RZ|96cf8094-7f57-583c-b067-edb53ac0efe4|Consumption|",
+   "armRegionName": "swedencentral",
+   "meterName": "E16-4as v6",
+   "productName": "Virtual Machines Easv6 Series Windows",
+   "retailPrice": 1.757,
+   "skuName": "E16-4as v6",
+   "unitOfMeasure": "1 Hour",
+   "unitPrice": 1.757
+  },
+  {
+   "key": "DZH318Z0KN52/007J|4399f6f3-3b7c-5e24-bb24-a239a575ce7d|Consumption|",
+   "armRegionName": "swedencentral",
+   "meterName": "ND96isH100v5",
+   "productName": "Virtual Machines NDsr H100 v5 Series Windows",
+   "retailPrice": 119.45,
+   "skuName": "ND96isH100v5",
+   "unitOfMeasure": "1 Hour",
+   "unitPrice": 119.45
+  },
+  {
+   "key": "DZH318Z0TBKC/000H|439b807f-b067-5fe4-a838-e28900707e3b|Consumption|",
+   "armRegionName": "swedencentral",
+   "meterName": "F8ams v7",
+   "productName": "Virtual Machines Famsv7 Series Windows",
+   "retailPrice": 1.134,
+   "skuName": "F8ams v7",
+   "unitOfMeasure": "1 Hour",
+   "unitPrice": 1.134
+  },
+  {
+   "key": "DZH318Z0TBKW/005H|a7748613-d62f-52f1-a4b1-e3361f628879|Consumption|",
+   "armRegionName": "swedencentral",
+   "meterName": "F16amds v7 Spot",
+   "productName": "Virtual Machines Famdsv7 Series",
+   "retailPrice": 0.344652,
+   "skuName": "F16amds v7 Spot",
+   "unitOfMeasure": "1 Hour",
+   "unitPrice": 0.344652
+  },
+  {
+   "key": "DZH318Z0V61B/00K1|a7c8d5f9-c09a-5606-aaaa-533a1b33b0b9|Consumption|",
+   "armRegionName": "swedencentral",
+   "meterName": "Standard_E248ds_v7 Spot",
+   "productName": "Virtual Machines Edsv7-series Windows",
+   "retailPrice": 6.956057,
+   "skuName": "Standard_E248ds_v7 Spot",
+   "unitOfMeasure": "1 Hour",
+   "unitPrice": 6.956057
+  }
+ ],
+ "changed": []
+}

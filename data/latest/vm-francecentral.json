@@ -12467,15 +12467,6 @@
 "unitOfMeasure": "1 Hour",
 "unitPrice": 3.136
 },
-"DZH318Z092R4/01CZ|d6447b26-f2e4-57f2-a71d-f43570926e60|Consumption|": {
-"armRegionName": "francecentral",
-"meterName": "E96-24ads v5",
-"productName": "Eadsv5 Series CloudServices",
-"retailPrice": 11.76,
-"skuName": "E96-24ads v5",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 11.76
-},
 "DZH318Z092R4/01D0|7194d435-92d1-566c-9cd6-3c24f804f4cf|Consumption|": {
 "armRegionName": "francecentral",
 "meterName": "E16-8ads v5",
@@ -14228,15 +14219,6 @@
 "productName": "Virtual Machines Easv5 Series",
 "retailPrice": 1.277,
 "skuName": "E96-48as v5 Low Priority",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 1.277
-},
-"DZH318Z093WZ/02DC|d636ea86-d22f-5139-b0a7-8494a4096c5d|Consumption|": {
-"armRegionName": "francecentral",
-"meterName": "E96-24as v5 Low Priority",
-"productName": "Virtual Machines Easv5 Series",
-"retailPrice": 1.277,
-"skuName": "E96-24as v5 Low Priority",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 1.277
 },
@@ -24452,15 +24434,6 @@
 "unitOfMeasure": "1 Hour",
 "unitPrice": 9.216
 },
-"DZH318Z0BPW5/024F|d6473a0e-ea97-5656-b762-64b2e06cab4c|Consumption|": {
-"armRegionName": "francecentral",
-"meterName": "M32-16ms Spot",
-"productName": "Virtual Machines MS Series Windows",
-"retailPrice": 1.703117,
-"skuName": "M32-16ms Spot",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 1.703117
-},
 "DZH318Z0BPW5/024G|18178c53-546b-4114-9c58-a6eee248acde|Consumption|": {
 "armRegionName": "francecentral",
 "meterName": "M32-16ms Low Priority",
@@ -28615,15 +28588,6 @@
 "skuName": "F4s v2",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.202
-},
-"DZH318Z0BQ4X/00L8|d6399154-d18f-4d03-be86-79534240da06|Consumption|": {
-"armRegionName": "francecentral",
-"meterName": "F4s v2 Low Priority",
-"productName": "Virtual Machines FSv2 Series",
-"retailPrice": 0.034,
-"skuName": "F4s v2 Low Priority",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 0.034
 },
 "DZH318Z0BQ4X/00LB|e9764244-e244-45ad-9c57-7951b4a4c005|Consumption|": {
 "armRegionName": "francecentral",
@@ -36885,15 +36849,6 @@
 "skuName": "E64 v4 Low Priority",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 3.072
-},
-"DZH318Z0D1L3/00V7|d6436086-01c3-530c-b8b2-645350b319e5|Consumption|": {
-"armRegionName": "francecentral",
-"meterName": "E32 v4",
-"productName": "Virtual Machines Ev4 Series Windows",
-"retailPrice": 3.84,
-"skuName": "E32 v4",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 3.84
 },
 "DZH318Z0D1L3/00V8|9787b96b-f861-54fc-8516-5714f027267b|Consumption|": {
 "armRegionName": "francecentral",
@@ -49703,16 +49658,6 @@
 "unitOfMeasure": "1 Hour",
 "unitPrice": 8.274
 },
-"DZH318Z0H7DR/03KJ|d61b2d24-e842-5fd8-8289-d8d5e7d14241|Consumption|": {
-"armRegionName": "francecentral",
-"meterName": "FX12-6mds v2",
-"productName": "Virtual Machines FXmdsv2 Series",
-"retailPrice": 2.068,
-"savingsPlanPrice": 1.42692,
-"skuName": "FX12-6mds v2",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 2.068
-},
 "DZH318Z0H7DR/03KK|d76db2b3-5805-591f-98fe-17b1093dd7d5|Consumption|": {
 "armRegionName": "francecentral",
 "meterName": "FX4-2mds v2",
@@ -54879,15 +54824,6 @@
 "skuName": "D96nds v6",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 13.963
-},
-"DZH318Z0LDRD/01DC|d635e62b-beed-5593-ab72-ec70876221f0|Consumption|": {
-"armRegionName": "francecentral",
-"meterName": "D128nds v6 Spot",
-"productName": "Virtual Machines Dndsv6 Series Windows",
-"retailPrice": 3.440606,
-"skuName": "D128nds v6 Spot",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 3.440606
 },
 "DZH318Z0LDRD/01DD|008674a0-6ead-5173-9768-4d8bb9e78250|Consumption|": {
 "armRegionName": "francecentral",

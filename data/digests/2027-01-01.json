@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T10:15:48.982Z",
+  "generatedAt": "2027-01-01T21:28:57.219Z",
   "date": "2027-01-01",
   "totalDrops": 902,
   "totalIncreases": 95,
   "totalNewSkus": 165,
-  "totalRemoved": 0,
+  "totalRemoved": 912,
   "sections": [
     {
       "scope": "storage-belgium",
@@ -380,6 +380,42 @@
           "direction": "drop"
         }
       ]
+    },
+    {
+      "scope": "vm-eu-west",
+      "displayName": "Virtual Machines · West Europe",
+      "drops": 0,
+      "increases": 0,
+      "newSkus": 0,
+      "removed": 753,
+      "topMovers": []
+    },
+    {
+      "scope": "vm-francecentral",
+      "displayName": "Virtual Machines · France Central",
+      "drops": 0,
+      "increases": 0,
+      "newSkus": 0,
+      "removed": 7,
+      "topMovers": []
+    },
+    {
+      "scope": "vm-northeurope",
+      "displayName": "Virtual Machines · North Europe",
+      "drops": 0,
+      "increases": 0,
+      "newSkus": 0,
+      "removed": 140,
+      "topMovers": []
+    },
+    {
+      "scope": "vm-swedencentral",
+      "displayName": "Virtual Machines · Sweden Central",
+      "drops": 0,
+      "increases": 0,
+      "newSkus": 0,
+      "removed": 12,
+      "topMovers": []
     }
   ]
 }

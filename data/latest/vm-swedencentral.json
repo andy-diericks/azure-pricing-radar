@@ -886,15 +886,6 @@
 "unitOfMeasure": "1 Hour",
 "unitPrice": 16.573
 },
-"DZH318XZR51W/00T3|439cdf68-0f81-55ce-a700-d046ac36c44d|Consumption|": {
-"armRegionName": "swedencentral",
-"meterName": "E2ps v7",
-"productName": "Virtual Machines Epsv7 Series Windows",
-"retailPrice": 0.259,
-"skuName": "E2ps v7",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 0.259
-},
 "DZH318XZR51W/00TB|dde5c563-9f6c-50c2-8566-3570389f0c90|Consumption|": {
 "armRegionName": "swedencentral",
 "meterName": "E16ps v7",
@@ -1273,15 +1264,6 @@
 "skuName": "D16ps v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 1.754
-},
-"DZH318XZR5CC/0087|a788a84f-33e8-511f-9863-a5ca5a4529fe|Consumption|": {
-"armRegionName": "swedencentral",
-"meterName": "D64ps v7",
-"productName": "Virtual Machines Dpsv7 Series Windows",
-"retailPrice": 7.014,
-"skuName": "D64ps v7",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 7.014
 },
 "DZH318XZR5CC/008B|8c629c10-f352-5da5-89fb-5997f0cbd8b5|Consumption|": {
 "armRegionName": "swedencentral",
@@ -1864,16 +1846,6 @@
 "skuName": "D96pls v7 Spot",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.999029
-},
-"DZH318XZR5CJ/00LT|a776cc7a-a47e-5474-856f-98e4e872fbc3|Consumption|": {
-"armRegionName": "swedencentral",
-"meterName": "D2pls v7",
-"productName": "Virtual Machines Dplsv7 Series",
-"retailPrice": 0.113,
-"savingsPlanPrice": 0.07684,
-"skuName": "D2pls v7",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 0.113
 },
 "DZH318XZR5CJ/00M1|cd047ae2-f5cf-5134-a53d-5ab0bf39d70c|Consumption|": {
 "armRegionName": "swedencentral",
@@ -18461,15 +18433,6 @@
 "unitOfMeasure": "1 Hour",
 "unitPrice": 1.472
 },
-"DZH318Z0BDL4/002M|a780d026-1bd6-584c-91f0-09a019f22123|Consumption|": {
-"armRegionName": "swedencentral",
-"meterName": "DC32ascc v5",
-"productName": "Virtual Machines DCasccv5 Series Windows",
-"retailPrice": 2.944,
-"skuName": "Standard_DC32as_cc_v5",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 2.944
-},
 "DZH318Z0BDL4/002R|3c24c45d-5fb9-50c4-b796-9e1d74d9cb7d|Consumption|": {
 "armRegionName": "swedencentral",
 "meterName": "DC48ascc v5 Spot",
@@ -22247,15 +22210,6 @@
 "skuName": "E16 v3 Low Priority",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.723
-},
-"DZH318Z0BPWH/01ST|a7791f56-da5e-520c-a69f-bd6300f0d2ae|Consumption|": {
-"armRegionName": "swedencentral",
-"meterName": "E16 v3/E16s v3",
-"productName": "Virtual Machines Ev3 Series Windows",
-"retailPrice": 1.808,
-"skuName": "E16 v3",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 1.808
 },
 "DZH318Z0BPWH/01SW|d45a7978-b4dd-54c5-958c-72e3890c7b04|Consumption|": {
 "armRegionName": "swedencentral",
@@ -35092,15 +35046,6 @@
 "unitOfMeasure": "1 Hour",
 "unitPrice": 1.34
 },
-"DZH318Z0D1L7/02LF|a79f304f-f38a-5a97-9606-0abe451cff05|Consumption|": {
-"armRegionName": "swedencentral",
-"meterName": "E64 v4 Spot",
-"productName": "Virtual Machines Ev4 Series",
-"retailPrice": 0.792422,
-"skuName": "E64 v4 Spot",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 0.792422
-},
 "DZH318Z0D1L7/02LG|7451b76e-b6c6-59d6-839b-e2063f687206|Consumption|": {
 "armRegionName": "swedencentral",
 "meterName": "E20 v4 Spot",
@@ -35882,15 +35827,6 @@
 "skuName": "NC4as T4 v3 Low Priority",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.112
-},
-"DZH318Z0DF49/00CN|43919056-aed1-5acb-adf4-fb43fd760d6f|Consumption|": {
-"armRegionName": "swedencentral",
-"meterName": "NC8as T4 v3 Spot",
-"productName": "Virtual Machines NCasT4 v3 Series",
-"retailPrice": 0.26069,
-"skuName": "NC8as T4 v3 Spot",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 0.26069
 },
 "DZH318Z0DF49/00CP|8a18b122-089a-56b1-be10-4a8ae6b838c8|Consumption|": {
 "armRegionName": "swedencentral",
@@ -38855,15 +38791,6 @@
 "skuName": "E16-4as v6 Spot",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.324694
-},
-"DZH318Z0F5F3/03RZ|96cf8094-7f57-583c-b067-edb53ac0efe4|Consumption|": {
-"armRegionName": "swedencentral",
-"meterName": "E16-4as v6",
-"productName": "Virtual Machines Easv6 Series Windows",
-"retailPrice": 1.757,
-"skuName": "E16-4as v6",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 1.757
 },
 "DZH318Z0F5F3/03S0|cdd3fb0e-186d-52c5-9692-943b2d7919c0|Consumption|": {
 "armRegionName": "swedencentral",
@@ -55416,15 +55343,6 @@
 "unitOfMeasure": "1 Hour",
 "unitPrice": 132.232
 },
-"DZH318Z0KN52/007J|4399f6f3-3b7c-5e24-bb24-a239a575ce7d|Consumption|": {
-"armRegionName": "swedencentral",
-"meterName": "ND96isH100v5",
-"productName": "Virtual Machines NDsr H100 v5 Series Windows",
-"retailPrice": 119.45,
-"skuName": "ND96isH100v5",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 119.45
-},
 "DZH318Z0KN52/007L|0f718fa1-364e-5841-bb51-3e06cc13bb78|Consumption|": {
 "armRegionName": "swedencentral",
 "meterName": "ND96isH100v5 Low Priority",
@@ -63617,15 +63535,6 @@
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.418942
 },
-"DZH318Z0TBKC/000H|439b807f-b067-5fe4-a838-e28900707e3b|Consumption|": {
-"armRegionName": "swedencentral",
-"meterName": "F8ams v7",
-"productName": "Virtual Machines Famsv7 Series Windows",
-"retailPrice": 1.134,
-"skuName": "F8ams v7",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 1.134
-},
 "DZH318Z0TBKC/000L|b73f3a6d-60a6-5e71-bd64-7ba254d0dde0|Consumption|": {
 "armRegionName": "swedencentral",
 "meterName": "F48ams v7",
@@ -64728,15 +64637,6 @@
 "skuName": "F4amds v7 Spot",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 0.086117
-},
-"DZH318Z0TBKW/005H|a7748613-d62f-52f1-a4b1-e3361f628879|Consumption|": {
-"armRegionName": "swedencentral",
-"meterName": "F16amds v7 Spot",
-"productName": "Virtual Machines Famdsv7 Series",
-"retailPrice": 0.344652,
-"skuName": "F16amds v7 Spot",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 0.344652
 },
 "DZH318Z0TBKW/005J|9b93e698-3fe9-5d47-8de2-484d4ca78929|Consumption|": {
 "armRegionName": "swedencentral",
@@ -68598,15 +68498,6 @@
 "skuName": "Standard_E248ds_v7",
 "unitOfMeasure": "1 Hour",
 "unitPrice": 37.641
-},
-"DZH318Z0V61B/00K1|a7c8d5f9-c09a-5606-aaaa-533a1b33b0b9|Consumption|": {
-"armRegionName": "swedencentral",
-"meterName": "Standard_E248ds_v7 Spot",
-"productName": "Virtual Machines Edsv7-series Windows",
-"retailPrice": 6.956057,
-"skuName": "Standard_E248ds_v7 Spot",
-"unitOfMeasure": "1 Hour",
-"unitPrice": 6.956057
 },
 "DZH318Z0V61B/00K6|6a44fcd7-30eb-54e2-b258-ae8c18ea23fe|Consumption|": {
 "armRegionName": "swedencentral",
